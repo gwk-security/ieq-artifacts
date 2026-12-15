@@ -1,0 +1,308 @@
+{
+ "replicas_admitidas": 175,
+ "empresas": 17295,
+ "hosts": 86127,
+ "empresas_com_empate_no_maximo_congelado": 2789,
+ "identidade": {
+  "max_abs_erro_h0": 0.0,
+  "max_abs_erro_empates": 1.8212098495951068e-12,
+  "ganho_negativo_minimo": -1.7621459846850485e-12
+ },
+ "todas": {
+  "empresas": 17295,
+  "fracao_replicas_com_troca": 0.1328631726758353,
+  "mediana_por_empresa_da_mediana_de_delta": 1.8000000000000043,
+  "delta": {
+   "media": 1.9996557221327385,
+   "ic95": [
+    1.978803296576219,
+    2.0201654020567466
+   ]
+  },
+  "termo_host_h0": {
+   "media": 1.8302100524511626,
+   "ic95": [
+    1.8099757386527897,
+    1.8498627836286294
+   ]
+  },
+  "ganho_troca_h0": {
+   "media": 0.16944566968157604,
+   "ic95": [
+    0.16556858960062776,
+    0.17337855284351383
+   ]
+  },
+  "termo_host_empates": {
+   "media": 1.8277373768706584,
+   "ic95": [
+    1.8075859699220695,
+    1.8473591045676927
+   ]
+  },
+  "ganho_troca_empates": {
+   "media": 0.1719183452620801,
+   "ic95": [
+    0.16794253154509817,
+    0.1758293913431826
+   ]
+  },
+  "deslocamento_medio_todos_hosts": {
+   "media": 2.186619291042325,
+   "ic95": [
+    2.1684675025294853,
+    2.204766439162251
+   ]
+  }
+ },
+ "por_n_hosts": {
+  "1": {
+   "empresas": 1812,
+   "fracao_replicas_com_troca": 0.0,
+   "mediana_por_empresa_da_mediana_de_delta": 1.8999999999999915,
+   "delta": {
+    "media": 2.0614415011037526,
+    "ic95": [
+     1.9989220040996531,
+     2.1282290286975716
+    ]
+   },
+   "termo_host_h0": {
+    "media": 2.0614415011037526,
+    "ic95": [
+     1.9989220040996531,
+     2.1282290286975716
+    ]
+   },
+   "ganho_troca_h0": {
+    "media": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ]
+   },
+   "termo_host_empates": {
+    "media": 2.0614415011037526,
+    "ic95": [
+     1.9989220040996531,
+     2.1282290286975716
+    ]
+   },
+   "ganho_troca_empates": {
+    "media": 0.0,
+    "ic95": [
+     0.0,
+     0.0
+    ]
+   },
+   "deslocamento_medio_todos_hosts": {
+    "media": 2.0614415011037526,
+    "ic95": [
+     1.9989220040996531,
+     2.1282290286975716
+    ]
+   }
+  },
+  "2-5": {
+   "empresas": 12364,
+   "fracao_replicas_com_troca": 0.12600268059342792,
+   "mediana_por_empresa_da_mediana_de_delta": 1.7999999999999972,
+   "delta": {
+    "media": 1.9501701714655453,
+    "ic95": [
+     1.9273507822248925,
+     1.9748456740768128
+    ]
+   },
+   "termo_host_h0": {
+    "media": 1.7965604751120767,
+    "ic95": [
+     1.774612981235846,
+     1.819446987798678
+    ]
+   },
+   "ganho_troca_h0": {
+    "media": 0.15360969635346858,
+    "ic95": [
+     0.1493068355132412,
+     0.1580888085224384
+    ]
+   },
+   "termo_host_empates": {
+    "media": 1.7940777079385624,
+    "ic95": [
+     1.772326980442452,
+     1.816890680008011
+    ]
+   },
+   "ganho_troca_empates": {
+    "media": 0.15609246352698314,
+    "ic95": [
+     0.15172590926422336,
+     0.1606089491380506
+    ]
+   },
+   "deslocamento_medio_todos_hosts": {
+    "media": 2.126884228405047,
+    "ic95": [
+     2.1068781874412656,
+     2.147876486285067
+    ]
+   }
+  },
+  "6-20": {
+   "empresas": 2799,
+   "fracao_replicas_com_troca": 0.2332996478334099,
+   "mediana_por_empresa_da_mediana_de_delta": 2.1000000000000014,
+   "delta": {
+    "media": 2.2035394273465014,
+    "ic95": [
+     2.1507716327259736,
+     2.2550995559638647
+    ]
+   },
+   "termo_host_h0": {
+    "media": 1.8823383861583218,
+    "ic95": [
+     1.8342140407288317,
+     1.9304604399530443
+    ]
+   },
+   "ganho_troca_h0": {
+    "media": 0.32120104118817944,
+    "ic95": [
+     0.30806036849895374,
+     0.3341159342622365
+    ]
+   },
+   "termo_host_empates": {
+    "media": 1.878250860487103,
+    "ic95": [
+     1.8299996316650993,
+     1.9261880938892169
+    ]
+   },
+   "ganho_troca_empates": {
+    "media": 0.32528856685939844,
+    "ic95": [
+     0.3118891136350934,
+     0.3381426648872008
+    ]
+   },
+   "deslocamento_medio_todos_hosts": {
+    "media": 2.519136045748049,
+    "ic95": [
+     2.4782480806541938,
+     2.5618989246310693
+    ]
+   }
+  },
+  ">20": {
+   "empresas": 320,
+   "fracao_replicas_com_troca": 0.2717678571428571,
+   "mediana_por_empresa_da_mediana_de_delta": 1.8000000000000007,
+   "delta": {
+    "media": 1.7784464285714285,
+    "ic95": [
+     1.6465864732142856,
+     1.9059654464285711
+    ]
+   },
+   "termo_host_h0": {
+    "media": 1.3650375000000001,
+    "ic95": [
+     1.2447249999999999,
+     1.4885648660714283
+    ]
+   },
+   "ganho_troca_h0": {
+    "media": 0.41340892857142864,
+    "ic95": [
+     0.3713323214285714,
+     0.45816558035714267
+    ]
+   },
+   "termo_host_empates": {
+    "media": 1.3630781047570542,
+    "ic95": [
+     1.243132166259875,
+     1.4862065257675035
+    ]
+   },
+   "ganho_troca_empates": {
+    "media": 0.4153683238143743,
+    "ic95": [
+     0.3732964640538036,
+     0.46039599077055066
+    ]
+   },
+   "deslocamento_medio_todos_hosts": {
+    "media": 2.294969520400706,
+    "ic95": [
+     2.183963279473667,
+     2.4111183344364355
+    ]
+   }
+  }
+ },
+ "mesmo_maximo_do_quadro_integral": {
+  "empresas": 17091,
+  "fracao_replicas_com_troca": 0.1334078922072603,
+  "mediana_por_empresa_da_mediana_de_delta": 1.8000000000000043,
+  "delta": {
+   "media": 1.9995367653819471,
+   "ic95": [
+    1.9788618044584871,
+    2.0199644198701074
+   ]
+  },
+  "termo_host_h0": {
+   "media": 1.8295917818066316,
+   "ic95": [
+    1.8107887008199806,
+    1.848929278567667
+   ]
+  },
+  "ganho_troca_h0": {
+   "media": 0.16994498357531534,
+   "ic95": [
+    0.16592951595242275,
+    0.17394102994892882
+   ]
+  },
+  "termo_host_empates": {
+   "media": 1.8271070616184482,
+   "ic95": [
+    1.8082058359663442,
+    1.8463876181136316
+   ]
+  },
+  "ganho_troca_empates": {
+   "media": 0.17242970376349898,
+   "ic95": [
+    0.16837364448283915,
+    0.1764439988671412
+   ]
+  },
+  "deslocamento_medio_todos_hosts": {
+   "media": 2.1916439728455517,
+   "ic95": [
+    2.174477025864444,
+    2.2093447271375664
+   ]
+  }
+ },
+ "maximos_diferentes_do_quadro_integral": {
+  "total": 204,
+  "campanha_menor": 204,
+  "campanha_maior": 0,
+  "recomputado_integral_igual_referencia": 204,
+  "host_maximo_integral_fora_dos_candidatos_da_campanha": 204,
+  "diferenca_absoluta": {
+   "mediana": 23.799999999999997,
+   "maxima": 52.4
+  },
+  "n_hosts_campanha_mediana_nas_diferentes": 2.0,
+  "n_hosts_campanha_mediana_nas_iguais": 2.0
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "npz_sha256": "0f52328cfae92ec66210a629d001282f1dd67e193d5dc70325eefb8a4a1a7b20",
+ "empresas": 248317,
+ "no_limite_de_faixa": {
+  "20": 34,
+  "40": 310,
+  "60": 404,
+  "80": 387
+ },
+ "no_limite_total": 1135,
+ "nota": "Grid reference cell (E12, private source revision): 591 band changes, delta to frozen IEQ p05 -0.0456, p50 0, p95 0.0440; consistent with rounding to one decimal at band boundaries (591 <= companies on a boundary)."
+}

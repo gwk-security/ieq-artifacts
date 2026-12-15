@@ -1,0 +1,9 @@
+# Source: Scientific Panel (Painel Científico), real ClustOfVar, private source omitted,
+# table "Resolution cuts and mean homogeneity", lines 75 to 79. C = registered domains; D = periphery weighted
+# by host; E = periphery weighted by company.
+k,C,D,E
+10,0.608,0.605,0.581
+20,0.687,0.674,0.709
+30,0.719,0.745,0.749
+50,0.772,0.809,0.803
+80,0.904,0.930,0.933

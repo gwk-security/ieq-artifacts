@@ -1,0 +1,508 @@
+{
+  "cobertura": {
+    "registros_coleta_alvo": 373216,
+    "alvos_com_2_coletas": 178206,
+    "alvos_com_2_datas_utc": 17434,
+    "alvos_com_campo_repetido": 96777,
+    "alvos_com_registro": 178206,
+    "empresas_com_registro": 19926,
+    "alvos_vinculados": 178206,
+    "empresas_com_alvo_vinculado": 19926,
+    "empresas_campanha": 20000,
+    "empresas_mapeadas": 19926,
+    "candidatos_distintos_mapeados": 178206
+  },
+  "transicoes_entre_coletas": [
+    {
+      "datas": "datas_distintas",
+      "status": "changed",
+      "n": 23191
+    },
+    {
+      "datas": "mesma_data",
+      "status": "changed",
+      "n": 73731
+    },
+    {
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 145664
+    }
+  ],
+  "por_campo": [
+    {
+      "campo": "cert.algorithm",
+      "datas": "datas_distintas",
+      "status": "changed",
+      "n": 84
+    },
+    {
+      "campo": "cert.algorithm",
+      "datas": "mesma_data",
+      "status": "changed",
+      "n": 294
+    },
+    {
+      "campo": "cert.algorithm",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 7376
+    },
+    {
+      "campo": "cert.not_after",
+      "datas": "datas_distintas",
+      "status": "changed",
+      "n": 84
+    },
+    {
+      "campo": "cert.not_after",
+      "datas": "mesma_data",
+      "status": "changed",
+      "n": 294
+    },
+    {
+      "campo": "cert.not_after",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 7052
+    },
+    {
+      "campo": "cert.ocsp_stapled",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 1309
+    },
+    {
+      "campo": "cert.san_count",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 2655
+    },
+    {
+      "campo": "cert.subject_issuer",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 2655
+    },
+    {
+      "campo": "dns.caa",
+      "datas": "datas_distintas",
+      "status": "changed",
+      "n": 5341
+    },
+    {
+      "campo": "dns.caa",
+      "datas": "mesma_data",
+      "status": "changed",
+      "n": 2470
+    },
+    {
+      "campo": "dns.caa",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 44465
+    },
+    {
+      "campo": "dns.cname",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 2794
+    },
+    {
+      "campo": "dns.dmarc",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 344
+    },
+    {
+      "campo": "dns.ds",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 5565
+    },
+    {
+      "campo": "dns.spf",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 1342
+    },
+    {
+      "campo": "http.cdn_waf",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 2794
+    },
+    {
+      "campo": "http.cookie_flags",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 2782
+    },
+    {
+      "campo": "http.csp",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 2671
+    },
+    {
+      "campo": "http.hsts",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 2747
+    },
+    {
+      "campo": "http.leaked_headers",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 2794
+    },
+    {
+      "campo": "http.x_content_type_options",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 2671
+    },
+    {
+      "campo": "infra.asn",
+      "datas": "datas_distintas",
+      "status": "changed",
+      "n": 17434
+    },
+    {
+      "campo": "infra.asn",
+      "datas": "mesma_data",
+      "status": "changed",
+      "n": 65150
+    },
+    {
+      "campo": "infra.asn",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 7491
+    },
+    {
+      "campo": "net.precheck_443",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 4543
+    },
+    {
+      "campo": "rdap.expiration",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 557
+    },
+    {
+      "campo": "rdap.status",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 4163
+    },
+    {
+      "campo": "tcp.admin_ports_open",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 5766
+    },
+    {
+      "campo": "tls.hybrid_kex",
+      "datas": "datas_distintas",
+      "status": "changed",
+      "n": 91
+    },
+    {
+      "campo": "tls.hybrid_kex",
+      "datas": "mesma_data",
+      "status": "changed",
+      "n": 5032
+    },
+    {
+      "campo": "tls.hybrid_kex",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 3195
+    },
+    {
+      "campo": "tls.kex_group",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 2258
+    },
+    {
+      "campo": "tls.max_version",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 2645
+    },
+    {
+      "campo": "tls.min_version",
+      "datas": "datas_distintas",
+      "status": "changed",
+      "n": 66
+    },
+    {
+      "campo": "tls.min_version",
+      "datas": "mesma_data",
+      "status": "changed",
+      "n": 187
+    },
+    {
+      "campo": "tls.min_version",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 3396
+    },
+    {
+      "campo": "tls.shor_cipher_suites",
+      "datas": "datas_distintas",
+      "status": "changed",
+      "n": 91
+    },
+    {
+      "campo": "tls.shor_cipher_suites",
+      "datas": "mesma_data",
+      "status": "changed",
+      "n": 304
+    },
+    {
+      "campo": "tls.shor_cipher_suites",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 8108
+    },
+    {
+      "campo": "udp.ntp",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 5763
+    },
+    {
+      "campo": "udp.snmp",
+      "datas": "mesma_data",
+      "status": "same",
+      "n": 5763
+    }
+  ],
+  "empresas_com_campo_em_datas_distintas": 5415,
+  "verificacao_semantica": {
+    "coletas_por_coletor": {
+      "oracle-snapshot/1": 42963
+    },
+    "alvos_amostrados": 5000,
+    "historico_de_valores": {
+      "total": {
+        "linhas": 121362,
+        "com_linha_anterior": 2408,
+        "linha_anterior_em_data_anterior": 0,
+        "reconfirmadas": 0,
+        "reconfirmadas_em_data_posterior": 0
+      },
+      "por_campo": {
+        "cert.algorithm": {
+          "linhas": 4613,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "cert.not_after": {
+          "linhas": 4580,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "cert.ocsp_stapled": {
+          "linhas": 3437,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "cert.san_count": {
+          "linhas": 4613,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "cert.subject_issuer": {
+          "linhas": 4613,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "dns.caa": {
+          "linhas": 5000,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "dns.cname": {
+          "linhas": 5000,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "dns.dmarc": {
+          "linhas": 326,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "dns.ds": {
+          "linhas": 4964,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "dns.spf": {
+          "linhas": 1163,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "http.cdn_waf": {
+          "linhas": 5000,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "http.cookie_flags": {
+          "linhas": 5000,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "http.csp": {
+          "linhas": 4980,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "http.hsts": {
+          "linhas": 4982,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "http.leaked_headers": {
+          "linhas": 5000,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "http.module_error": {
+          "linhas": 11,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "http.x_content_type_options": {
+          "linhas": 4984,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "infra.asn": {
+          "linhas": 7261,
+          "com_linha_anterior": 2291,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "net.precheck_443": {
+          "linhas": 1066,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "rdap.expiration": {
+          "linhas": 1986,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "rdap.status": {
+          "linhas": 5000,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "tcp.admin_ports_open": {
+          "linhas": 5000,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "tls.hybrid_kex": {
+          "linhas": 5117,
+          "com_linha_anterior": 117,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "tls.kex_group": {
+          "linhas": 4631,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "tls.max_version": {
+          "linhas": 4615,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "tls.min_version": {
+          "linhas": 3439,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "tls.shor_cipher_suites": {
+          "linhas": 5000,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "udp.ntp": {
+          "linhas": 5000,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        },
+        "udp.snmp": {
+          "linhas": 4981,
+          "com_linha_anterior": 0,
+          "linha_anterior_em_data_anterior": 0,
+          "reconfirmadas": 0,
+          "reconfirmadas_em_data_posterior": 0
+        }
+      }
+    }
+  },
+  "sha256_extrato_restrito": "18c53de6b6fa0d2f932150b378c0cedf90f7d2d238452ca417ca3a2b4e4b4647"
+}

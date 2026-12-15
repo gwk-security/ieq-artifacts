@@ -1,0 +1,271 @@
+{
+  "e02_disagreements": 0,
+  "frames": {
+    "confirmation": {
+      "companies": 50000,
+      "other_sources_only": 210,
+      "public": 1069,
+      "public_outside_reach": 392,
+      "reach": 677,
+      "same_source_family_outside_reach": 182,
+      "state_notice_no_primary": 206,
+      "state_title_domain_no_primary": 0
+    },
+    "confirmation_scored": {
+      "companies": 43697,
+      "other_sources_only": 205,
+      "public": 1039,
+      "public_outside_reach": 381,
+      "reach": 658,
+      "same_source_family_outside_reach": 176,
+      "state_notice_no_primary": 201,
+      "state_title_domain_no_primary": 0
+    },
+    "confirmation_scored_with_isic": {
+      "companies": 41622,
+      "other_sources_only": 200,
+      "public": 1014,
+      "public_outside_reach": 371,
+      "reach": 643,
+      "same_source_family_outside_reach": 171,
+      "state_notice_no_primary": 196,
+      "state_title_domain_no_primary": 0
+    },
+    "development": {
+      "companies": 215188,
+      "other_sources_only": 867,
+      "public": 4585,
+      "public_outside_reach": 1663,
+      "reach": 2922,
+      "same_source_family_outside_reach": 796,
+      "state_notice_no_primary": 832,
+      "state_title_domain_no_primary": 1
+    },
+    "development_scored": {
+      "companies": 188183,
+      "other_sources_only": 838,
+      "public": 4445,
+      "public_outside_reach": 1608,
+      "reach": 2837,
+      "same_source_family_outside_reach": 770,
+      "state_notice_no_primary": 804,
+      "state_title_domain_no_primary": 1
+    },
+    "development_scored_with_isic": {
+      "companies": 179395,
+      "other_sources_only": 821,
+      "public": 4361,
+      "public_outside_reach": 1563,
+      "reach": 2798,
+      "same_source_family_outside_reach": 742,
+      "state_notice_no_primary": 787,
+      "state_title_domain_no_primary": 1
+    },
+    "fit": {
+      "companies": 19000,
+      "other_sources_only": 30,
+      "public": 274,
+      "public_outside_reach": 87,
+      "reach": 187,
+      "same_source_family_outside_reach": 57,
+      "state_notice_no_primary": 28,
+      "state_title_domain_no_primary": 1
+    },
+    "fit_scored": {
+      "companies": 16437,
+      "other_sources_only": 30,
+      "public": 265,
+      "public_outside_reach": 84,
+      "reach": 181,
+      "same_source_family_outside_reach": 54,
+      "state_notice_no_primary": 28,
+      "state_title_domain_no_primary": 1
+    },
+    "fit_scored_with_isic": {
+      "companies": 15649,
+      "other_sources_only": 27,
+      "public": 256,
+      "public_outside_reach": 80,
+      "reach": 176,
+      "same_source_family_outside_reach": 53,
+      "state_notice_no_primary": 26,
+      "state_title_domain_no_primary": 1
+    },
+    "outside_scores": {
+      "companies": 35871,
+      "other_sources_only": 34,
+      "public": 179,
+      "public_outside_reach": 69,
+      "reach": 110,
+      "same_source_family_outside_reach": 35,
+      "state_notice_no_primary": 33,
+      "state_title_domain_no_primary": 0
+    },
+    "registry": {
+      "companies": 284188,
+      "other_sources_only": 1107,
+      "public": 5928,
+      "public_outside_reach": 2142,
+      "reach": 3786,
+      "same_source_family_outside_reach": 1035,
+      "state_notice_no_primary": 1066,
+      "state_title_domain_no_primary": 2
+    },
+    "scored": {
+      "companies": 248317,
+      "other_sources_only": 1073,
+      "public": 5749,
+      "public_outside_reach": 2073,
+      "reach": 3676,
+      "same_source_family_outside_reach": 1000,
+      "state_notice_no_primary": 1033,
+      "state_title_domain_no_primary": 2
+    },
+    "scored_with_isic": {
+      "companies": 236666,
+      "other_sources_only": 1048,
+      "public": 5631,
+      "public_outside_reach": 2014,
+      "reach": 3617,
+      "same_source_family_outside_reach": 966,
+      "state_notice_no_primary": 1009,
+      "state_title_domain_no_primary": 2
+    },
+    "scored_without_isic": {
+      "companies": 11651,
+      "other_sources_only": 25,
+      "public": 118,
+      "public_outside_reach": 59,
+      "reach": 59,
+      "same_source_family_outside_reach": 34,
+      "state_notice_no_primary": 24,
+      "state_title_domain_no_primary": 0
+    }
+  },
+  "m3_label_disagreements": 0,
+  "numpy": "2.2.6",
+  "registry_public_rows": 11829,
+  "scored_first_record": "2010-05-17",
+  "scored_last_record": "2026-12-08",
+  "scored_undated_e02_rows": 5,
+  "sha256": {
+    "base": "5f95b7f791e022dcc1b738decf1c3b3f1a86ecb34ab246050b2e44b303c3a748",
+    "confirmation": "91d15c32a7d5b5f9109c8a72cb8e3c0a91f62c4e51f50674b564171cd3cb806a",
+    "e02": "478ead09a73229c1649021464483fc16230836ea53ec7ce9dfd158e619f57dbb",
+    "registry": "3fd2a560c3260427a8219848b7e892be32c2ac5f4ae3fdd805f86b2b63d8bcac",
+    "scores": "0f52328cfae92ec66210a629d001282f1dd67e193d5dc70325eefb8a4a1a7b20"
+  },
+  "sources_nonexclusive": {
+    "ca_ag": {
+      "registry": 978,
+      "scored": 956,
+      "scored_reach": 203,
+      "scored_with_isic": 938
+    },
+    "de_ag": {
+      "registry": 80,
+      "scored": 76,
+      "scored_reach": 14,
+      "scored_with_isic": 75
+    },
+    "hibp": {
+      "registry": 173,
+      "scored": 170,
+      "scored_reach": 170,
+      "scored_with_isic": 164
+    },
+    "noticia": {
+      "registry": 62,
+      "scored": 60,
+      "scored_reach": 13,
+      "scored_with_isic": 59
+    },
+    "ransomlook": {
+      "registry": 4582,
+      "scored": 4444,
+      "scored_reach": 3476,
+      "scored_with_isic": 4360
+    },
+    "ransomwatch": {
+      "registry": 2280,
+      "scored": 2210,
+      "scored_reach": 1760,
+      "scored_with_isic": 2171
+    },
+    "tx_ag": {
+      "registry": 169,
+      "scored": 166,
+      "scored_reach": 57,
+      "scored_with_isic": 163
+    },
+    "vt_ag": {
+      "registry": 538,
+      "scored": 525,
+      "scored_reach": 186,
+      "scored_with_isic": 517
+    },
+    "wa_ag": {
+      "registry": 413,
+      "scored": 403,
+      "scored_reach": 98,
+      "scored_with_isic": 399
+    }
+  },
+  "upper_band_80": {
+    "eligible": 236666,
+    "fraction": 0.43131248,
+    "groups": {
+      "other_sources_only": {
+        "expected_conditional_on_sector_counts": 483.162976,
+        "expected_uniform": 452.015482,
+        "observed_fraction": 0.60305344,
+        "observed_in_band": 632,
+        "recorded_companies": 1048
+      },
+      "public": {
+        "expected_conditional_on_sector_counts": 2294.960032,
+        "expected_uniform": 2428.720589,
+        "observed_fraction": 0.53613923,
+        "observed_in_band": 3019,
+        "recorded_companies": 5631
+      },
+      "public_outside_reach": {
+        "expected_conditional_on_sector_counts": 845.255146,
+        "expected_uniform": 868.66334,
+        "observed_fraction": 0.55660377,
+        "observed_in_band": 1121,
+        "recorded_companies": 2014
+      },
+      "reach": {
+        "expected_conditional_on_sector_counts": 1449.704885,
+        "expected_uniform": 1560.057249,
+        "observed_fraction": 0.52474426,
+        "observed_in_band": 1898,
+        "recorded_companies": 3617
+      },
+      "same_source_family_outside_reach": {
+        "expected_conditional_on_sector_counts": 362.09217,
+        "expected_uniform": 416.647858,
+        "observed_fraction": 0.50621118,
+        "observed_in_band": 489,
+        "recorded_companies": 966
+      },
+      "state_notice_no_primary": {
+        "expected_conditional_on_sector_counts": 465.797194,
+        "expected_uniform": 435.194295,
+        "observed_fraction": 0.60555005,
+        "observed_in_band": 611,
+        "recorded_companies": 1009
+      },
+      "state_title_domain_no_primary": {
+        "expected_conditional_on_sector_counts": 0.716696,
+        "expected_uniform": 0.862625,
+        "observed_fraction": 0.5,
+        "observed_in_band": 1,
+        "recorded_companies": 2
+      }
+    },
+    "in_band": 102077,
+    "strata": 14
+  }
+}

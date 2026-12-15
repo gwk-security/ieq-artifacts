@@ -1,0 +1,12 @@
+# Source: private research repository/estudos/ausencia_informacao, dados/decomposicao_leitura.csv (recorded revision; round teste_producao_50k_20260814, 4,643 companies drawn among 7 collectors, 793 pairs from the re-collection by the same collector). Bits with Miller-Madow; coletor = I(R;K) minus the mean of the null with permuted K; 95% CI of the transitorio by bootstrap of pairs; transitorio_repesado weights H(R2|R1=r) by the first reading of all companies.
+modulo,h_r,coletor,p_coletor,transitorio,transitorio_lo,transitorio_hi,transitorio_repesado,host,host_frac,transitorio_gcp,transitorio_oracle
+alpn,0.4133,0.0022,0.083,0.1264,0.0565,0.1713,0.1171,0.2847,0.689,0.0000,0.1813
+dns,0.0031,0.0001,0.130,0.0149,0.0000,0.0368,0.0149,-0.0119,-3.842,0.0000,0.0215
+extras_http,0.2669,0.0010,0.056,0.0251,0.0000,0.0516,0.0208,0.2408,0.902,0.0000,0.0363
+http_headers,0.8880,0.0255,0.003,0.3451,0.2664,0.4215,0.3319,0.5174,0.583,0.2972,0.3444
+jarm,0.4526,0.0009,0.136,0.0600,0.0146,0.0988,0.0545,0.3918,0.866,0.0204,0.0730
+pqc_readiness,0.3867,0.0019,0.030,0.0524,0.0103,0.0835,0.0444,0.3325,0.860,0.0000,0.0757
+quic,0.4961,0.0036,0.003,0.1954,0.1454,0.2553,0.1756,0.2971,0.599,0.2670,0.1464
+rdap,1.1927,0.0100,0.003,0.3629,0.2821,0.4209,0.3620,0.8198,0.687,0.3605,0.3460
+tls,0.5447,0.0012,0.136,0.1597,0.0907,0.2141,0.1568,0.3839,0.705,0.0743,0.1923
+udp,0.0056,0.0006,0.030,0.0000,0.0000,0.0000,0.0000,0.0049,0.884,0.0000,0.0000

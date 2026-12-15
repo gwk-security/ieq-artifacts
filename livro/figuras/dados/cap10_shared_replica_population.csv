@@ -1,0 +1,8 @@
+# Source: private engine repository/notas/planning note (private revision 2026-09-03).
+# Source sections: Evidência M1 and Evidência M6.
+# Command: .venv/bin/python livro/scripts/dados_cap10_replicas.py
+measure,value,unit
+company_records_with_candidates,39605,company records
+V_bootstrap_index_rows,39605,host rows
+E_bootstrap_index_rows,39605,host rows
+shared_bootstrap_replicas,500,replicas

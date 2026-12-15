@@ -1,0 +1,158 @@
+{
+  "sha256": {
+    "frozen_npz": "0f52328cfae92ec66210a629d001282f1dd67e193d5dc70325eefb8a4a1a7b20",
+    "host_derivative": "4e41ac0f2912ba7fb1eb996480208b41a4ad458e1ce214cf16847140f4c115f1"
+  },
+  "producer_commit": "private source revision",
+  "companies": 47,
+  "scored_hosts": 22698,
+  "hosts_per_company": {
+    "min": 101,
+    "median": 203.0,
+    "max": 5345
+  },
+  "all_hosts_formula_check": {
+    "hosts": 22698,
+    "max_abs_diff_Q": 0.0,
+    "max_abs_diff_IEQ": 0.0,
+    "companies_with_one_H": 47
+  },
+  "critical_host_fields": {
+    "IEQ": {
+      "max_abs_diff": 0.0,
+      "companies_exact": 47,
+      "companies_within_1e8": 47
+    },
+    "Q": {
+      "max_abs_diff": 0.0,
+      "companies_exact": 47,
+      "companies_within_1e8": 47
+    },
+    "H": {
+      "max_abs_diff": 0.0,
+      "companies_exact": 47,
+      "companies_within_1e8": 47
+    },
+    "x": {
+      "max_abs_diff": 0.0,
+      "companies_exact": 47,
+      "companies_within_1e8": 47
+    },
+    "V": {
+      "max_abs_diff": 0.0,
+      "companies_exact": 47,
+      "companies_within_1e8": 47
+    },
+    "E": {
+      "max_abs_diff": 0.0,
+      "companies_exact": 47,
+      "companies_within_1e8": 47
+    }
+  },
+  "selection_identity": {
+    "winner_is_apex": 11,
+    "companies_unique_rounded_IEQ": 28,
+    "companies_unique_IEQ_and_x": 32,
+    "companies_unique_full_vector": 32,
+    "largest_full_vector_tie": 813,
+    "median_hosts_sharing_full_vector": 1.0,
+    "host_name_stored_in_frozen_npz": false
+  },
+  "curve": [
+    [
+      1,
+      47,
+      62.5610766,
+      57.49505862,
+      67.59500202
+    ],
+    [
+      2,
+      47,
+      66.94754043,
+      61.73506106,
+      71.89122755
+    ],
+    [
+      5,
+      47,
+      71.6040383,
+      66.70201223,
+      76.21279649
+    ],
+    [
+      10,
+      47,
+      74.50764255,
+      69.79121479,
+      78.65589809
+    ],
+    [
+      20,
+      47,
+      77.04119574,
+      73.00394989,
+      81.14058798
+    ],
+    [
+      50,
+      47,
+      79.99061702,
+      76.42142617,
+      83.54737
+    ],
+    [
+      100,
+      47,
+      81.52524681,
+      77.89076606,
+      85.01000128
+    ]
+  ],
+  "curve_reproduces_published": true,
+  "curve_max_abs_diff": 0.0,
+  "missing_company_bounds": {
+    "companies_in_cohort": 52,
+    "companies_linked": 47,
+    "mean_contrast_linked": 18.964170212765865,
+    "contrast_min_max_linked": [
+      0.6293999999998192,
+      43.95340000000049
+    ],
+    "bounds_on_cohort_mean_contrast": [
+      17.140692307692227,
+      26.75607692307684
+    ],
+    "bounds_on_cohort_mean_max_by_n": {
+      "1": [
+        56.54558846153853,
+        66.16097307692314
+      ],
+      "2": [
+        60.510276923076965,
+        70.12566153846159
+      ],
+      "5": [
+        64.71903461538463,
+        74.33441923076924
+      ],
+      "10": [
+        67.34344615384614,
+        76.95883076923077
+      ],
+      "20": [
+        69.63338846153846,
+        79.24877307692307
+      ],
+      "50": [
+        72.29921153846152,
+        81.91459615384613
+      ],
+      "100": [
+        73.68628076923072,
+        83.30166538461533
+      ]
+    }
+  },
+  "hosts_with_all_21_signals": 2955
+}

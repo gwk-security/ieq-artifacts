@@ -1,0 +1,598 @@
+{
+ "eleicao_r__sobol": {
+  "n": 248317,
+  "D1_exato_100_antes_arred": 12143,
+  "D1_ieq_100_publicado": 12302,
+  "D1_ieq_ge_99_5_publicado": 13848,
+  "D2_100Q_quantis": {
+   "10": 28.99,
+   "25": 37.1,
+   "50": 66.08,
+   "75": 78.58,
+   "90": 84.27,
+   "95": 86.88,
+   "99": 90.68,
+   "100": 97.45
+  },
+  "D2_100Q_ge_100": 0,
+  "D3_115Q_quantis": {
+   "10": 33.34,
+   "25": 42.66,
+   "50": 75.99,
+   "75": 90.36,
+   "90": 96.91,
+   "95": 99.91,
+   "99": 104.28,
+   "100": 112.06
+  },
+  "D3_115Q_acima_100": 12143,
+  "D3_info_cortada_quantis_entre_saturadas": {
+   "10": 0.38,
+   "25": 1.0,
+   "50": 2.17,
+   "75": 3.87,
+   "90": 5.62,
+   "95": 6.73,
+   "99": 8.57,
+   "100": 12.06
+  },
+  "H_ge_limiar_0_8696": 119184,
+  "H_quantis": {
+   "10": 0.39,
+   "25": 0.66,
+   "50": 0.85,
+   "75": 1.0,
+   "90": 1.0,
+   "95": 1.0,
+   "99": 1.0,
+   "100": 1.0
+  },
+  "theta_quantis": {
+   "10": 0.3,
+   "25": 0.31,
+   "50": 0.34,
+   "75": 0.35,
+   "90": 0.4,
+   "95": 0.4,
+   "99": 0.4,
+   "100": 0.4
+  },
+  "fator_VE_quantis_Q_sobre_H": {
+   "10": 0.38,
+   "25": 0.45,
+   "50": 0.8,
+   "75": 0.84,
+   "90": 0.87,
+   "95": 0.89,
+   "99": 0.92,
+   "100": 0.98
+  },
+  "x_quantis": {
+   "10": 0.21,
+   "25": 0.24,
+   "50": 0.55,
+   "75": 0.6,
+   "90": 0.66,
+   "95": 0.69,
+   "99": 0.75,
+   "100": 0.91
+  },
+  "D4_por_setor": [
+   {
+    "setor": "industria_critica",
+    "n": 52819,
+    "saturadas": 744,
+    "pct_sat": 1.4,
+    "IEQ_mediana": 65.0
+   },
+   {
+    "setor": "default",
+    "n": 33605,
+    "saturadas": 672,
+    "pct_sat": 2.0,
+    "IEQ_mediana": 42.4
+   },
+   {
+    "setor": "varejo",
+    "n": 25924,
+    "saturadas": 0,
+    "pct_sat": 0.0,
+    "IEQ_mediana": 37.8
+   },
+   {
+    "setor": "saude",
+    "n": 23534,
+    "saturadas": 2083,
+    "pct_sat": 8.9,
+    "IEQ_mediana": 91.3
+   },
+   {
+    "setor": "imobiliario",
+    "n": 21129,
+    "saturadas": 556,
+    "pct_sat": 2.6,
+    "IEQ_mediana": 79.2
+   },
+   {
+    "setor": "financas",
+    "n": 19562,
+    "saturadas": 2410,
+    "pct_sat": 12.3,
+    "IEQ_mediana": 87.2
+   },
+   {
+    "setor": "saas",
+    "n": 18564,
+    "saturadas": 0,
+    "pct_sat": 0.0,
+    "IEQ_mediana": 78.3
+   },
+   {
+    "setor": "governo",
+    "n": 15667,
+    "saturadas": 4442,
+    "pct_sat": 28.4,
+    "IEQ_mediana": 96.6
+   },
+   {
+    "setor": "telecom",
+    "n": 11154,
+    "saturadas": 52,
+    "pct_sat": 0.5,
+    "IEQ_mediana": 86.7
+   },
+   {
+    "setor": "energia",
+    "n": 7307,
+    "saturadas": 264,
+    "pct_sat": 3.6,
+    "IEQ_mediana": 81.4
+   },
+   {
+    "setor": "defesa",
+    "n": 6717,
+    "saturadas": 651,
+    "pct_sat": 9.7,
+    "IEQ_mediana": 93.0
+   },
+   {
+    "setor": "juridico",
+    "n": 6619,
+    "saturadas": 269,
+    "pct_sat": 4.1,
+    "IEQ_mediana": 88.1
+   },
+   {
+    "setor": "contabilidade_auditoria",
+    "n": 5693,
+    "saturadas": 0,
+    "pct_sat": 0.0,
+    "IEQ_mediana": 59.3
+   },
+   {
+    "setor": "cloud",
+    "n": 23,
+    "saturadas": 0,
+    "pct_sat": 0.0,
+    "IEQ_mediana": 77.1
+   }
+  ],
+  "D4_por_H": [
+   {
+    "faixa_H": "<0.5",
+    "n": 26317,
+    "saturadas": 0,
+    "IEQ_mediana": 33.2
+   },
+   {
+    "faixa_H": "0.5-0.8",
+    "n": 36343,
+    "saturadas": 0,
+    "IEQ_mediana": 59.7
+   },
+   {
+    "faixa_H": "0.8-0.8696",
+    "n": 66473,
+    "saturadas": 0,
+    "IEQ_mediana": 78.1
+   },
+   {
+    "faixa_H": "0.8696-0.95",
+    "n": 16422,
+    "saturadas": 101,
+    "IEQ_mediana": 87.1
+   },
+   {
+    "faixa_H": "0.95-0.99",
+    "n": 33257,
+    "saturadas": 2199,
+    "IEQ_mediana": 90.4
+   },
+   {
+    "faixa_H": ">=0.99",
+    "n": 69505,
+    "saturadas": 9843,
+    "IEQ_mediana": 92.3
+   }
+  ],
+  "D4_por_theta_quintil": [
+   {
+    "quintil": 1,
+    "theta_max": 0.29892096821230674,
+    "n": 47904,
+    "saturadas": 7557,
+    "IEQ_p10_p50_p90": [
+     44.9,
+     90.3,
+     100.0
+    ],
+    "dispersao_Q_sobre_H_p10_p90": [
+     0.412,
+     0.894
+    ]
+   },
+   {
+    "quintil": 2,
+    "theta_max": 0.3376361353015049,
+    "n": 32225,
+    "saturadas": 754,
+    "IEQ_p10_p50_p90": [
+     41.1,
+     85.5,
+     95.6
+    ],
+    "dispersao_Q_sobre_H_p10_p90": [
+     0.382,
+     0.866
+    ]
+   },
+   {
+    "quintil": 3,
+    "theta_max": 0.3380746237889094,
+    "n": 63591,
+    "saturadas": 1153,
+    "IEQ_p10_p50_p90": [
+     31.4,
+     66.6,
+     93.0
+    ],
+    "dispersao_Q_sobre_H_p10_p90": [
+     0.384,
+     0.87
+    ]
+   },
+   {
+    "quintil": 4,
+    "theta_max": 0.35451794206658016,
+    "n": 43639,
+    "saturadas": 2206,
+    "IEQ_p10_p50_p90": [
+     40.1,
+     81.9,
+     97.3
+    ],
+    "dispersao_Q_sobre_H_p10_p90": [
+     0.376,
+     0.869
+    ]
+   },
+   {
+    "quintil": 5,
+    "theta_max": 0.3963075733410661,
+    "n": 60958,
+    "saturadas": 473,
+    "IEQ_p10_p50_p90": [
+     16.7,
+     39.3,
+     89.4
+    ],
+    "dispersao_Q_sobre_H_p10_p90": [
+     0.358,
+     0.847
+    ]
+   }
+  ],
+  "classif_critico_publicado": 108089,
+  "classif_critico_sem_multiplicador_100Q": 52870,
+  "classif_critico_so_pelo_multiplicador": 55219,
+  "classif_critico_nao_saturado": 95946
+ },
+ "max_ieq__m3": {
+  "n": 248317,
+  "D1_exato_100_antes_arred": 9223,
+  "D1_ieq_100_publicado": 9370,
+  "D1_ieq_ge_99_5_publicado": 10910,
+  "D2_100Q_quantis": {
+   "10": 28.26,
+   "25": 36.79,
+   "50": 64.29,
+   "75": 76.98,
+   "90": 83.33,
+   "95": 86.05,
+   "99": 89.99,
+   "100": 95.44
+  },
+  "D2_100Q_ge_100": 0,
+  "D3_115Q_quantis": {
+   "10": 32.49,
+   "25": 42.31,
+   "50": 73.94,
+   "75": 88.52,
+   "90": 95.83,
+   "95": 98.96,
+   "99": 103.49,
+   "100": 109.76
+  },
+  "D3_115Q_acima_100": 9223,
+  "D3_info_cortada_quantis_entre_saturadas": {
+   "10": 0.36,
+   "25": 0.91,
+   "50": 2.01,
+   "75": 3.64,
+   "90": 5.12,
+   "95": 5.97,
+   "99": 7.43,
+   "100": 9.76
+  },
+  "H_ge_limiar_0_8696": 119184,
+  "H_quantis": {
+   "10": 0.39,
+   "25": 0.66,
+   "50": 0.85,
+   "75": 1.0,
+   "90": 1.0,
+   "95": 1.0,
+   "99": 1.0,
+   "100": 1.0
+  },
+  "theta_quantis": {
+   "10": 0.3,
+   "25": 0.31,
+   "50": 0.34,
+   "75": 0.35,
+   "90": 0.4,
+   "95": 0.4,
+   "99": 0.4,
+   "100": 0.4
+  },
+  "fator_VE_quantis_Q_sobre_H": {
+   "10": 0.38,
+   "25": 0.45,
+   "50": 0.78,
+   "75": 0.83,
+   "90": 0.86,
+   "95": 0.88,
+   "99": 0.91,
+   "100": 0.96
+  },
+  "x_quantis": {
+   "10": 0.21,
+   "25": 0.24,
+   "50": 0.52,
+   "75": 0.59,
+   "90": 0.64,
+   "95": 0.68,
+   "99": 0.74,
+   "100": 0.83
+  },
+  "D4_por_setor": [
+   {
+    "setor": "industria_critica",
+    "n": 52819,
+    "saturadas": 543,
+    "pct_sat": 1.0,
+    "IEQ_mediana": 64.5
+   },
+   {
+    "setor": "default",
+    "n": 33605,
+    "saturadas": 504,
+    "pct_sat": 1.5,
+    "IEQ_mediana": 42.4
+   },
+   {
+    "setor": "varejo",
+    "n": 25924,
+    "saturadas": 0,
+    "pct_sat": 0.0,
+    "IEQ_mediana": 37.7
+   },
+   {
+    "setor": "saude",
+    "n": 23534,
+    "saturadas": 1519,
+    "pct_sat": 6.5,
+    "IEQ_mediana": 89.2
+   },
+   {
+    "setor": "imobiliario",
+    "n": 21129,
+    "saturadas": 461,
+    "pct_sat": 2.2,
+    "IEQ_mediana": 78.2
+   },
+   {
+    "setor": "financas",
+    "n": 19562,
+    "saturadas": 1899,
+    "pct_sat": 9.7,
+    "IEQ_mediana": 85.5
+   },
+   {
+    "setor": "saas",
+    "n": 18564,
+    "saturadas": 0,
+    "pct_sat": 0.0,
+    "IEQ_mediana": 76.6
+   },
+   {
+    "setor": "governo",
+    "n": 15667,
+    "saturadas": 3336,
+    "pct_sat": 21.3,
+    "IEQ_mediana": 95.0
+   },
+   {
+    "setor": "telecom",
+    "n": 11154,
+    "saturadas": 30,
+    "pct_sat": 0.3,
+    "IEQ_mediana": 84.5
+   },
+   {
+    "setor": "energia",
+    "n": 7307,
+    "saturadas": 208,
+    "pct_sat": 2.8,
+    "IEQ_mediana": 80.1
+   },
+   {
+    "setor": "defesa",
+    "n": 6717,
+    "saturadas": 491,
+    "pct_sat": 7.3,
+    "IEQ_mediana": 90.1
+   },
+   {
+    "setor": "juridico",
+    "n": 6619,
+    "saturadas": 232,
+    "pct_sat": 3.5,
+    "IEQ_mediana": 86.1
+   },
+   {
+    "setor": "contabilidade_auditoria",
+    "n": 5693,
+    "saturadas": 0,
+    "pct_sat": 0.0,
+    "IEQ_mediana": 58.0
+   },
+   {
+    "setor": "cloud",
+    "n": 23,
+    "saturadas": 0,
+    "pct_sat": 0.0,
+    "IEQ_mediana": 75.6
+   }
+  ],
+  "D4_por_H": [
+   {
+    "faixa_H": "<0.5",
+    "n": 26317,
+    "saturadas": 0,
+    "IEQ_mediana": 31.7
+   },
+   {
+    "faixa_H": "0.5-0.8",
+    "n": 36343,
+    "saturadas": 0,
+    "IEQ_mediana": 58.5
+   },
+   {
+    "faixa_H": "0.8-0.8696",
+    "n": 66473,
+    "saturadas": 0,
+    "IEQ_mediana": 76.2
+   },
+   {
+    "faixa_H": "0.8696-0.95",
+    "n": 16422,
+    "saturadas": 53,
+    "IEQ_mediana": 85.0
+   },
+   {
+    "faixa_H": "0.95-0.99",
+    "n": 33257,
+    "saturadas": 1631,
+    "IEQ_mediana": 88.2
+   },
+   {
+    "faixa_H": ">=0.99",
+    "n": 69505,
+    "saturadas": 7539,
+    "IEQ_mediana": 90.5
+   }
+  ],
+  "D4_por_theta_quintil": [
+   {
+    "quintil": 1,
+    "theta_max": 0.29892096821230674,
+    "n": 47904,
+    "saturadas": 5770,
+    "IEQ_p10_p50_p90": [
+     44.0,
+     87.9,
+     100.0
+    ],
+    "dispersao_Q_sobre_H_p10_p90": [
+     0.408,
+     0.885
+    ]
+   },
+   {
+    "quintil": 2,
+    "theta_max": 0.3376361353015049,
+    "n": 32225,
+    "saturadas": 597,
+    "IEQ_p10_p50_p90": [
+     40.9,
+     83.6,
+     94.7
+    ],
+    "dispersao_Q_sobre_H_p10_p90": [
+     0.379,
+     0.86
+    ]
+   },
+   {
+    "quintil": 3,
+    "theta_max": 0.3380746237889094,
+    "n": 63591,
+    "saturadas": 856,
+    "IEQ_p10_p50_p90": [
+     31.2,
+     66.1,
+     91.5
+    ],
+    "dispersao_Q_sobre_H_p10_p90": [
+     0.382,
+     0.861
+    ]
+   },
+   {
+    "quintil": 4,
+    "theta_max": 0.35451794206658016,
+    "n": 43639,
+    "saturadas": 1611,
+    "IEQ_p10_p50_p90": [
+     39.8,
+     81.0,
+     96.5
+    ],
+    "dispersao_Q_sobre_H_p10_p90": [
+     0.374,
+     0.861
+    ]
+   },
+   {
+    "quintil": 5,
+    "theta_max": 0.3963075733410661,
+    "n": 60958,
+    "saturadas": 389,
+    "IEQ_p10_p50_p90": [
+     16.6,
+     39.0,
+     87.3
+    ],
+    "dispersao_Q_sobre_H_p10_p90": [
+     0.354,
+     0.84
+    ]
+   }
+  ],
+  "classif_critico_publicado": 102077,
+  "classif_critico_sem_multiplicador_100Q": 43543,
+  "classif_critico_so_pelo_multiplicador": 58534,
+  "classif_critico_nao_saturado": 92854
+ }
+}

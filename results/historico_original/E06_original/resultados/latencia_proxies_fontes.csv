@@ -1,0 +1,10 @@
+fonte,data_ocorrencia_proxy,data_publicacao_proxy,registros_fonte,pares_validos,latencias_negativas,n_latencia_nao_negativa,q25_dias,mediana_dias,q75_dias
+ca_ag,Date(s) of Breach (first endpoint when interval),"Reported Date (reporting, not web timestamp)",5494,4993,22,4971,64,135,256
+wa_ag,DateStart (reported start),"DateSubmitted (submission, not web timestamp)",1723,1554,5,1549,76,154,257
+de_ag,Date(s) of Breach (first endpoint when interval),"Reported Date (reporting, not web timestamp)",323,299,0,299,54,91,203
+tx_ag,Start_Breach_Date__c (reported start),Published_at_AG_website_Date__c (declared publication),749,624,0,624,76,152,283
+hibp_exposicao,BreachDate (declared breach date),AddedDate (entry into the service; not ransomware),1061,1061,0,1061,18,128,616
+ransomlook,ausente,discovered (discovery/post date),38542,0,0,0,,,
+ransomwatch,ausente,discovered (discovery/post date),16072,0,0,0,,,
+noticia,ausente,pubDate (feed publication date),5905,0,0,0,,,
+vt_ag,ausente,Date Reported to AGO (no structured occurrence date),3166,0,0,0,,,

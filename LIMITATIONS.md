@@ -1,0 +1,13 @@
+# Limitations
+- Descriptive, conditional on observed hosts, acquisition, assigned horizons and retrospective REACH labels; no prospective HNDL probability, causal effect or validated decision benefit.
+- V and E are dependent (E01); the E01 estimate covers hosts with a KEX state (about half of candidates).
+- Uncertainty: only M3 refit uncertainty at fixed acquisition (E09, median width 11.9 IEQ points on the 17,295-company campaign frame, Monte Carlo standard deviation 0.43; the band 10.9 to 12.4 belongs to a different population of 248,317 companies, median width 11.69). The width is a partial measure and is not shown to bound the total uncertainty from below; acquisition repeatability not estimable; total uncertainty not established.
+- Temporal validity of the frozen M3 is inconclusive (E05); fit labels post-date every cutoff.
+- Read repeatability (E08) is from a selected set of hosts; not a general instrument repeatability. Status transitions are given in time order: failure to success 227 pairs, success to failure 1,075 (counts of a selected set, not rates).
+- The company maximum depends on discovered host count (E10); cohort selected.
+- E12-B: persistence of credentials is measured, persistence of content value is not; E12-C inconclusive.
+- Company size unavailable; S1 and S2 are not comparable as temporal change.
+- Reproduction from raw data requires restricted inputs not deposited. Some analysis scripts contain `<local-path>` placeholders for restricted input and output locations; the associated data are not released.
+- Licence and release metadata are not final.
+- Order-statistic effect (E09): the replicate shift of the company maximum, 2.00 points on average, decomposes exactly into 1.83 from the frozen critical host and 0.17 from a change of host; the switch gain grows with host count (0 to 0.41) and is partly offset, so the net shift is flat. Its single-host part comes from the refit and its origin is not identified. GPU and CPU solutions of 20 replicates differ by a nearly flat objective (identifiability). Detailed E06 review records are omitted from the public release; matching identity does not establish that an incident occurred. The REACH count 2,731 (frozen target) versus 2,732 (another snapshot) is documented, its cause is not proved. E01-E11 original code/protocols/aggregates are in results/historico_original (verbatim from the mandate commits).
+- E12-A historical results are preserved verbatim in results/E12-A_historico and were not re-executed in this edition; the row-level lineage and eligibility counts are not verified here.

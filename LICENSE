@@ -1,0 +1,24 @@
+Copyright (c) 2026 GWK Security.
+
+This repository follows a dual open-science licensing model:
+
+1. Data, Protocols, Documentation, and Aggregates (CC BY 4.0)
+   All aggregate tables, experimental protocols, study reports, and figure
+   datasets in this repository are licensed under the Creative Commons
+   Attribution 4.0 International License (CC BY 4.0).
+   Full text: https://creativecommons.org/licenses/by/4.0/
+
+2. Analysis and Figure-Generation Code (Apache-2.0)
+   All source scripts (.py, .sql, .sh) in code/, livro/scripts/, estudos/,
+   results/, and reproduce_figures.sh are licensed under the Apache License,
+   Version 2.0.
+   Full text: https://www.apache.org/licenses/LICENSE-2.0
+
+3. Third-Party Material
+   Bundled typefaces in font directories retain their respective SIL Open Font
+   License 1.1 terms.
+
+4. Exclusions
+   GWK Security's proprietary scanning engine, collection infrastructure, and
+   non-public company-level or host-level records are excluded from this
+   repository and remain all rights reserved.

@@ -1,0 +1,93 @@
+{
+  "registry_replay": {
+    "signal_value_set": 1,
+    "registry_companies": 284188,
+    "unique_legacy_links": 284188,
+    "missing_registry_links": 0,
+    "scored_companies": 248317,
+    "p0": 0.65,
+    "counts": {
+      "hosts_registry": 3061897,
+      "hosts_candidatos": 3059987,
+      "hosts_com_kex": 1502930,
+      "hosts_kex_nao_lido": 6231,
+      "hosts_modulo_kex_pendente": 1550826,
+      "hosts_V_035": 534625
+    },
+    "M3_signals": 21,
+    "auxiliary_KEX_signals": 1,
+    "eligible_host_sha256": "2d8209d25d50ed1b975aada11d65575db763228a0f393813515e8f0d7438a0a2"
+  },
+  "panel_commit": "private source revision",
+  "producer_sha256": "84ce0fdf7d56837b40f6adc5fd0cd07ad9e1ac841785a52253f0a606135cb4d9",
+  "model_sha256": "f7c3bb900e319a99a87301d4ea1ca62e487b87349596704870722b7d6680936d",
+  "frozen_npz_sha256": "0f52328cfae92ec66210a629d001282f1dd67e193d5dc70325eefb8a4a1a7b20",
+  "protocol_sha256": "5cf411c7a184c22c2fa34075dbc0fc88ad62884cbcd4eb04d35a8e24061f5dfd",
+  "historical_output_sha256": "3c1ed9b40ea45f4a0e21b5ba537ed9e68fbf50926779ec6c195f0080629c46d4",
+  "recovered_selection": {
+    "sha256": "718df979eafe591f2742de1467072b93b310fcb4f4259f61011fbb594d7a9013",
+    "exact_host_names": 248317,
+    "V_exact": 248317,
+    "E_exact": 248317
+  },
+  "matched_companies": 248317,
+  "duplicate_eligible_keys": 0,
+  "components": {
+    "V": {
+      "exact": 248317,
+      "rate": 1.0,
+      "max_abs_difference": 0.0,
+      "within_tolerance": 248317
+    },
+    "E": {
+      "exact": 248317,
+      "rate": 1.0,
+      "max_abs_difference": 0.0,
+      "within_tolerance": 248317
+    },
+    "IEQ": {
+      "exact": 248317,
+      "rate": 1.0,
+      "max_abs_difference": 0.0,
+      "within_tolerance": 248317
+    },
+    "Q": {
+      "exact": 248317,
+      "rate": 1.0,
+      "max_abs_difference": 0.0,
+      "within_tolerance": 248317
+    },
+    "H": {
+      "exact": 248317,
+      "rate": 1.0,
+      "max_abs_difference": 0.0,
+      "within_tolerance": 248317
+    },
+    "theta": {
+      "exact": 248317,
+      "rate": 1.0,
+      "max_abs_difference": 0.0,
+      "within_tolerance": 248317
+    },
+    "x": {
+      "exact": 248317,
+      "rate": 1.0,
+      "max_abs_difference": 0.0,
+      "within_tolerance": 248317
+    }
+  },
+  "companies_tied_at_max_IEQ": 40246,
+  "companies_tied_at_max_IEQ_and_x": 16108,
+  "companies_with_one_host": 24564,
+  "companies_with_many_hosts": 223753,
+  "host_count_maximum": 9835,
+  "E_tolerance": {
+    "atol": 1e-12,
+    "rtol": 1e-10
+  },
+  "pre_registered_V_E_min_rate": 0.999,
+  "python": "3.13.16",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "accepted": true
+}

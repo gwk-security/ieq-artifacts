@@ -1,0 +1,38 @@
+# Derived from cap04_estados.csv, cap04_precheck.csv, cap04_cruzamento.csv and cap03_funil.csv by livro/scripts/dados_registro.py resumo.
+# Distinct error codes in the not_run observations: module_not_run
+grandeza,papel,valor,percentual
+observacoes correntes value,todas,"33,163,216",45.1
+observacoes correntes absent,todas,"5,277,760",7.2
+observacoes correntes failure,todas,"79,222",0.1
+observacoes correntes not_run,todas,"35,001,259",47.6
+observacoes correntes,todas,"73,521,457",100.0
+hosts com pre-teste 443 registrado,apex,"134,908",
+hosts com pre-teste que resolvem,apex,"131,114",97.2
+hosts com pre-teste sem resolucao DNS,apex,"3,792",2.8
+hosts com pre-teste em outro estado,apex,2,
+hosts sem pre-teste registrado,apex,"149,280",
+hosts com pre-teste 443 registrado,subdomain,"654,017",
+hosts com pre-teste que resolvem,subdomain,"482,309",73.7
+hosts com pre-teste sem resolucao DNS,subdomain,"171,707",26.3
+hosts com pre-teste em outro estado,subdomain,1,
+hosts sem pre-teste registrado,subdomain,"2,123,692",
+hosts com pre-teste registrado,todos,"788,925",
+hosts com pre-teste que resolvem,todos,"613,423",
+hosts sem pre-teste registrado,todos,"2,272,972",
+alvos do registro,todos,"3,061,897",
+pre-teste sem porta 443 aberta: tls.max_version value,todos,"7,723",3.4
+pre-teste sem porta 443 aberta: tls.max_version failure,todos,47,0.0
+pre-teste sem porta 443 aberta: tls.max_version not_run,todos,"221,451",96.2
+pre-teste sem porta 443 aberta: tls.max_version (sem linha),todos,"1,010",0.4
+pre-teste sem porta 443 aberta: hosts,todos,"230,231",
+pre-teste sem endereco (dns_*): tls.max_version value,todos,"3,384",1.9
+pre-teste sem endereco (dns_*): tls.max_version failure,todos,41,0.0
+pre-teste sem endereco (dns_*): tls.max_version not_run,todos,"171,709",97.8
+pre-teste sem endereco (dns_*): tls.max_version (sem linha),todos,365,0.2
+pre-teste sem endereco (dns_*): hosts,todos,"175,499",
+pre-teste com porta 443 aberta: tls.max_version value,todos,"495,083",88.6
+pre-teste com porta 443 aberta: tls.max_version failure,todos,0,0.0
+pre-teste com porta 443 aberta: tls.max_version not_run,todos,"36,066",6.5
+pre-teste com porta 443 aberta: tls.max_version (sem linha),todos,"27,545",4.9
+pre-teste com porta 443 aberta: hosts,todos,"558,694",
+dns.caa value com lista vazia,todas,"2,377,635",78.3

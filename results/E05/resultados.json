@@ -1,0 +1,1993 @@
+{
+ "study": "E05",
+ "labels": {
+  "matches_sha256": "7fd1ae8ec0da0754cb48fc36745e416ff8bc933fc0d1265af819d21765432503",
+  "runs": [
+   "sentinela_20261212_060318"
+  ],
+  "eligible_matches_by_source_and_month_since_2026_06": {
+   "ransomlook": {
+    "2026-06": 123,
+    "2026-07": 106,
+    "2026-08": 134,
+    "2026-09": 120,
+    "2026-10": 117,
+    "2026-11": 176,
+    "2026-12": 128
+   },
+   "hibp": {
+    "2026-08": 8,
+    "2026-06": 3,
+    "2026-07": 4,
+    "2026-11": 1,
+    "2026-10": 1,
+    "2026-12": 1,
+    "2026-09": 1
+   }
+  },
+  "source_continuity": {
+   "ransomlook": {
+    "last_match_date": "2026-12-12",
+    "longest_gap_days_since_2026_08_01": 3
+   },
+   "ransomwatch": {
+    "last_match_date": "2025-06-16",
+    "longest_gap_days_since_2026_08_01": null
+   },
+   "hibp": {
+    "last_match_date": "2026-12-01",
+    "longest_gap_days_since_2026_08_01": 45
+   }
+  },
+  "eligible_matches_without_registry_link": 47
+ },
+ "gate_confirmatory_auc": {
+  "rebuilt": 0.706905,
+  "published": 0.7069052339429195
+ },
+ "inputs": {
+  "base_npz_sha256": "5f95b7f791e022dcc1b738decf1c3b3f1a86ecb34ab246050b2e44b303c3a748",
+  "confirmatory_ids_sha256": "91d15c32a7d5b5f9109c8a72cb8e3c0a91f62c4e51f50674b564171cd3cb806a",
+  "frozen_slice_companies_flagged": 20000
+ },
+ "excluded": {
+  "fit_slice": 19000,
+  "confirmatory": 50000,
+  "frozen_20000_slice": 19957
+ },
+ "frozen_fit_labels": {
+  "slice_positives": 187,
+  "base_positives": 3786,
+  "positives_not_in_current_view": 0,
+  "by_cutoff": {
+   "2026-08-31": {
+    "slice_positives_first_published_after": 21,
+    "base_positives_first_published_after": 370
+   },
+   "2026-09-30": {
+    "slice_positives_first_published_after": 14,
+    "base_positives_first_published_after": 278
+   },
+   "2026-10-31": {
+    "slice_positives_first_published_after": 11,
+    "base_positives_first_published_after": 185
+   }
+  }
+ },
+ "leakage_arm": {
+  "gate_max_abs_difference_to_frozen_theta_all_labels": 1.734723475976807e-17,
+  "by_cutoff": {
+   "2026-08-31": {
+    "training_positives": 166,
+    "max_gradient": 5.132770044494889e-09,
+    "cosine_with_frozen_theta": 0.9674470096561287,
+    "signals_changing_sign": 1
+   },
+   "2026-09-30": {
+    "training_positives": 173,
+    "max_gradient": 6.3975546185516055e-09,
+    "cosine_with_frozen_theta": 0.9848870309162503,
+    "signals_changing_sign": 1
+   },
+   "2026-10-31": {
+    "training_positives": 176,
+    "max_gradient": 7.641821599699478e-06,
+    "cosine_with_frozen_theta": 0.9967784135339756,
+    "signals_changing_sign": 0
+   }
+  }
+ },
+ "cutoffs": {
+  "2026-08-31": {
+   "companies_with_rows": 5938,
+   "companies_with_a_read_signal": 5938,
+   "hosts": 16011,
+   "primary_companies": 4235,
+   "primary_mean_signals_read_per_company": 20.56245572609209,
+   "primary_share_reading_signal": {
+    "hsts_ativo": 1.0,
+    "csp_ativo": 1.0,
+    "x_content_type_options": 1.0,
+    "cert_self_signed": 0.9877,
+    "cert_expiracao": 0.983,
+    "headers_vazados": 1.0,
+    "cert_san_count": 0.9877,
+    "cdn_waf_count": 1.0,
+    "caa_ausente": 1.0,
+    "autenticacao_email": 1.0,
+    "dnssec_ausente": 0.9896,
+    "cookie_secure_ausente": 1.0,
+    "cookie_httponly_ausente": 1.0,
+    "cookie_samesite_fraco": 1.0,
+    "portas_administrativas_expostas": 1.0,
+    "admin_udp_exposto": 1.0,
+    "dominio_expiracao": 0.7197,
+    "dominio_locks_ausentes": 1.0,
+    "blast_radius_infra_publico": 0.9795,
+    "ocsp_stapling_ausente": 0.9152,
+    "tenancy_saas_cname": 1.0
+   },
+   "windows": {
+    "60_days": {
+     "kind": "preregistered",
+     "end": "2026-10-30",
+     "populations": {
+      "primary": {
+       "companies": 4235,
+       "events": 2,
+       "auc": {
+        "frozen_m3": {
+         "auc": 0.7763,
+         "ci95": [
+          0.6254,
+          0.9225
+         ]
+        },
+        "labels_up_to_cutoff_refit": {
+         "auc": 0.7577,
+         "ci95": [
+          0.5949,
+          0.9157
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.0185,
+          "ci95": [
+           0.0038,
+           0.0354
+          ]
+         }
+        },
+        "not_read_indicators_only": {
+         "auc": 0.7138,
+         "ci95": [
+          0.7026,
+          0.7249
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.0625,
+          "ci95": [
+           -0.09,
+           0.2123
+          ]
+         }
+        },
+        "number_of_hosts": {
+         "auc": 0.4689,
+         "ci95": [
+          0.4579,
+          0.4799
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.3073,
+          "ci95": [
+           0.1545,
+           0.4572
+          ]
+         }
+        }
+       },
+       "frozen_m3_probabilities": {
+        "brier": 0.000674281687023947,
+        "brier_constant_at_observed_rate_hindsight": 0.00047203199290781134,
+        "mean_predicted": 0.012933127253172349,
+        "observed_rate": 0.0004722550177095632,
+        "calibration_deciles": [
+         {
+          "mean_predicted": 0.004832,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 424
+         },
+         {
+          "mean_predicted": 0.00659,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 424
+         },
+         {
+          "mean_predicted": 0.007814,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 424
+         },
+         {
+          "mean_predicted": 0.0091,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 424
+         },
+         {
+          "mean_predicted": 0.010312,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 424
+         },
+         {
+          "mean_predicted": 0.011765,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 423
+         },
+         {
+          "mean_predicted": 0.013536,
+          "observed_rate": 0.002364,
+          "events": 1,
+          "companies": 423
+         },
+         {
+          "mean_predicted": 0.015843,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 423
+         },
+         {
+          "mean_predicted": 0.019816,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 423
+         },
+         {
+          "mean_predicted": 0.029785,
+          "observed_rate": 0.002364,
+          "events": 1,
+          "companies": 423
+         }
+        ],
+        "top_decile_lift": 5.005910165484633,
+        "top_decile_events": 1
+       }
+      },
+      "confirmatory_only": {
+       "companies": 1042,
+       "events": 1,
+       "auc": {
+        "frozen_m3": {
+         "auc": 0.8463,
+         "ci95": [
+          0.8242,
+          0.8674
+         ]
+        },
+        "labels_up_to_cutoff_refit": {
+         "auc": 0.8425,
+         "ci95": [
+          0.8204,
+          0.8646
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.0038,
+          "ci95": [
+           -0.0048,
+           0.0125
+          ]
+         }
+        },
+        "not_read_indicators_only": {
+         "auc": 0.4236,
+         "ci95": [
+          0.3943,
+          0.4529
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.4227,
+          "ci95": [
+           0.3889,
+           0.4563
+          ]
+         }
+        },
+        "number_of_hosts": {
+         "auc": 0.9039,
+         "ci95": [
+          0.8862,
+          0.9207
+         ],
+         "frozen_m3_minus_this": {
+          "difference": -0.0576,
+          "ci95": [
+           -0.0855,
+           -0.0298
+          ]
+         }
+        }
+       },
+       "frozen_m3_probabilities": {
+        "brier": 0.0011600072063343955,
+        "brier_constant_at_observed_rate_hindsight": 0.000958771887813558,
+        "mean_predicted": 0.01346299139453461,
+        "observed_rate": 0.0009596928982725527,
+        "calibration_deciles": [
+         {
+          "mean_predicted": 0.005003,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 105
+         },
+         {
+          "mean_predicted": 0.006844,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 105
+         },
+         {
+          "mean_predicted": 0.008293,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 104
+         },
+         {
+          "mean_predicted": 0.009429,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 104
+         },
+         {
+          "mean_predicted": 0.010624,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 104
+         },
+         {
+          "mean_predicted": 0.011949,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 104
+         },
+         {
+          "mean_predicted": 0.01412,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 104
+         },
+         {
+          "mean_predicted": 0.016538,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 104
+         },
+         {
+          "mean_predicted": 0.020968,
+          "observed_rate": 0.009615,
+          "events": 1,
+          "companies": 104
+         },
+         {
+          "mean_predicted": 0.031006,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 104
+         }
+        ],
+        "top_decile_lift": 0.0,
+        "top_decile_events": 0
+       }
+      },
+      "no_publication_up_to_cutoff": {
+       "companies": 4169,
+       "events": 2,
+       "auc": {
+        "frozen_m3": {
+         "auc": 0.779,
+         "ci95": [
+          0.6294,
+          0.9244
+         ]
+        },
+        "labels_up_to_cutoff_refit": {
+         "auc": 0.7607,
+         "ci95": [
+          0.5995,
+          0.9179
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.0182,
+          "ci95": [
+           0.0036,
+           0.0345
+          ]
+         }
+        },
+        "not_read_indicators_only": {
+         "auc": 0.7149,
+         "ci95": [
+          0.7037,
+          0.7259
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.0641,
+          "ci95": [
+           -0.0875,
+           0.2133
+          ]
+         }
+        },
+        "number_of_hosts": {
+         "auc": 0.4694,
+         "ci95": [
+          0.4579,
+          0.4806
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.3096,
+          "ci95": [
+           0.1581,
+           0.4587
+          ]
+         }
+        }
+       },
+       "frozen_m3_probabilities": {
+        "brier": 0.0006787167460398217,
+        "brier_constant_at_observed_rate_hindsight": 0.0004795012082751529,
+        "mean_predicted": 0.012856632285181677,
+        "observed_rate": 0.0004797313504437515,
+        "calibration_deciles": [
+         {
+          "mean_predicted": 0.004816,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 417
+         },
+         {
+          "mean_predicted": 0.006568,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 417
+         },
+         {
+          "mean_predicted": 0.00777,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 417
+         },
+         {
+          "mean_predicted": 0.009052,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 417
+         },
+         {
+          "mean_predicted": 0.010245,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 417
+         },
+         {
+          "mean_predicted": 0.011692,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 417
+         },
+         {
+          "mean_predicted": 0.013456,
+          "observed_rate": 0.002398,
+          "events": 1,
+          "companies": 417
+         },
+         {
+          "mean_predicted": 0.015748,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 417
+         },
+         {
+          "mean_predicted": 0.019669,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 417
+         },
+         {
+          "mean_predicted": 0.029592,
+          "observed_rate": 0.002404,
+          "events": 1,
+          "companies": 416
+         }
+        ],
+        "top_decile_lift": 5.010817307692308,
+        "top_decile_events": 1
+       }
+      }
+     }
+    },
+    "30_days": {
+     "kind": "exploratory",
+     "end": "2026-09-30",
+     "populations": {
+      "primary": {
+       "companies": 4235,
+       "events": 1,
+       "auc": {
+        "frozen_m3": {
+         "auc": 0.6353,
+         "ci95": [
+          0.6207,
+          0.6497
+         ]
+        },
+        "labels_up_to_cutoff_refit": {
+         "auc": 0.6051,
+         "ci95": [
+          0.59,
+          0.62
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.0302,
+          "ci95": [
+           0.0232,
+           0.0373
+          ]
+         }
+        },
+        "not_read_indicators_only": {
+         "auc": 0.7137,
+         "ci95": [
+          0.7027,
+          0.7247
+         ],
+         "frozen_m3_minus_this": {
+          "difference": -0.0784,
+          "ci95": [
+           -0.0957,
+           -0.0616
+          ]
+         }
+        },
+        "number_of_hosts": {
+         "auc": 0.4689,
+         "ci95": [
+          0.4578,
+          0.4797
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.1664,
+          "ci95": [
+           0.1495,
+           0.1839
+          ]
+         }
+        }
+       },
+       "frozen_m3_probabilities": {
+        "brier": 0.0004498815218388256,
+        "brier_constant_at_observed_rate_hindsight": 0.0002360717526543436,
+        "mean_predicted": 0.012933127253172349,
+        "observed_rate": 0.0002361275088547816,
+        "calibration_deciles": [
+         {
+          "mean_predicted": 0.004832,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 424
+         },
+         {
+          "mean_predicted": 0.00659,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 424
+         },
+         {
+          "mean_predicted": 0.007814,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 424
+         },
+         {
+          "mean_predicted": 0.0091,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 424
+         },
+         {
+          "mean_predicted": 0.010312,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 424
+         },
+         {
+          "mean_predicted": 0.011765,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 423
+         },
+         {
+          "mean_predicted": 0.013536,
+          "observed_rate": 0.002364,
+          "events": 1,
+          "companies": 423
+         },
+         {
+          "mean_predicted": 0.015843,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 423
+         },
+         {
+          "mean_predicted": 0.019816,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 423
+         },
+         {
+          "mean_predicted": 0.029785,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 423
+         }
+        ],
+        "top_decile_lift": 0.0,
+        "top_decile_events": 0
+       }
+      },
+      "confirmatory_only": {
+       "companies": 1042,
+       "events": 0
+      },
+      "no_publication_up_to_cutoff": {
+       "companies": 4169,
+       "events": 1,
+       "auc": {
+        "frozen_m3": {
+         "auc": 0.6389,
+         "ci95": [
+          0.6248,
+          0.6533
+         ]
+        },
+        "labels_up_to_cutoff_refit": {
+         "auc": 0.6092,
+         "ci95": [
+          0.5946,
+          0.624
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.0298,
+          "ci95": [
+           0.0228,
+           0.0369
+          ]
+         }
+        },
+        "not_read_indicators_only": {
+         "auc": 0.7149,
+         "ci95": [
+          0.7038,
+          0.7256
+         ],
+         "frozen_m3_minus_this": {
+          "difference": -0.0759,
+          "ci95": [
+           -0.0932,
+           -0.0584
+          ]
+         }
+        },
+        "number_of_hosts": {
+         "auc": 0.4694,
+         "ci95": [
+          0.458,
+          0.4807
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.1695,
+          "ci95": [
+           0.152,
+           0.1864
+          ]
+         }
+        }
+       },
+       "frozen_m3_probabilities": {
+        "brier": 0.0004507640716433265,
+        "brier_constant_at_observed_rate_hindsight": 0.0002398081396797261,
+        "mean_predicted": 0.012856632285181677,
+        "observed_rate": 0.00023986567522187575,
+        "calibration_deciles": [
+         {
+          "mean_predicted": 0.004816,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 417
+         },
+         {
+          "mean_predicted": 0.006568,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 417
+         },
+         {
+          "mean_predicted": 0.00777,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 417
+         },
+         {
+          "mean_predicted": 0.009052,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 417
+         },
+         {
+          "mean_predicted": 0.010245,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 417
+         },
+         {
+          "mean_predicted": 0.011692,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 417
+         },
+         {
+          "mean_predicted": 0.013456,
+          "observed_rate": 0.002398,
+          "events": 1,
+          "companies": 417
+         },
+         {
+          "mean_predicted": 0.015748,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 417
+         },
+         {
+          "mean_predicted": 0.019669,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 417
+         },
+         {
+          "mean_predicted": 0.029592,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 416
+         }
+        ],
+        "top_decile_lift": 0.0,
+        "top_decile_events": 0
+       }
+      }
+     }
+    }
+   }
+  },
+  "2026-09-30": {
+   "companies_with_rows": 47788,
+   "companies_with_a_read_signal": 47616,
+   "hosts": 200109,
+   "primary_companies": 34570,
+   "primary_mean_signals_read_per_company": 19.642464564651434,
+   "primary_share_reading_signal": {
+    "hsts_ativo": 0.9726,
+    "csp_ativo": 0.9726,
+    "x_content_type_options": 0.9726,
+    "cert_self_signed": 0.972,
+    "cert_expiracao": 0.9714,
+    "headers_vazados": 0.9726,
+    "cert_san_count": 0.972,
+    "cdn_waf_count": 0.9726,
+    "caa_ausente": 0.9999,
+    "autenticacao_email": 0.9999,
+    "dnssec_ausente": 0.9952,
+    "cookie_secure_ausente": 0.9726,
+    "cookie_httponly_ausente": 0.9726,
+    "cookie_samesite_fraco": 0.9726,
+    "portas_administrativas_expostas": 0.9999,
+    "admin_udp_exposto": 0.9999,
+    "dominio_expiracao": 0.4071,
+    "dominio_locks_ausentes": 0.788,
+    "blast_radius_infra_publico": 0.9629,
+    "ocsp_stapling_ausente": 0.8213,
+    "tenancy_saas_cname": 0.9726
+   },
+   "windows": {
+    "60_days": {
+     "kind": "preregistered",
+     "end": "2026-11-29",
+     "populations": {
+      "primary": {
+       "companies": 34570,
+       "events": 78,
+       "auc": {
+        "frozen_m3": {
+         "auc": 0.5093,
+         "ci95": [
+          0.4466,
+          0.5716
+         ]
+        },
+        "labels_up_to_cutoff_refit": {
+         "auc": 0.5038,
+         "ci95": [
+          0.4409,
+          0.5671
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.0055,
+          "ci95": [
+           -0.0059,
+           0.0171
+          ]
+         }
+        },
+        "not_read_indicators_only": {
+         "auc": 0.4717,
+         "ci95": [
+          0.4131,
+          0.5319
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.0376,
+          "ci95": [
+           -0.0146,
+           0.0887
+          ]
+         }
+        },
+        "number_of_hosts": {
+         "auc": 0.6067,
+         "ci95": [
+          0.5345,
+          0.6767
+         ],
+         "frozen_m3_minus_this": {
+          "difference": -0.0974,
+          "ci95": [
+           -0.1698,
+           -0.0223
+          ]
+         }
+        }
+       },
+       "frozen_m3_probabilities": {
+        "brier": 0.0023478324406591227,
+        "brier_constant_at_observed_rate_hindsight": 0.0022512007305924456,
+        "mean_predicted": 0.010063752620515199,
+        "observed_rate": 0.002256291582296789,
+        "calibration_deciles": [
+         {
+          "mean_predicted": 0.003951,
+          "observed_rate": 0.003182,
+          "events": 11,
+          "companies": 3457
+         },
+         {
+          "mean_predicted": 0.00516,
+          "observed_rate": 0.001736,
+          "events": 6,
+          "companies": 3457
+         },
+         {
+          "mean_predicted": 0.006166,
+          "observed_rate": 0.000868,
+          "events": 3,
+          "companies": 3457
+         },
+         {
+          "mean_predicted": 0.007083,
+          "observed_rate": 0.002025,
+          "events": 7,
+          "companies": 3457
+         },
+         {
+          "mean_predicted": 0.008103,
+          "observed_rate": 0.002025,
+          "events": 7,
+          "companies": 3457
+         },
+         {
+          "mean_predicted": 0.009187,
+          "observed_rate": 0.002314,
+          "events": 8,
+          "companies": 3457
+         },
+         {
+          "mean_predicted": 0.010422,
+          "observed_rate": 0.004628,
+          "events": 16,
+          "companies": 3457
+         },
+         {
+          "mean_predicted": 0.011964,
+          "observed_rate": 0.002314,
+          "events": 8,
+          "companies": 3457
+         },
+         {
+          "mean_predicted": 0.014824,
+          "observed_rate": 0.001736,
+          "events": 6,
+          "companies": 3457
+         },
+         {
+          "mean_predicted": 0.023777,
+          "observed_rate": 0.001736,
+          "events": 6,
+          "companies": 3457
+         }
+        ],
+        "top_decile_lift": 0.7692307692307693,
+        "top_decile_events": 6
+       }
+      },
+      "confirmatory_only": {
+       "companies": 8464,
+       "events": 10,
+       "auc": {
+        "frozen_m3": {
+         "auc": 0.5204,
+         "ci95": [
+          0.2652,
+          0.7705
+         ]
+        },
+        "labels_up_to_cutoff_refit": {
+         "auc": 0.5377,
+         "ci95": [
+          0.2848,
+          0.7826
+         ],
+         "frozen_m3_minus_this": {
+          "difference": -0.0173,
+          "ci95": [
+           -0.0385,
+           -0.002
+          ]
+         }
+        },
+        "not_read_indicators_only": {
+         "auc": 0.5844,
+         "ci95": [
+          0.3944,
+          0.7574
+         ],
+         "frozen_m3_minus_this": {
+          "difference": -0.0641,
+          "ci95": [
+           -0.205,
+           0.0722
+          ]
+         }
+        },
+        "number_of_hosts": {
+         "auc": 0.4434,
+         "ci95": [
+          0.2782,
+          0.6204
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.077,
+          "ci95": [
+           -0.1363,
+           0.2963
+          ]
+         }
+        }
+       },
+       "frozen_m3_probabilities": {
+        "brier": 0.0012949345378456014,
+        "brier_constant_at_observed_rate_hindsight": 0.00118007859820398,
+        "mean_predicted": 0.010254117946394683,
+        "observed_rate": 0.0011814744801512287,
+        "calibration_deciles": [
+         {
+          "mean_predicted": 0.004021,
+          "observed_rate": 0.003542,
+          "events": 3,
+          "companies": 847
+         },
+         {
+          "mean_predicted": 0.005271,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 847
+         },
+         {
+          "mean_predicted": 0.006273,
+          "observed_rate": 0.002361,
+          "events": 2,
+          "companies": 847
+         },
+         {
+          "mean_predicted": 0.007181,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 847
+         },
+         {
+          "mean_predicted": 0.008182,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 846
+         },
+         {
+          "mean_predicted": 0.009256,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 846
+         },
+         {
+          "mean_predicted": 0.010548,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 846
+         },
+         {
+          "mean_predicted": 0.012157,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 846
+         },
+         {
+          "mean_predicted": 0.015189,
+          "observed_rate": 0.003546,
+          "events": 3,
+          "companies": 846
+         },
+         {
+          "mean_predicted": 0.024483,
+          "observed_rate": 0.002364,
+          "events": 2,
+          "companies": 846
+         }
+        ],
+        "top_decile_lift": 2.000945626477541,
+        "top_decile_events": 2
+       }
+      },
+      "no_publication_up_to_cutoff": {
+       "companies": 33741,
+       "events": 59,
+       "auc": {
+        "frozen_m3": {
+         "auc": 0.5134,
+         "ci95": [
+          0.4451,
+          0.5808
+         ]
+        },
+        "labels_up_to_cutoff_refit": {
+         "auc": 0.508,
+         "ci95": [
+          0.4392,
+          0.576
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.0054,
+          "ci95": [
+           -0.0075,
+           0.0186
+          ]
+         }
+        },
+        "not_read_indicators_only": {
+         "auc": 0.4835,
+         "ci95": [
+          0.4138,
+          0.5537
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.03,
+          "ci95": [
+           -0.0325,
+           0.0914
+          ]
+         }
+        },
+        "number_of_hosts": {
+         "auc": 0.5934,
+         "ci95": [
+          0.512,
+          0.6741
+         ],
+         "frozen_m3_minus_this": {
+          "difference": -0.08,
+          "ci95": [
+           -0.1706,
+           0.0104
+          ]
+         }
+        }
+       },
+       "frozen_m3_probabilities": {
+        "brier": 0.0018495630466546994,
+        "brier_constant_at_observed_rate_hindsight": 0.0017455567928551412,
+        "mean_predicted": 0.010039945909146477,
+        "observed_rate": 0.0017486144453335705,
+        "calibration_deciles": [
+         {
+          "mean_predicted": 0.003945,
+          "observed_rate": 0.001778,
+          "events": 6,
+          "companies": 3375
+         },
+         {
+          "mean_predicted": 0.005147,
+          "observed_rate": 0.001778,
+          "events": 6,
+          "companies": 3374
+         },
+         {
+          "mean_predicted": 0.006148,
+          "observed_rate": 0.000889,
+          "events": 3,
+          "companies": 3374
+         },
+         {
+          "mean_predicted": 0.007065,
+          "observed_rate": 0.001482,
+          "events": 5,
+          "companies": 3374
+         },
+         {
+          "mean_predicted": 0.008079,
+          "observed_rate": 0.001482,
+          "events": 5,
+          "companies": 3374
+         },
+         {
+          "mean_predicted": 0.009163,
+          "observed_rate": 0.002371,
+          "events": 8,
+          "companies": 3374
+         },
+         {
+          "mean_predicted": 0.010399,
+          "observed_rate": 0.003557,
+          "events": 12,
+          "companies": 3374
+         },
+         {
+          "mean_predicted": 0.01195,
+          "observed_rate": 0.001482,
+          "events": 5,
+          "companies": 3374
+         },
+         {
+          "mean_predicted": 0.014802,
+          "observed_rate": 0.001482,
+          "events": 5,
+          "companies": 3374
+         },
+         {
+          "mean_predicted": 0.023704,
+          "observed_rate": 0.001186,
+          "events": 4,
+          "companies": 3374
+         }
+        ],
+        "top_decile_lift": 0.6779861955331397,
+        "top_decile_events": 4
+       }
+      }
+     }
+    },
+    "30_days": {
+     "kind": "exploratory",
+     "end": "2026-10-30",
+     "populations": {
+      "primary": {
+       "companies": 34570,
+       "events": 29,
+       "auc": {
+        "frozen_m3": {
+         "auc": 0.5278,
+         "ci95": [
+          0.4281,
+          0.6293
+         ]
+        },
+        "labels_up_to_cutoff_refit": {
+         "auc": 0.525,
+         "ci95": [
+          0.4206,
+          0.6294
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.0027,
+          "ci95": [
+           -0.0135,
+           0.0191
+          ]
+         }
+        },
+        "not_read_indicators_only": {
+         "auc": 0.5067,
+         "ci95": [
+          0.4159,
+          0.5991
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.021,
+          "ci95": [
+           -0.0605,
+           0.0976
+          ]
+         }
+        },
+        "number_of_hosts": {
+         "auc": 0.6135,
+         "ci95": [
+          0.4881,
+          0.7299
+         ],
+         "frozen_m3_minus_this": {
+          "difference": -0.0857,
+          "ci95": [
+           -0.2154,
+           0.0534
+          ]
+         }
+        }
+       },
+       "frozen_m3_probabilities": {
+        "brier": 0.0009574593852562859,
+        "brier_constant_at_observed_rate_hindsight": 0.0008381739238777094,
+        "mean_predicted": 0.010063752620515199,
+        "observed_rate": 0.0008388776395718831,
+        "calibration_deciles": [
+         {
+          "mean_predicted": 0.003951,
+          "observed_rate": 0.000579,
+          "events": 2,
+          "companies": 3457
+         },
+         {
+          "mean_predicted": 0.00516,
+          "observed_rate": 0.001157,
+          "events": 4,
+          "companies": 3457
+         },
+         {
+          "mean_predicted": 0.006166,
+          "observed_rate": 0.000579,
+          "events": 2,
+          "companies": 3457
+         },
+         {
+          "mean_predicted": 0.007083,
+          "observed_rate": 0.000289,
+          "events": 1,
+          "companies": 3457
+         },
+         {
+          "mean_predicted": 0.008103,
+          "observed_rate": 0.000868,
+          "events": 3,
+          "companies": 3457
+         },
+         {
+          "mean_predicted": 0.009187,
+          "observed_rate": 0.001157,
+          "events": 4,
+          "companies": 3457
+         },
+         {
+          "mean_predicted": 0.010422,
+          "observed_rate": 0.001446,
+          "events": 5,
+          "companies": 3457
+         },
+         {
+          "mean_predicted": 0.011964,
+          "observed_rate": 0.000868,
+          "events": 3,
+          "companies": 3457
+         },
+         {
+          "mean_predicted": 0.014824,
+          "observed_rate": 0.000579,
+          "events": 2,
+          "companies": 3457
+         },
+         {
+          "mean_predicted": 0.023777,
+          "observed_rate": 0.000868,
+          "events": 3,
+          "companies": 3457
+         }
+        ],
+        "top_decile_lift": 1.0344827586206897,
+        "top_decile_events": 3
+       }
+      },
+      "confirmatory_only": {
+       "companies": 8464,
+       "events": 3,
+       "auc": {
+        "frozen_m3": {
+         "auc": 0.412,
+         "ci95": [
+          0.0897,
+          0.9285
+         ]
+        },
+        "labels_up_to_cutoff_refit": {
+         "auc": 0.4213,
+         "ci95": [
+          0.1118,
+          0.9293
+         ],
+         "frozen_m3_minus_this": {
+          "difference": -0.0093,
+          "ci95": [
+           -0.0234,
+           -0.0001
+          ]
+         }
+        },
+        "not_read_indicators_only": {
+         "auc": 0.3919,
+         "ci95": [
+          0.1021,
+          0.6504
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.0201,
+          "ci95": [
+           -0.2102,
+           0.2825
+          ]
+         }
+        },
+        "number_of_hosts": {
+         "auc": 0.5145,
+         "ci95": [
+          0.1652,
+          0.8722
+         ],
+         "frozen_m3_minus_this": {
+          "difference": -0.1025,
+          "ci95": [
+           -0.2926,
+           0.0595
+          ]
+         }
+        }
+       },
+       "frozen_m3_probabilities": {
+        "brier": 0.0004892995415023533,
+        "brier_constant_at_observed_rate_hindsight": 0.00035431671467011625,
+        "mean_predicted": 0.010254117946394683,
+        "observed_rate": 0.00035444234404536864,
+        "calibration_deciles": [
+         {
+          "mean_predicted": 0.004021,
+          "observed_rate": 0.001181,
+          "events": 1,
+          "companies": 847
+         },
+         {
+          "mean_predicted": 0.005271,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 847
+         },
+         {
+          "mean_predicted": 0.006273,
+          "observed_rate": 0.001181,
+          "events": 1,
+          "companies": 847
+         },
+         {
+          "mean_predicted": 0.007181,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 847
+         },
+         {
+          "mean_predicted": 0.008182,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 846
+         },
+         {
+          "mean_predicted": 0.009256,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 846
+         },
+         {
+          "mean_predicted": 0.010548,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 846
+         },
+         {
+          "mean_predicted": 0.012157,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 846
+         },
+         {
+          "mean_predicted": 0.015189,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 846
+         },
+         {
+          "mean_predicted": 0.024483,
+          "observed_rate": 0.001182,
+          "events": 1,
+          "companies": 846
+         }
+        ],
+        "top_decile_lift": 3.3349093774625684,
+        "top_decile_events": 1
+       }
+      },
+      "no_publication_up_to_cutoff": {
+       "companies": 33741,
+       "events": 26,
+       "auc": {
+        "frozen_m3": {
+         "auc": 0.5102,
+         "ci95": [
+          0.4048,
+          0.618
+         ]
+        },
+        "labels_up_to_cutoff_refit": {
+         "auc": 0.5039,
+         "ci95": [
+          0.3944,
+          0.6162
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.0064,
+          "ci95": [
+           -0.012,
+           0.0233
+          ]
+         }
+        },
+        "not_read_indicators_only": {
+         "auc": 0.4957,
+         "ci95": [
+          0.3962,
+          0.5966
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.0145,
+          "ci95": [
+           -0.0782,
+           0.1014
+          ]
+         }
+        },
+        "number_of_hosts": {
+         "auc": 0.6,
+         "ci95": [
+          0.4672,
+          0.7301
+         ],
+         "frozen_m3_minus_this": {
+          "difference": -0.0898,
+          "ci95": [
+           -0.2407,
+           0.0664
+          ]
+         }
+        }
+       },
+       "frozen_m3_probabilities": {
+        "brier": 0.0008906750492442197,
+        "brier_constant_at_observed_rate_hindsight": 0.0007699820701138405,
+        "mean_predicted": 0.010039945909146477,
+        "observed_rate": 0.0007705758572656412,
+        "calibration_deciles": [
+         {
+          "mean_predicted": 0.003945,
+          "observed_rate": 0.000593,
+          "events": 2,
+          "companies": 3375
+         },
+         {
+          "mean_predicted": 0.005147,
+          "observed_rate": 0.001186,
+          "events": 4,
+          "companies": 3374
+         },
+         {
+          "mean_predicted": 0.006148,
+          "observed_rate": 0.000593,
+          "events": 2,
+          "companies": 3374
+         },
+         {
+          "mean_predicted": 0.007065,
+          "observed_rate": 0.000296,
+          "events": 1,
+          "companies": 3374
+         },
+         {
+          "mean_predicted": 0.008079,
+          "observed_rate": 0.000593,
+          "events": 2,
+          "companies": 3374
+         },
+         {
+          "mean_predicted": 0.009163,
+          "observed_rate": 0.001186,
+          "events": 4,
+          "companies": 3374
+         },
+         {
+          "mean_predicted": 0.010399,
+          "observed_rate": 0.001186,
+          "events": 4,
+          "companies": 3374
+         },
+         {
+          "mean_predicted": 0.01195,
+          "observed_rate": 0.000593,
+          "events": 2,
+          "companies": 3374
+         },
+         {
+          "mean_predicted": 0.014802,
+          "observed_rate": 0.000889,
+          "events": 3,
+          "companies": 3374
+         },
+         {
+          "mean_predicted": 0.023704,
+          "observed_rate": 0.000593,
+          "events": 2,
+          "companies": 3374
+         }
+        ],
+        "top_decile_lift": 0.7692535680087547,
+        "top_decile_events": 2
+       }
+      }
+     }
+    }
+   }
+  },
+  "2026-10-31": {
+   "companies_with_rows": 156012,
+   "companies_with_a_read_signal": 155772,
+   "hosts": 1311053,
+   "primary_companies": 111901,
+   "primary_mean_signals_read_per_company": 16.873504258228255,
+   "primary_share_reading_signal": {
+    "hsts_ativo": 0.7883,
+    "csp_ativo": 0.7883,
+    "x_content_type_options": 0.7883,
+    "cert_self_signed": 0.7729,
+    "cert_expiracao": 0.7727,
+    "headers_vazados": 0.7883,
+    "cert_san_count": 0.7729,
+    "cdn_waf_count": 0.7883,
+    "caa_ausente": 0.9976,
+    "autenticacao_email": 0.9976,
+    "dnssec_ausente": 0.9916,
+    "cookie_secure_ausente": 0.7883,
+    "cookie_httponly_ausente": 0.7883,
+    "cookie_samesite_fraco": 0.7883,
+    "portas_administrativas_expostas": 0.9979,
+    "admin_udp_exposto": 0.9835,
+    "dominio_expiracao": 0.3937,
+    "dominio_locks_ausentes": 0.7331,
+    "blast_radius_infra_publico": 0.8062,
+    "ocsp_stapling_ausente": 0.5589,
+    "tenancy_saas_cname": 0.7883
+   },
+   "windows": {
+    "60_days": {
+     "kind": "preregistered",
+     "end": "2026-12-30",
+     "status": "not estimable: window incomplete"
+    },
+    "30_days": {
+     "kind": "exploratory",
+     "end": "2026-11-30",
+     "populations": {
+      "primary": {
+       "companies": 111901,
+       "events": 97,
+       "auc": {
+        "frozen_m3": {
+         "auc": 0.6757,
+         "ci95": [
+          0.622,
+          0.7276
+         ]
+        },
+        "labels_up_to_cutoff_refit": {
+         "auc": 0.6762,
+         "ci95": [
+          0.6232,
+          0.7275
+         ],
+         "frozen_m3_minus_this": {
+          "difference": -0.0005,
+          "ci95": [
+           -0.0037,
+           0.0026
+          ]
+         }
+        },
+        "not_read_indicators_only": {
+         "auc": 0.6633,
+         "ci95": [
+          0.6127,
+          0.7124
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.0123,
+          "ci95": [
+           -0.0252,
+           0.0507
+          ]
+         }
+        },
+        "number_of_hosts": {
+         "auc": 0.6028,
+         "ci95": [
+          0.5414,
+          0.6635
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.0729,
+          "ci95": [
+           0.0067,
+           0.1382
+          ]
+         }
+        }
+       },
+       "frozen_m3_probabilities": {
+        "brier": 0.0009767506812015203,
+        "brier_constant_at_observed_rate_hindsight": 0.000866086243624629,
+        "mean_predicted": 0.009177326810129153,
+        "observed_rate": 0.0008668376511380596,
+        "calibration_deciles": [
+         {
+          "mean_predicted": 0.003251,
+          "observed_rate": 8.9e-05,
+          "events": 1,
+          "companies": 11191
+         },
+         {
+          "mean_predicted": 0.003859,
+          "observed_rate": 0.000715,
+          "events": 8,
+          "companies": 11190
+         },
+         {
+          "mean_predicted": 0.004666,
+          "observed_rate": 0.000357,
+          "events": 4,
+          "companies": 11190
+         },
+         {
+          "mean_predicted": 0.005483,
+          "observed_rate": 0.000626,
+          "events": 7,
+          "companies": 11190
+         },
+         {
+          "mean_predicted": 0.00646,
+          "observed_rate": 0.000357,
+          "events": 4,
+          "companies": 11190
+         },
+         {
+          "mean_predicted": 0.007623,
+          "observed_rate": 0.000536,
+          "events": 6,
+          "companies": 11190
+         },
+         {
+          "mean_predicted": 0.009073,
+          "observed_rate": 0.00143,
+          "events": 16,
+          "companies": 11190
+         },
+         {
+          "mean_predicted": 0.011047,
+          "observed_rate": 0.001072,
+          "events": 12,
+          "companies": 11190
+         },
+         {
+          "mean_predicted": 0.014444,
+          "observed_rate": 0.001162,
+          "events": 13,
+          "companies": 11190
+         },
+         {
+          "mean_predicted": 0.025867,
+          "observed_rate": 0.002324,
+          "events": 26,
+          "companies": 11190
+         }
+        ],
+        "top_decile_lift": 2.6804363247745133,
+        "top_decile_events": 26
+       }
+      },
+      "confirmatory_only": {
+       "companies": 27592,
+       "events": 18,
+       "auc": {
+        "frozen_m3": {
+         "auc": 0.6426,
+         "ci95": [
+          0.5198,
+          0.7545
+         ]
+        },
+        "labels_up_to_cutoff_refit": {
+         "auc": 0.6449,
+         "ci95": [
+          0.5209,
+          0.7564
+         ],
+         "frozen_m3_minus_this": {
+          "difference": -0.0023,
+          "ci95": [
+           -0.0089,
+           0.0044
+          ]
+         }
+        },
+        "not_read_indicators_only": {
+         "auc": 0.6238,
+         "ci95": [
+          0.5035,
+          0.7404
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.0187,
+          "ci95": [
+           -0.0638,
+           0.1131
+          ]
+         }
+        },
+        "number_of_hosts": {
+         "auc": 0.4406,
+         "ci95": [
+          0.3226,
+          0.5591
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.202,
+          "ci95": [
+           0.0342,
+           0.3511
+          ]
+         }
+        }
+       },
+       "frozen_m3_probabilities": {
+        "brier": 0.0007696362016868976,
+        "brier_constant_at_observed_rate_hindsight": 0.0006519374262805216,
+        "mean_predicted": 0.009133374824068832,
+        "observed_rate": 0.0006523630037692085,
+        "calibration_deciles": [
+         {
+          "mean_predicted": 0.003238,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 2760
+         },
+         {
+          "mean_predicted": 0.003851,
+          "observed_rate": 0.000362,
+          "events": 1,
+          "companies": 2760
+         },
+         {
+          "mean_predicted": 0.00466,
+          "observed_rate": 0.000362,
+          "events": 1,
+          "companies": 2759
+         },
+         {
+          "mean_predicted": 0.005473,
+          "observed_rate": 0.000362,
+          "events": 1,
+          "companies": 2759
+         },
+         {
+          "mean_predicted": 0.00643,
+          "observed_rate": 0.000725,
+          "events": 2,
+          "companies": 2759
+         },
+         {
+          "mean_predicted": 0.007548,
+          "observed_rate": 0.001087,
+          "events": 3,
+          "companies": 2759
+         },
+         {
+          "mean_predicted": 0.008985,
+          "observed_rate": 0.0,
+          "events": 0,
+          "companies": 2759
+         },
+         {
+          "mean_predicted": 0.010965,
+          "observed_rate": 0.000725,
+          "events": 2,
+          "companies": 2759
+         },
+         {
+          "mean_predicted": 0.014392,
+          "observed_rate": 0.002537,
+          "events": 7,
+          "companies": 2759
+         },
+         {
+          "mean_predicted": 0.025795,
+          "observed_rate": 0.000362,
+          "events": 1,
+          "companies": 2759
+         }
+        ],
+        "top_decile_lift": 0.5555958277959003,
+        "top_decile_events": 1
+       }
+      },
+      "no_publication_up_to_cutoff": {
+       "companies": 110031,
+       "events": 77,
+       "auc": {
+        "frozen_m3": {
+         "auc": 0.6739,
+         "ci95": [
+          0.6153,
+          0.7293
+         ]
+        },
+        "labels_up_to_cutoff_refit": {
+         "auc": 0.675,
+         "ci95": [
+          0.6177,
+          0.7294
+         ],
+         "frozen_m3_minus_this": {
+          "difference": -0.0011,
+          "ci95": [
+           -0.0049,
+           0.0027
+          ]
+         }
+        },
+        "not_read_indicators_only": {
+         "auc": 0.6594,
+         "ci95": [
+          0.601,
+          0.7155
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.0145,
+          "ci95": [
+           -0.0279,
+           0.0579
+          ]
+         }
+        },
+        "number_of_hosts": {
+         "auc": 0.5994,
+         "ci95": [
+          0.5315,
+          0.6632
+         ],
+         "frozen_m3_minus_this": {
+          "difference": 0.0745,
+          "ci95": [
+           -0.0039,
+           0.1529
+          ]
+         }
+        }
+       },
+       "frozen_m3_probabilities": {
+        "brier": 0.0008128954535611107,
+        "brier_constant_at_observed_rate_hindsight": 0.0006993130589172178,
+        "mean_predicted": 0.00912445885931978,
+        "observed_rate": 0.0006998027828521053,
+        "calibration_deciles": [
+         {
+          "mean_predicted": 0.003248,
+          "observed_rate": 9.1e-05,
+          "events": 1,
+          "companies": 11004
+         },
+         {
+          "mean_predicted": 0.003849,
+          "observed_rate": 0.000454,
+          "events": 5,
+          "companies": 11003
+         },
+         {
+          "mean_predicted": 0.004653,
+          "observed_rate": 0.000273,
+          "events": 3,
+          "companies": 11003
+         },
+         {
+          "mean_predicted": 0.005458,
+          "observed_rate": 0.000545,
+          "events": 6,
+          "companies": 11003
+         },
+         {
+          "mean_predicted": 0.006433,
+          "observed_rate": 0.000364,
+          "events": 4,
+          "companies": 11003
+         },
+         {
+          "mean_predicted": 0.007581,
+          "observed_rate": 0.000454,
+          "events": 5,
+          "companies": 11003
+         },
+         {
+          "mean_predicted": 0.009021,
+          "observed_rate": 0.001272,
+          "events": 14,
+          "companies": 11003
+         },
+         {
+          "mean_predicted": 0.010979,
+          "observed_rate": 0.000909,
+          "events": 10,
+          "companies": 11003
+         },
+         {
+          "mean_predicted": 0.01434,
+          "observed_rate": 0.000909,
+          "events": 10,
+          "companies": 11003
+         },
+         {
+          "mean_predicted": 0.025684,
+          "observed_rate": 0.001727,
+          "events": 19,
+          "companies": 11003
+         }
+        ],
+        "top_decile_lift": 2.4675548935296274,
+        "top_decile_events": 19
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "preregistered_decision": {
+  "cutoffs_estimable": 2,
+  "confirm": false,
+  "refute": false,
+  "result": "inconclusive"
+ }
+}

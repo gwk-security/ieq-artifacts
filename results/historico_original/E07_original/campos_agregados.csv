@@ -1,0 +1,62 @@
+campo,valor,n
+estado_hybrid_kex_suportado,booleano,227897
+estado_hybrid_kex_suportado,ausente,55765
+estado_hybrid_kex_suportado,nulo,790
+estado_kex_negociado,grupo,227897
+estado_kex_negociado,ausente,55765
+estado_kex_negociado,nulo,790
+valor_kex_negociado,X25519MLKEM768,116583
+valor_kex_negociado,X25519,90495
+valor_kex_negociado,__missing__,55765
+valor_kex_negociado,ECDH,20433
+valor_kex_negociado,DH,378
+valor_kex_negociado,<20 (supressos),<20
+kex_observados,[],110360
+kex_observados,"['secp256r1', 'X25519']",45468
+kex_observados,"['X25519', 'secp256r1']",31840
+kex_observados,"['ECDHE', 'RSA']",14841
+kex_observados,['X25519'],4338
+kex_observados,['secp256r1'],3308
+kex_observados,"['DH', 'secp256r1', 'X25519']",2980
+kex_observados,"['secp256r1', 'X25519', 'DH']",2890
+kex_observados,"['X25519', 'secp256r1', 'DH']",1738
+kex_observados,"['X25519', 'DH', 'secp256r1']",1547
+kex_observados,"['secp256r1', 'DH', 'X25519']",1306
+kex_observados,"['DH', 'X25519', 'secp256r1']",1250
+kex_observados,"['secp256r1', 'DH']",853
+kex_observados,"['secp384r1', 'DH']",850
+kex_observados,"['DH', 'secp256r1']",763
+kex_observados,['ECDHE'],734
+kex_observados,"['DH', 'secp384r1']",583
+kex_observados,"['secp521r1', 'secp256r1']",410
+kex_observados,"['secp256r1', 'secp521r1']",295
+kex_observados,"['secp384r1', 'secp256r1']",237
+kex_observados,"['secp256r1', 'secp384r1']",208
+kex_observados,['secp384r1'],207
+kex_observados,"['DHE', 'RSA']",102
+kex_observados,"['secp256r1', 'secp384r1', 'DH']",90
+kex_observados,['secp521r1'],89
+kex_observados,"['DH', 'secp384r1', 'secp256r1']",86
+kex_observados,"['secp384r1', 'secp256r1', 'DH']",81
+kex_observados,"['secp384r1', 'DH', 'secp256r1']",73
+kex_observados,"['DH', 'secp256r1', 'secp384r1']",72
+kex_observados,"['X25519', 'secp384r1']",71
+kex_observados,"['secp384r1', 'X25519']",68
+kex_observados,"['secp256r1', 'DH', 'secp384r1']",58
+kex_observados,"['secp256r1', 'secp384r1', 'X25519']",53
+kex_observados,"['secp256r1', 'X25519', 'secp384r1']",42
+kex_observados,"['X25519', 'secp384r1', 'secp256r1']",38
+kex_observados,"['secp384r1', 'X25519', 'secp256r1']",36
+kex_observados,"['secp384r1', 'secp256r1', 'X25519']",30
+kex_observados,"['secp384r1', 'X25519', 'DH', 'secp256r1']",30
+kex_observados,"['secp521r1', 'DH', 'X25519', 'X448']",30
+kex_observados,"['DH', 'secp521r1', 'X448', 'X25519']",26
+kex_observados,"['X25519', 'secp521r1', 'X448', 'DH']",25
+kex_observados,"['secp521r1', 'X25519']",25
+kex_observados,"['secp384r1', 'secp256r1', 'X25519', 'DH']",23
+kex_observados,"['secp256r1', 'secp384r1', 'DH', 'X25519']",22
+kex_observados,"['secp521r1', 'X448', 'X25519', 'DH']",21
+kex_observados,"['DH', 'secp256r1', 'secp384r1', 'X25519']",20
+kex_observados,"['X25519', 'secp521r1']",20
+kex_observados,"['X25519', 'secp256r1', 'secp384r1']",20
+kex_observados,<20 (supressos),<20

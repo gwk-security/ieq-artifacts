@@ -1,0 +1,49 @@
+{
+  "desenho": {
+    "pares_quase_iguais": [
+      {
+        "grupos": [
+          [
+            "cert_self_signed"
+          ],
+          [
+            "cert_san_count"
+          ]
+        ],
+        "empresas_que_diferem": 2,
+        "positivos": 0,
+        "probabilidade_de_fundir": 0.13532103716744281
+      }
+    ],
+    "replicas_em_que_fusao_e_reprovacao_coincidem": 200,
+    "replicas": 200
+  },
+  "aparelho": {
+    "replicas_admitidas_nos_dois": 54,
+    "acima_de_0_001": 20,
+    "maior_diferenca_de_coeficiente": {
+      "0.5": 9.745137318235148e-07,
+      "0.9": 0.02744053971397538,
+      "1": 0.06443668282688278
+    },
+    "diferenca_mediana_de_E": {
+      "0.5": 7.987644177753772e-07,
+      "0.9": 0.010475408755460592,
+      "1": 0.028625666879554923
+    },
+    "diferenca_media_de_E": {
+      "0.5": 7.995101691468627e-07,
+      "0.9": 0.011649603614669069,
+      "1": 0.028310990169920842
+    },
+    "hosts_usados": 75147,
+    "repeticao_gpu": {
+      "replicas": 3,
+      "maior_diferenca_de_coeficiente": 4.26209501502503e-09
+    }
+  },
+  "referencia": {
+    "contra_congelado": 2.7755575615628914e-17,
+    "contra_reajuste_cpu_publicado": 0.005372767933781122
+  }
+}

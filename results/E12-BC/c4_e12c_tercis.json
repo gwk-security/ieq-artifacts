@@ -1,0 +1,56 @@
+{
+  "label": "complementary; frozen E12-C result unchanged; descriptive only, no test",
+  "source_commit": "504356d",
+  "source_git_blob": "70da32edbe7272c90edb537d71da44b08498c0e4",
+  "tercile_cuts_hosts": [
+    2,
+    3
+  ],
+  "terciles": {
+    "T1": {
+      "eligible": 123623,
+      "in_band": 43136,
+      "strata": 14,
+      "recorded_companies": 2032,
+      "observed_in_band": 840,
+      "expected_uniform": 709.029485,
+      "expected_conditional": 664.866254
+    },
+    "T2": {
+      "eligible": 34592,
+      "in_band": 15815,
+      "strata": 14,
+      "recorded_companies": 768,
+      "observed_in_band": 382,
+      "expected_uniform": 351.119334,
+      "expected_conditional": 319.764434
+    },
+    "T3": {
+      "eligible": 78451,
+      "in_band": 43126,
+      "strata": 14,
+      "recorded_companies": 2831,
+      "observed_in_band": 1797,
+      "expected_uniform": 1556.254299,
+      "expected_conditional": 1497.294793
+    }
+  },
+  "whole_frame_sector_conditional": {
+    "eligible": 236666,
+    "in_band": 102077,
+    "strata": 14,
+    "recorded_companies": 5631,
+    "observed_in_band": 3019,
+    "expected_uniform": 2428.720589,
+    "expected_conditional": 2294.960032
+  },
+  "whole_frame_sector_x_tercile_conditional": {
+    "eligible": 236666,
+    "in_band": 102077,
+    "strata": 42,
+    "recorded_companies": 5631,
+    "observed_in_band": 3019,
+    "expected_uniform": 2428.720589,
+    "expected_conditional": 2481.925482
+  }
+}

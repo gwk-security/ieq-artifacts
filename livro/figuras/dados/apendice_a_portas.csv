@@ -1,0 +1,12 @@
+# Source report: private source omitted (private revision 2026-10-26).
+# Source artifact: private source omitted (private revision 2026-08-16).
+# The source gives value counts but no denominator for per-port counts.
+# Command: .venv/bin/python livro/scripts/dados_apendice_a_portas.py
+port,reported_count
+80,22527
+8443,6918
+8080,6650
+21,3109
+22,2427
+3389,762
+25,6

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "<local-path>", line 199, in <module>
+    main()
+    ~~~~^^
+  File "<local-path>", line 138, in main
+    raise ValueError("Missing full company_isic_codes field; a single profile or aggregate sector cannot reproduce S2 aggregation")
+ValueError: Missing full company_isic_codes field; a single profile or aggregate sector cannot reproduce S2 aggregation

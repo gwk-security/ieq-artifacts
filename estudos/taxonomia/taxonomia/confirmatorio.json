@@ -1,0 +1,1135 @@
+{
+ "n": 248317,
+ "n_A": 124159,
+ "n_B": 124158,
+ "criterion1": {
+  "cells_tested": 26,
+  "cells_with_supported_boundary": 6,
+  "cells": [
+   {
+    "V": 0.35,
+    "setor": "contabilidade_auditoria",
+    "n": 2167,
+    "valleys_A": [],
+    "valleys_B": [],
+    "supported_boundaries": []
+   },
+   {
+    "V": 0.35,
+    "setor": "default",
+    "n": 9059,
+    "valleys_A": [
+     [
+      0.079,
+      0.477
+     ],
+     [
+      0.212,
+      0.102
+     ]
+    ],
+    "valleys_B": [
+     [
+      0.078,
+      0.491
+     ],
+     [
+      0.212,
+      0.124
+     ]
+    ],
+    "supported_boundaries": [
+     {
+      "Q_A": 0.079,
+      "Q_B": 0.078,
+      "ratio_A": 0.477,
+      "ratio_B": 0.491
+     },
+     {
+      "Q_A": 0.212,
+      "Q_B": 0.212,
+      "ratio_A": 0.102,
+      "ratio_B": 0.124
+     }
+    ]
+   },
+   {
+    "V": 0.35,
+    "setor": "defesa",
+    "n": 2792,
+    "valleys_A": [],
+    "valleys_B": [],
+    "supported_boundaries": []
+   },
+   {
+    "V": 0.35,
+    "setor": "energia",
+    "n": 2049,
+    "valleys_A": [],
+    "valleys_B": [],
+    "supported_boundaries": []
+   },
+   {
+    "V": 0.35,
+    "setor": "financas",
+    "n": 5432,
+    "valleys_A": [],
+    "valleys_B": [],
+    "supported_boundaries": []
+   },
+   {
+    "V": 0.35,
+    "setor": "governo",
+    "n": 3683,
+    "valleys_A": [],
+    "valleys_B": [],
+    "supported_boundaries": []
+   },
+   {
+    "V": 0.35,
+    "setor": "imobiliario",
+    "n": 6769,
+    "valleys_A": [],
+    "valleys_B": [],
+    "supported_boundaries": []
+   },
+   {
+    "V": 0.35,
+    "setor": "industria_critica",
+    "n": 13579,
+    "valleys_A": [
+     [
+      0.151,
+      0.203
+     ]
+    ],
+    "valleys_B": [
+     [
+      0.149,
+      0.243
+     ]
+    ],
+    "supported_boundaries": [
+     {
+      "Q_A": 0.151,
+      "Q_B": 0.149,
+      "ratio_A": 0.203,
+      "ratio_B": 0.243
+     }
+    ]
+   },
+   {
+    "V": 0.35,
+    "setor": "juridico",
+    "n": 2627,
+    "valleys_A": [],
+    "valleys_B": [],
+    "supported_boundaries": []
+   },
+   {
+    "V": 0.35,
+    "setor": "saas",
+    "n": 5119,
+    "valleys_A": [],
+    "valleys_B": [],
+    "supported_boundaries": []
+   },
+   {
+    "V": 0.35,
+    "setor": "saude",
+    "n": 7306,
+    "valleys_A": [],
+    "valleys_B": [],
+    "supported_boundaries": []
+   },
+   {
+    "V": 0.35,
+    "setor": "telecom",
+    "n": 2950,
+    "valleys_A": [],
+    "valleys_B": [],
+    "supported_boundaries": []
+   },
+   {
+    "V": 0.35,
+    "setor": "varejo",
+    "n": 7811,
+    "valleys_A": [
+     [
+      0.194,
+      0.424
+     ]
+    ],
+    "valleys_B": [
+     [
+      0.195,
+      0.415
+     ]
+    ],
+    "supported_boundaries": [
+     {
+      "Q_A": 0.194,
+      "Q_B": 0.195,
+      "ratio_A": 0.424,
+      "ratio_B": 0.415
+     }
+    ]
+   },
+   {
+    "V": 1.0,
+    "setor": "contabilidade_auditoria",
+    "n": 3526,
+    "valleys_A": [],
+    "valleys_B": [],
+    "supported_boundaries": []
+   },
+   {
+    "V": 1.0,
+    "setor": "default",
+    "n": 24546,
+    "valleys_A": [
+     [
+      0.181,
+      0.0
+     ],
+     [
+      0.412,
+      0.026
+     ]
+    ],
+    "valleys_B": [
+     [
+      0.181,
+      0.0
+     ],
+     [
+      0.411,
+      0.022
+     ]
+    ],
+    "supported_boundaries": [
+     {
+      "Q_A": 0.181,
+      "Q_B": 0.181,
+      "ratio_A": 0.0,
+      "ratio_B": 0.0
+     },
+     {
+      "Q_A": 0.412,
+      "Q_B": 0.411,
+      "ratio_A": 0.026,
+      "ratio_B": 0.022
+     }
+    ]
+   },
+   {
+    "V": 1.0,
+    "setor": "defesa",
+    "n": 3925,
+    "valleys_A": [],
+    "valleys_B": [],
+    "supported_boundaries": []
+   },
+   {
+    "V": 1.0,
+    "setor": "energia",
+    "n": 5258,
+    "valleys_A": [],
+    "valleys_B": [],
+    "supported_boundaries": []
+   },
+   {
+    "V": 1.0,
+    "setor": "financas",
+    "n": 14130,
+    "valleys_A": [],
+    "valleys_B": [],
+    "supported_boundaries": []
+   },
+   {
+    "V": 1.0,
+    "setor": "governo",
+    "n": 11984,
+    "valleys_A": [],
+    "valleys_B": [],
+    "supported_boundaries": []
+   },
+   {
+    "V": 1.0,
+    "setor": "imobiliario",
+    "n": 14360,
+    "valleys_A": [],
+    "valleys_B": [],
+    "supported_boundaries": []
+   },
+   {
+    "V": 1.0,
+    "setor": "industria_critica",
+    "n": 39240,
+    "valleys_A": [
+     [
+      0.265,
+      0.213
+     ],
+     [
+      0.393,
+      0.065
+     ],
+     [
+      0.609,
+      0.352
+     ]
+    ],
+    "valleys_B": [
+     [
+      0.262,
+      0.212
+     ],
+     [
+      0.395,
+      0.056
+     ],
+     [
+      0.608,
+      0.36
+     ]
+    ],
+    "supported_boundaries": [
+     {
+      "Q_A": 0.265,
+      "Q_B": 0.262,
+      "ratio_A": 0.213,
+      "ratio_B": 0.212
+     },
+     {
+      "Q_A": 0.393,
+      "Q_B": 0.395,
+      "ratio_A": 0.065,
+      "ratio_B": 0.056
+     },
+     {
+      "Q_A": 0.609,
+      "Q_B": 0.608,
+      "ratio_A": 0.352,
+      "ratio_B": 0.36
+     }
+    ]
+   },
+   {
+    "V": 1.0,
+    "setor": "juridico",
+    "n": 3992,
+    "valleys_A": [],
+    "valleys_B": [],
+    "supported_boundaries": []
+   },
+   {
+    "V": 1.0,
+    "setor": "saas",
+    "n": 13445,
+    "valleys_A": [],
+    "valleys_B": [],
+    "supported_boundaries": []
+   },
+   {
+    "V": 1.0,
+    "setor": "saude",
+    "n": 16228,
+    "valleys_A": [],
+    "valleys_B": [],
+    "supported_boundaries": []
+   },
+   {
+    "V": 1.0,
+    "setor": "telecom",
+    "n": 8204,
+    "valleys_A": [],
+    "valleys_B": [],
+    "supported_boundaries": []
+   },
+   {
+    "V": 1.0,
+    "setor": "varejo",
+    "n": 18113,
+    "valleys_A": [
+     [
+      0.21,
+      0.012
+     ],
+     [
+      0.396,
+      0.018
+     ]
+    ],
+    "valleys_B": [
+     [
+      0.21,
+      0.013
+     ],
+     [
+      0.395,
+      0.015
+     ]
+    ],
+    "supported_boundaries": [
+     {
+      "Q_A": 0.21,
+      "Q_B": 0.21,
+      "ratio_A": 0.012,
+      "ratio_B": 0.013
+     },
+     {
+      "Q_A": 0.396,
+      "Q_B": 0.395,
+      "ratio_A": 0.018,
+      "ratio_B": 0.015
+     }
+    ]
+   }
+  ]
+ },
+ "criterion3": {
+  "share_A_pct": {
+   "H<0.5,r<1": 2.79,
+   "H<0.5,r>=1": 7.7,
+   "H>=0.5,r<1": 25.26,
+   "H>=0.5,r>=1": 64.25
+  },
+  "share_B_pct": {
+   "H<0.5,r<1": 2.84,
+   "H<0.5,r>=1": 7.86,
+   "H>=0.5,r<1": 25.34,
+   "H>=0.5,r>=1": 63.95
+  },
+  "abs_diff_pp": {
+   "H<0.5,r<1": 0.053,
+   "H<0.5,r>=1": 0.168,
+   "H>=0.5,r<1": 0.08,
+   "H>=0.5,r>=1": 0.302
+  },
+  "pass": true
+ },
+ "criterion4": {
+  "boundaries": [
+   {
+    "V": 0.35,
+    "setor": "default",
+    "Q": 0.079,
+    "companies_near": 5,
+    "share_near_in_H>=0.5_r>=1": 0.0,
+    "share_near_with_r>=1": 0.0
+   },
+   {
+    "V": 0.35,
+    "setor": "default",
+    "Q": 0.212,
+    "companies_near": 110,
+    "share_near_in_H>=0.5_r>=1": 0.0,
+    "share_near_with_r>=1": 0.0
+   },
+   {
+    "V": 0.35,
+    "setor": "industria_critica",
+    "Q": 0.15,
+    "companies_near": 77,
+    "share_near_in_H>=0.5_r>=1": 0.0,
+    "share_near_with_r>=1": 0.0
+   },
+   {
+    "V": 0.35,
+    "setor": "varejo",
+    "Q": 0.195,
+    "companies_near": 388,
+    "share_near_in_H>=0.5_r>=1": 0.0,
+    "share_near_with_r>=1": 0.0
+   },
+   {
+    "V": 1.0,
+    "setor": "default",
+    "Q": 0.181,
+    "companies_near": 0,
+    "share_near_in_H>=0.5_r>=1": null,
+    "share_near_with_r>=1": null
+   },
+   {
+    "V": 1.0,
+    "setor": "default",
+    "Q": 0.411,
+    "companies_near": 1,
+    "share_near_in_H>=0.5_r>=1": 1.0,
+    "share_near_with_r>=1": 1.0
+   },
+   {
+    "V": 1.0,
+    "setor": "industria_critica",
+    "Q": 0.264,
+    "companies_near": 12,
+    "share_near_in_H>=0.5_r>=1": 0.0,
+    "share_near_with_r>=1": 1.0
+   },
+   {
+    "V": 1.0,
+    "setor": "industria_critica",
+    "Q": 0.394,
+    "companies_near": 7,
+    "share_near_in_H>=0.5_r>=1": 1.0,
+    "share_near_with_r>=1": 1.0
+   },
+   {
+    "V": 1.0,
+    "setor": "industria_critica",
+    "Q": 0.609,
+    "companies_near": 1324,
+    "share_near_in_H>=0.5_r>=1": 1.0,
+    "share_near_with_r>=1": 1.0
+   },
+   {
+    "V": 1.0,
+    "setor": "varejo",
+    "Q": 0.21,
+    "companies_near": 0,
+    "share_near_in_H>=0.5_r>=1": null,
+    "share_near_with_r>=1": null
+   },
+   {
+    "V": 1.0,
+    "setor": "varejo",
+    "Q": 0.396,
+    "companies_near": 11,
+    "share_near_in_H>=0.5_r>=1": 0.182,
+    "share_near_with_r>=1": 0.182
+   }
+  ],
+  "note": "A regime is subdivided only if a criterion-1 boundary lies inside it. Internal model reference points other than H=0.5, r=1 are listed in the report; the 1.15 multiplier and the cap are operational conventions, not model reference points."
+ },
+ "criterion5": {
+  "cells_reported": 26,
+  "companies_covered": 248294,
+  "cells": [
+   {
+    "V": 0.35,
+    "setor": "contabilidade_auditoria",
+    "n_A": 1077,
+    "n_B": 1090,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 3.14,
+     "p95_abs_pct_diff": 2.59,
+     "ties_share_B": 0.858
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 3.32,
+     "p95_abs_pct_diff": 2.58,
+     "ties_share_B": 0.011
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 3.32,
+     "p95_abs_pct_diff": 2.58,
+     "ties_share_B": 0.011
+    }
+   },
+   {
+    "V": 0.35,
+    "setor": "default",
+    "n_A": 4431,
+    "n_B": 4628,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.58,
+     "p95_abs_pct_diff": 1.3,
+     "ties_share_B": 0.9
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.61,
+     "p95_abs_pct_diff": 1.27,
+     "ties_share_B": 0.01
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 2.29,
+     "p95_abs_pct_diff": 1.95,
+     "ties_share_B": 0.033
+    }
+   },
+   {
+    "V": 0.35,
+    "setor": "defesa",
+    "n_A": 1367,
+    "n_B": 1425,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 2.42,
+     "p95_abs_pct_diff": 1.77,
+     "ties_share_B": 0.832
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 2.76,
+     "p95_abs_pct_diff": 1.81,
+     "ties_share_B": 0.021
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 2.76,
+     "p95_abs_pct_diff": 1.81,
+     "ties_share_B": 0.021
+    }
+   },
+   {
+    "V": 0.35,
+    "setor": "energia",
+    "n_A": 1023,
+    "n_B": 1026,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 3.91,
+     "p95_abs_pct_diff": 3.42,
+     "ties_share_B": 0.764
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 3.9,
+     "p95_abs_pct_diff": 3.42,
+     "ties_share_B": 0.004
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 5.01,
+     "p95_abs_pct_diff": 3.56,
+     "ties_share_B": 0.01
+    }
+   },
+   {
+    "V": 0.35,
+    "setor": "financas",
+    "n_A": 2740,
+    "n_B": 2692,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.59,
+     "p95_abs_pct_diff": 1.14,
+     "ties_share_B": 0.89
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.63,
+     "p95_abs_pct_diff": 1.14,
+     "ties_share_B": 0.011
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.81,
+     "p95_abs_pct_diff": 1.36,
+     "ties_share_B": 0.019
+    }
+   },
+   {
+    "V": 0.35,
+    "setor": "governo",
+    "n_A": 1845,
+    "n_B": 1838,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 3.59,
+     "p95_abs_pct_diff": 3.17,
+     "ties_share_B": 0.864
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 3.56,
+     "p95_abs_pct_diff": 3.19,
+     "ties_share_B": 0.01
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 3.47,
+     "p95_abs_pct_diff": 3.12,
+     "ties_share_B": 0.018
+    }
+   },
+   {
+    "V": 0.35,
+    "setor": "imobiliario",
+    "n_A": 3397,
+    "n_B": 3372,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 2.05,
+     "p95_abs_pct_diff": 1.66,
+     "ties_share_B": 0.91
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 2.17,
+     "p95_abs_pct_diff": 1.68,
+     "ties_share_B": 0.016
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.43,
+     "p95_abs_pct_diff": 1.14,
+     "ties_share_B": 0.033
+    }
+   },
+   {
+    "V": 0.35,
+    "setor": "industria_critica",
+    "n_A": 6769,
+    "n_B": 6810,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 2.28,
+     "p95_abs_pct_diff": 2.15,
+     "ties_share_B": 0.935
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 2.31,
+     "p95_abs_pct_diff": 2.13,
+     "ties_share_B": 0.014
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.61,
+     "p95_abs_pct_diff": 1.43,
+     "ties_share_B": 0.041
+    }
+   },
+   {
+    "V": 0.35,
+    "setor": "juridico",
+    "n_A": 1317,
+    "n_B": 1310,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 4.77,
+     "p95_abs_pct_diff": 4.29,
+     "ties_share_B": 0.832
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 5.08,
+     "p95_abs_pct_diff": 4.27,
+     "ties_share_B": 0.018
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 5.08,
+     "p95_abs_pct_diff": 4.27,
+     "ties_share_B": 0.018
+    }
+   },
+   {
+    "V": 0.35,
+    "setor": "saas",
+    "n_A": 2598,
+    "n_B": 2521,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.74,
+     "p95_abs_pct_diff": 1.52,
+     "ties_share_B": 0.916
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.78,
+     "p95_abs_pct_diff": 1.51,
+     "ties_share_B": 0.02
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.86,
+     "p95_abs_pct_diff": 1.41,
+     "ties_share_B": 0.02
+    }
+   },
+   {
+    "V": 0.35,
+    "setor": "saude",
+    "n_A": 3671,
+    "n_B": 3635,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.48,
+     "p95_abs_pct_diff": 1.27,
+     "ties_share_B": 0.931
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.63,
+     "p95_abs_pct_diff": 1.31,
+     "ties_share_B": 0.034
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.63,
+     "p95_abs_pct_diff": 1.31,
+     "ties_share_B": 0.034
+    }
+   },
+   {
+    "V": 0.35,
+    "setor": "telecom",
+    "n_A": 1467,
+    "n_B": 1483,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 3.86,
+     "p95_abs_pct_diff": 3.34,
+     "ties_share_B": 0.85
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 3.93,
+     "p95_abs_pct_diff": 3.29,
+     "ties_share_B": 0.013
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 3.93,
+     "p95_abs_pct_diff": 3.29,
+     "ties_share_B": 0.013
+    }
+   },
+   {
+    "V": 0.35,
+    "setor": "varejo",
+    "n_A": 3863,
+    "n_B": 3948,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.21,
+     "p95_abs_pct_diff": 0.9,
+     "ties_share_B": 0.906
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.29,
+     "p95_abs_pct_diff": 0.92,
+     "ties_share_B": 0.012
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 2.78,
+     "p95_abs_pct_diff": 2.33,
+     "ties_share_B": 0.034
+    }
+   },
+   {
+    "V": 1.0,
+    "setor": "contabilidade_auditoria",
+    "n_A": 1753,
+    "n_B": 1773,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 2.31,
+     "p95_abs_pct_diff": 1.83,
+     "ties_share_B": 0.904
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 2.48,
+     "p95_abs_pct_diff": 1.82,
+     "ties_share_B": 0.081
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 2.48,
+     "p95_abs_pct_diff": 1.82,
+     "ties_share_B": 0.081
+    }
+   },
+   {
+    "V": 1.0,
+    "setor": "default",
+    "n_A": 12222,
+    "n_B": 12324,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 0.62,
+     "p95_abs_pct_diff": 0.51,
+     "ties_share_B": 0.948
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 0.63,
+     "p95_abs_pct_diff": 0.52,
+     "ties_share_B": 0.062
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.51,
+     "p95_abs_pct_diff": 1.33,
+     "ties_share_B": 0.116
+    }
+   },
+   {
+    "V": 1.0,
+    "setor": "defesa",
+    "n_A": 1945,
+    "n_B": 1980,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 2.43,
+     "p95_abs_pct_diff": 1.87,
+     "ties_share_B": 0.917
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 2.64,
+     "p95_abs_pct_diff": 1.92,
+     "ties_share_B": 0.121
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 2.64,
+     "p95_abs_pct_diff": 1.92,
+     "ties_share_B": 0.121
+    }
+   },
+   {
+    "V": 1.0,
+    "setor": "energia",
+    "n_A": 2637,
+    "n_B": 2621,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.74,
+     "p95_abs_pct_diff": 1.05,
+     "ties_share_B": 0.877
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.78,
+     "p95_abs_pct_diff": 1.08,
+     "ties_share_B": 0.071
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.77,
+     "p95_abs_pct_diff": 1.3,
+     "ties_share_B": 0.093
+    }
+   },
+   {
+    "V": 1.0,
+    "setor": "financas",
+    "n_A": 7153,
+    "n_B": 6977,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.18,
+     "p95_abs_pct_diff": 1.0,
+     "ties_share_B": 0.951
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.2,
+     "p95_abs_pct_diff": 1.0,
+     "ties_share_B": 0.128
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.43,
+     "p95_abs_pct_diff": 1.19,
+     "ties_share_B": 0.147
+    }
+   },
+   {
+    "V": 1.0,
+    "setor": "governo",
+    "n_A": 5991,
+    "n_B": 5993,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.85,
+     "p95_abs_pct_diff": 1.6,
+     "ties_share_B": 0.968
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.9,
+     "p95_abs_pct_diff": 1.63,
+     "ties_share_B": 0.073
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 2.27,
+     "p95_abs_pct_diff": 1.76,
+     "ties_share_B": 0.086
+    }
+   },
+   {
+    "V": 1.0,
+    "setor": "imobiliario",
+    "n_A": 7214,
+    "n_B": 7146,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.51,
+     "p95_abs_pct_diff": 1.35,
+     "ties_share_B": 0.949
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.58,
+     "p95_abs_pct_diff": 1.35,
+     "ties_share_B": 0.079
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.82,
+     "p95_abs_pct_diff": 1.57,
+     "ties_share_B": 0.106
+    }
+   },
+   {
+    "V": 1.0,
+    "setor": "industria_critica",
+    "n_A": 19617,
+    "n_B": 19623,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 0.53,
+     "p95_abs_pct_diff": 0.41,
+     "ties_share_B": 0.966
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 0.53,
+     "p95_abs_pct_diff": 0.41,
+     "ties_share_B": 0.096
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 0.8,
+     "p95_abs_pct_diff": 0.67,
+     "ties_share_B": 0.142
+    }
+   },
+   {
+    "V": 1.0,
+    "setor": "juridico",
+    "n_A": 2001,
+    "n_B": 1991,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 2.24,
+     "p95_abs_pct_diff": 2.07,
+     "ties_share_B": 0.892
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 2.34,
+     "p95_abs_pct_diff": 2.08,
+     "ties_share_B": 0.068
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 2.34,
+     "p95_abs_pct_diff": 2.08,
+     "ties_share_B": 0.068
+    }
+   },
+   {
+    "V": 1.0,
+    "setor": "saas",
+    "n_A": 6775,
+    "n_B": 6670,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 2.26,
+     "p95_abs_pct_diff": 2.09,
+     "ties_share_B": 0.96
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 2.29,
+     "p95_abs_pct_diff": 2.1,
+     "ties_share_B": 0.121
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 2.26,
+     "p95_abs_pct_diff": 2.06,
+     "ties_share_B": 0.122
+    }
+   },
+   {
+    "V": 1.0,
+    "setor": "saude",
+    "n_A": 8113,
+    "n_B": 8115,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.37,
+     "p95_abs_pct_diff": 1.12,
+     "ties_share_B": 0.971
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.37,
+     "p95_abs_pct_diff": 1.13,
+     "ties_share_B": 0.098
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.37,
+     "p95_abs_pct_diff": 1.13,
+     "ties_share_B": 0.098
+    }
+   },
+   {
+    "V": 1.0,
+    "setor": "telecom",
+    "n_A": 4115,
+    "n_B": 4089,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 2.56,
+     "p95_abs_pct_diff": 2.35,
+     "ties_share_B": 0.935
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 2.73,
+     "p95_abs_pct_diff": 2.26,
+     "ties_share_B": 0.103
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 2.73,
+     "p95_abs_pct_diff": 2.26,
+     "ties_share_B": 0.103
+    }
+   },
+   {
+    "V": 1.0,
+    "setor": "varejo",
+    "n_A": 9048,
+    "n_B": 9065,
+    "IEQ": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.19,
+     "p95_abs_pct_diff": 0.96,
+     "ties_share_B": 0.934
+    },
+    "Q": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.19,
+     "p95_abs_pct_diff": 0.96,
+     "ties_share_B": 0.068
+    },
+    "E": {
+     "spearman_A_vs_B": 1.0,
+     "max_abs_pct_diff": 1.55,
+     "p95_abs_pct_diff": 1.31,
+     "ties_share_B": 0.11
+    }
+   }
+  ]
+ }
+}

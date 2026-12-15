@@ -1,0 +1,86 @@
+{
+ "empresas": 284188,
+ "empresas_com_V": 241742,
+ "hosts": 3061897,
+ "hosts_com_V": 1216762,
+ "hosts_V_035": 534625,
+ "E_host_quantis": [
+  0.168,
+  0.189,
+  0.247,
+  0.366,
+  0.525
+ ],
+ "x_empresa_novo_quantis": [
+  0.171,
+  0.206,
+  0.237,
+  0.523,
+  0.589,
+  0.644,
+  0.733
+ ],
+ "x_empresa_antigo_quantis": [
+  0.234,
+  0.277,
+  0.298,
+  0.743,
+  0.802,
+  0.855,
+  0.901
+ ],
+ "frac_x_novo_ge_0_95": 0.0,
+ "frac_x_novo_eq_1": 0.0,
+ "frac_x_antigo_ge_0_95": 2.4819849260782156e-05,
+ "valores_distintos_x_novo_3casas": 610,
+ "por_n_hosts": {
+  "1-1": {
+   "empresas": 6946,
+   "x_novo_mediana": 0.25628591319329197,
+   "x_novo_p90": 0.6198829089123965,
+   "frac_x_novo_ge_0_95": 0.0,
+   "x_antigo_mediana": 0.2960179640821783,
+   "E_max_mediana": 0.3558978013207782
+  },
+  "2-5": {
+   "empresas": 144640,
+   "x_novo_mediana": 0.5067609910668105,
+   "x_novo_p90": 0.6399104329722543,
+   "frac_x_novo_ge_0_95": 0.0,
+   "x_antigo_mediana": 0.7202486899653788,
+   "E_max_mediana": 0.35864137239044347
+  },
+  "6-20": {
+   "empresas": 70469,
+   "x_novo_mediana": 0.5355180474214165,
+   "x_novo_p90": 0.6425648262947137,
+   "frac_x_novo_ge_0_95": 0.0,
+   "x_antigo_mediana": 0.7644216466464545,
+   "E_max_mediana": 0.3563866822912512
+  },
+  "21-100": {
+   "empresas": 17749,
+   "x_novo_mediana": 0.5706636554811226,
+   "x_novo_p90": 0.6666026579291102,
+   "frac_x_novo_ge_0_95": 0.0,
+   "x_antigo_mediana": 0.7753461697372735,
+   "E_max_mediana": 0.3961368353401317
+  },
+  "101-1000": {
+   "empresas": 1818,
+   "x_novo_mediana": 0.6000494370643424,
+   "x_novo_p90": 0.6941004427876983,
+   "frac_x_novo_ge_0_95": 0.0,
+   "x_antigo_mediana": 0.7981631947540321,
+   "E_max_mediana": 0.4237791884608806
+  },
+  "1001-1000000000": {
+   "empresas": 120,
+   "x_novo_mediana": 0.6168910425958454,
+   "x_novo_p90": 0.7197533076561207,
+   "frac_x_novo_ge_0_95": 0.0,
+   "x_antigo_mediana": 0.8216995230516757,
+   "E_max_mediana": 0.4384888235156677
+  }
+ }
+}

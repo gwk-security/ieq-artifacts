@@ -1,0 +1,21 @@
+{
+  "n_eval": 138614,
+  "positives": 2155,
+  "prevalence": 0.015546770167515546,
+  "H_Y_bits_plugin": 0.11564718620731496,
+  "prevalence_wilson95": [
+    0.014908794624936139,
+    0.016211596613461627
+  ],
+  "H_Y_wilson95_bits": [
+    0.11180968816738965,
+    0.1196053848070319
+  ],
+  "trivial_MI_upper_bound_bits": 0.11564718620731496,
+  "trivial_MI_upper_bound_95_bits": [
+    0.11180968816738965,
+    0.1196053848070319
+  ],
+  "nontrivial_MI_upper_bound_identified": false,
+  "note": "H-CE CIs conditional on the test sample; t CI only between M3 seeds. They are not population CIs of I(X;Y)."
+}

@@ -1,0 +1,209 @@
+{
+ "configuracoes": {
+  "antiga": "E Sobol (scan/signals_v2_calibrado.yaml) + election by R = max(V, E)",
+  "nova": "E artefact e_m3_2026s2 (sha256 f7c3bb900e31, status candidate) + largest IEQ among candidate hosts with a KEX state (book ch. 9)"
+ },
+ "ano": 2026,
+ "candidatos": "registered domain + subdomains with at least one acquisition group read (resolution not checked)",
+ "signal_value_set_id": 1,
+ "empresas_registry": 284188,
+ "empresas_com_score": 248317,
+ "empresas_sem_score_rescan": 35871,
+ "hosts": {
+  "hosts_registry": 3061897,
+  "hosts_candidatos": 3059987,
+  "hosts_com_kex": 1502930,
+  "hosts_kex_nao_lido": 6231,
+  "hosts_modulo_kex_pendente": 1550826,
+  "hosts_V_035": 534625
+ },
+ "E_host_quantis": {
+  "sobol": {
+   "p1": 0.191,
+   "p10": 0.251,
+   "p25": 0.289,
+   "p50": 0.33,
+   "p75": 0.37,
+   "p90": 0.424,
+   "p99": 0.55
+  },
+  "m3": {
+   "p1": 0.177,
+   "p10": 0.219,
+   "p25": 0.253,
+   "p50": 0.292,
+   "p75": 0.346,
+   "p90": 0.405,
+   "p99": 0.532
+  }
+ },
+ "combinacoes": {
+  "eleicao_r|sobol": {
+   "IEQ_quantis": {
+    "p1": 11.5,
+    "p10": 33.3,
+    "p25": 42.7,
+    "p50": 76.0,
+    "p75": 90.4,
+    "p90": 96.9,
+    "p99": 100.0
+   },
+   "IEQ_media": 66.98,
+   "x_quantis": {
+    "p1": 0.177,
+    "p10": 0.208,
+    "p25": 0.244,
+    "p50": 0.551,
+    "p75": 0.604,
+    "p90": 0.659,
+    "p99": 0.751
+   },
+   "faixas": {
+    "Crítico": 108089,
+    "Alto": 41942,
+    "Moderado": 45192,
+    "Baixo": 43273,
+    "Mínimo": 9821
+   }
+  },
+  "max_ieq|sobol": {
+   "IEQ_quantis": {
+    "p1": 11.5,
+    "p10": 33.6,
+    "p25": 42.7,
+    "p50": 77.0,
+    "p75": 91.3,
+    "p90": 97.6,
+    "p99": 100.0
+   },
+   "IEQ_media": 67.517,
+   "x_quantis": {
+    "p1": 0.18,
+    "p10": 0.208,
+    "p25": 0.244,
+    "p50": 0.561,
+    "p75": 0.614,
+    "p90": 0.668,
+    "p99": 0.754
+   },
+   "faixas": {
+    "Crítico": 112279,
+    "Alto": 39517,
+    "Moderado": 43922,
+    "Baixo": 42785,
+    "Mínimo": 9814
+   }
+  },
+  "eleicao_r|m3": {
+   "IEQ_quantis": {
+    "p1": 11.3,
+    "p10": 32.0,
+    "p25": 42.1,
+    "p50": 72.9,
+    "p75": 87.3,
+    "p90": 94.9,
+    "p99": 100.0
+   },
+   "IEQ_media": 65.315,
+   "x_quantis": {
+    "p1": 0.167,
+    "p10": 0.206,
+    "p25": 0.242,
+    "p50": 0.508,
+    "p75": 0.575,
+    "p90": 0.637,
+    "p99": 0.732
+   },
+   "faixas": {
+    "Crítico": 97611,
+    "Alto": 47099,
+    "Moderado": 48283,
+    "Baixo": 45442,
+    "Mínimo": 9882
+   }
+  },
+  "max_ieq|m3": {
+   "IEQ_quantis": {
+    "p1": 11.4,
+    "p10": 32.5,
+    "p25": 42.3,
+    "p50": 73.9,
+    "p75": 88.5,
+    "p90": 95.8,
+    "p99": 100.0
+   },
+   "IEQ_media": 65.971,
+   "x_quantis": {
+    "p1": 0.17,
+    "p10": 0.207,
+    "p25": 0.242,
+    "p50": 0.525,
+    "p75": 0.588,
+    "p90": 0.644,
+    "p99": 0.737
+   },
+   "faixas": {
+    "Crítico": 102077,
+    "Alto": 44730,
+    "Moderado": 47067,
+    "Baixo": 44586,
+    "Mínimo": 9857
+   }
+  }
+ },
+ "segundos": 180,
+ "antiga_vs_nova": {
+  "empresas_mudam_de_faixa": 28129,
+  "sobem_de_faixa": 8754,
+  "descem_de_faixa": 19375,
+  "transicoes": {
+   "Crítico->Crítico": 98026,
+   "Crítico->Alto": 10063,
+   "Alto->Crítico": 4051,
+   "Alto->Alto": 32732,
+   "Alto->Moderado": 5159,
+   "Moderado->Alto": 1935,
+   "Moderado->Moderado": 39257,
+   "Moderado->Baixo": 4000,
+   "Baixo->Moderado": 2651,
+   "Baixo->Baixo": 40469,
+   "Baixo->Mínimo": 153,
+   "Mínimo->Baixo": 117,
+   "Mínimo->Mínimo": 9704
+  },
+  "host_critico_muda": 76999,
+  "delta_IEQ_quantis": {
+   "p1": -10.1,
+   "p10": -5.1,
+   "p25": -2.8,
+   "p50": -0.7,
+   "p75": 0.8,
+   "p90": 2.6,
+   "p99": 7.2
+  }
+ },
+ "efeito_da_regra": {
+  "sobol": {
+   "host_critico_muda": 53809,
+   "empresas_mudam_de_faixa": 6457,
+   "IEQ_sobe": 50679,
+   "IEQ_desce": 0
+  },
+  "m3": {
+   "host_critico_muda": 64340,
+   "empresas_mudam_de_faixa": 7468,
+   "IEQ_sobe": 53323,
+   "IEQ_desce": 0
+  }
+ },
+ "efeito_do_estimador": {
+  "eleicao_r": {
+   "host_critico_muda": 14487,
+   "empresas_mudam_de_faixa": 30081
+  },
+  "max_ieq": {
+   "host_critico_muda": 78859,
+   "empresas_mudam_de_faixa": 28902
+  }
+ }
+}

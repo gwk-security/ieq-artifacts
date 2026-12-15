@@ -1,0 +1,1206 @@
+{
+  "schema": "E12-A-subpopulacao-v1",
+  "npz_sha256": "0f52328cfae92ec66210a629d001282f1dd67e193d5dc70325eefb8a4a1a7b20",
+  "universo_npz": 248317,
+  "subpopulacao_codigo_unico": 104539,
+  "nao_estimaveis_multicodigo": 132127,
+  "nao_estimaveis_isic_vazio": 11651,
+  "setores_distintos_na_subpopulacao": 14,
+  "n_por_setor": {
+    "cloud": 22,
+    "contabilidade_auditoria": 5693,
+    "default": 5364,
+    "defesa": 602,
+    "energia": 1,
+    "financas": 3693,
+    "governo": 15558,
+    "imobiliario": 19128,
+    "industria_critica": 17959,
+    "juridico": 6619,
+    "saas": 3,
+    "saude": 2898,
+    "telecom": 7716,
+    "varejo": 19283
+  },
+  "nao_estimaveis_sem_perfil": 0,
+  "nao_estimaveis_sem_td": 0,
+  "nao_estimaveis_sem_theta": 0,
+  "n_estimavel_com_parametros": 104539,
+  "n_alvo_subpopulacao": 104539,
+  "parametros": {
+    "ano_coleta": 2026,
+    "mu_s_H": 2038,
+    "k_h": 0.2197,
+    "gamma_ext": 0.3,
+    "ano_migracao_theta": 2035,
+    "theta_regime_scale": 4.1,
+    "a": 1.0,
+    "b": 0.5,
+    "m_base": 1.15,
+    "epsilon_base": 0.05,
+    "teto_base": 1.0,
+    "valores_ieq_sem_arredondamento": true
+  },
+  "referencias_locais": {
+    "td_profiles_csv": "<local-path>",
+    "theta_profiles_csv": "<local-path>",
+    "engine_isic_py": "<local-path>",
+    "engine_ieq_py": "<local-path>"
+  },
+  "base": {
+    "n": 104539,
+    "classes": [
+      7173,
+      20662,
+      19977,
+      17768,
+      38959
+    ],
+    "quantis_ieq_p01_p05_p50_p95_p99": [
+      9.150907253130278,
+      16.442676092616665,
+      62.87612239541822,
+      99.26273948063842,
+      100.0
+    ]
+  },
+  "cenarios_td_theta_vs_base": {
+    "td_baixo_theta_x0.5": {
+      "n": 104539,
+      "pares_totais": 5464148991,
+      "pares_empatados_base": 9112139,
+      "pares_empatados_cenario": 82506,
+      "pares_empatados_ambos": 65172,
+      "pares_comparaveis": 5455019518,
+      "pares_excluidos_por_empate": 9129473,
+      "pares_discordantes": 946445567,
+      "fracao_inversoes": 0.17349994145337172,
+      "kendall_tau_b": 0.6524582636609042,
+      "spearman_rho": 0.8112571283966754,
+      "fracao_mudanca_classe": 0.9230239432173638,
+      "mudancas_classe": 96492,
+      "transicao_classes_20_40_60_80": [
+        [
+          7173,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          20065,
+          597,
+          0,
+          0,
+          0
+        ],
+        [
+          12815,
+          6886,
+          276,
+          0,
+          0
+        ],
+        [
+          17126,
+          610,
+          31,
+          1,
+          0
+        ],
+        [
+          15562,
+          9741,
+          11904,
+          1752,
+          0
+        ]
+      ],
+      "delta_ieq_quantis_p01_p05_p50_p95_p99": [
+        -81.80810081382447,
+        -75.83956721955805,
+        -48.73554277150058,
+        -8.249372085347591,
+        -2.669550530249693
+      ],
+      "delta_ieq_min_max": [
+        -89.0536048044457,
+        -0.31709145646526915
+      ]
+    },
+    "td_baixo_theta_x1": {
+      "n": 104539,
+      "pares_totais": 5464148991,
+      "pares_empatados_base": 9112139,
+      "pares_empatados_cenario": 82506,
+      "pares_empatados_ambos": 65172,
+      "pares_comparaveis": 5455019518,
+      "pares_excluidos_por_empate": 9129473,
+      "pares_discordantes": 905855256,
+      "fracao_inversoes": 0.166059031138374,
+      "kendall_tau_b": 0.6673277354943574,
+      "spearman_rho": 0.8279302246786668,
+      "fracao_mudanca_classe": 0.9293947713293603,
+      "mudancas_classe": 97158,
+      "transicao_classes_20_40_60_80": [
+        [
+          7173,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          20454,
+          208,
+          0,
+          0,
+          0
+        ],
+        [
+          17038,
+          2939,
+          0,
+          0,
+          0
+        ],
+        [
+          17126,
+          610,
+          32,
+          0,
+          0
+        ],
+        [
+          15562,
+          19277,
+          3168,
+          952,
+          0
+        ]
+      ],
+      "delta_ieq_quantis_p01_p05_p50_p95_p99": [
+        -82.46225164980085,
+        -76.78106565972155,
+        -50.506590979709834,
+        -12.00006882190421,
+        -3.452870243791372
+      ],
+      "delta_ieq_min_max": [
+        -89.4228780057388,
+        -1.1296664597304287
+      ]
+    },
+    "td_baixo_theta_x2": {
+      "n": 104539,
+      "pares_totais": 5464148991,
+      "pares_empatados_base": 9112139,
+      "pares_empatados_cenario": 82506,
+      "pares_empatados_ambos": 65172,
+      "pares_comparaveis": 5455019518,
+      "pares_excluidos_por_empate": 9129473,
+      "pares_discordantes": 899027586,
+      "fracao_inversoes": 0.16480740041964412,
+      "kendall_tau_b": 0.6698289197487258,
+      "spearman_rho": 0.8362710267943378,
+      "fracao_mudanca_classe": 0.9304374443987411,
+      "mudancas_classe": 97267,
+      "transicao_classes_20_40_60_80": [
+        [
+          7173,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          20563,
+          99,
+          0,
+          0,
+          0
+        ],
+        [
+          19122,
+          855,
+          0,
+          0,
+          0
+        ],
+        [
+          17265,
+          472,
+          31,
+          0,
+          0
+        ],
+        [
+          15562,
+          21457,
+          1723,
+          217,
+          0
+        ]
+      ],
+      "delta_ieq_quantis_p01_p05_p50_p95_p99": [
+        -83.22497227002806,
+        -77.85358220018234,
+        -51.93197061385214,
+        -12.696869611191287,
+        -4.199462084375122
+      ],
+      "delta_ieq_min_max": [
+        -89.88258422646241,
+        -1.5905469017032738
+      ]
+    },
+    "td_central_theta_x0.5": {
+      "n": 104539,
+      "pares_totais": 5464148991,
+      "pares_empatados_base": 9112139,
+      "pares_empatados_cenario": 151722061,
+      "pares_empatados_ambos": 9112139,
+      "pares_comparaveis": 5312426930,
+      "pares_excluidos_por_empate": 151722061,
+      "pares_discordantes": 111616450,
+      "fracao_inversoes": 0.021010444279183714,
+      "kendall_tau_b": 0.9453740562024998,
+      "spearman_rho": 0.9927047846056224,
+      "fracao_mudanca_classe": 0.30705287022068317,
+      "mudancas_classe": 32099,
+      "transicao_classes_20_40_60_80": [
+        [
+          5225,
+          1948,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          11301,
+          9361,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          7179,
+          12798,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          9776,
+          7992
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          38959
+        ]
+      ],
+      "delta_ieq_quantis_p01_p05_p50_p95_p99": [
+        0.0,
+        0.6770879312122279,
+        6.8911477744157,
+        13.744201161256777,
+        15.288849979474175
+      ],
+      "delta_ieq_min_max": [
+        0.0,
+        15.321424606378038
+      ]
+    },
+    "td_central_theta_x1": {
+      "n": 104539,
+      "pares_totais": 5464148991,
+      "pares_empatados_base": 9112139,
+      "pares_empatados_cenario": 9112139,
+      "pares_empatados_ambos": 9112139,
+      "pares_comparaveis": 5455036852,
+      "pares_excluidos_por_empate": 9112139,
+      "pares_discordantes": 0,
+      "fracao_inversoes": 0.0,
+      "kendall_tau_b": 1.0,
+      "spearman_rho": 1.0,
+      "fracao_mudanca_classe": 0.0,
+      "mudancas_classe": 0,
+      "transicao_classes_20_40_60_80": [
+        [
+          7173,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          20662,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          19977,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          17768,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          38959
+        ]
+      ],
+      "delta_ieq_quantis_p01_p05_p50_p95_p99": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_ieq_min_max": [
+        0.0,
+        0.0
+      ]
+    },
+    "td_central_theta_x2": {
+      "n": 104539,
+      "pares_totais": 5464148991,
+      "pares_empatados_base": 9112139,
+      "pares_empatados_cenario": 167030,
+      "pares_empatados_ambos": 167030,
+      "pares_comparaveis": 5455036852,
+      "pares_excluidos_por_empate": 9112139,
+      "pares_discordantes": 88103287,
+      "fracao_inversoes": 0.016150814264013335,
+      "kendall_tau_b": 0.966905935375082,
+      "spearman_rho": 0.997773935918055,
+      "fracao_mudanca_classe": 0.31114703603439864,
+      "mudancas_classe": 32527,
+      "transicao_classes_20_40_60_80": [
+        [
+          7173,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1482,
+          19180,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          9806,
+          10171,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          7059,
+          10709,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          14180,
+          24779
+        ]
+      ],
+      "delta_ieq_quantis_p01_p05_p50_p95_p99": [
+        -11.847740334031466,
+        -10.34373257235356,
+        -7.0807553107410826,
+        -1.8012112993738145,
+        -0.8947370904916966
+      ],
+      "delta_ieq_min_max": [
+        -12.63801212904341,
+        0.0
+      ]
+    },
+    "td_alto_theta_x0.5": {
+      "n": 104539,
+      "pares_totais": 5464148991,
+      "pares_empatados_base": 9112139,
+      "pares_empatados_cenario": 723586993,
+      "pares_empatados_ambos": 9110832,
+      "pares_comparaveis": 4740560691,
+      "pares_excluidos_por_empate": 723588300,
+      "pares_discordantes": 690392057,
+      "fracao_inversoes": 0.1456351056343854,
+      "kendall_tau_b": 0.6606883337872094,
+      "spearman_rho": 0.8088569447707686,
+      "fracao_mudanca_classe": 0.5793531600646649,
+      "mudancas_classe": 60565,
+      "transicao_classes_20_40_60_80": [
+        [
+          174,
+          2054,
+          4578,
+          367,
+          0
+        ],
+        [
+          0,
+          42,
+          11335,
+          2675,
+          6610
+        ],
+        [
+          0,
+          0,
+          4650,
+          7564,
+          7763
+        ],
+        [
+          0,
+          0,
+          0,
+          149,
+          17619
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          38959
+        ]
+      ],
+      "delta_ieq_quantis_p01_p05_p50_p95_p99": [
+        0.0,
+        0.7372605193615789,
+        16.987976873580237,
+        61.13949608840005,
+        63.558328412739044
+      ],
+      "delta_ieq_min_max": [
+        0.0,
+        67.11067340514474
+      ]
+    },
+    "td_alto_theta_x1": {
+      "n": 104539,
+      "pares_totais": 5464148991,
+      "pares_empatados_base": 9112139,
+      "pares_empatados_cenario": 33699182,
+      "pares_empatados_ambos": 9110746,
+      "pares_comparaveis": 5430448416,
+      "pares_excluidos_por_empate": 33700575,
+      "pares_discordantes": 925915472,
+      "fracao_inversoes": 0.17050442266828816,
+      "kendall_tau_b": 0.65750420023284,
+      "spearman_rho": 0.8132471397765106,
+      "fracao_mudanca_classe": 0.44795722170673147,
+      "mudancas_classe": 46829,
+      "transicao_classes_20_40_60_80": [
+        [
+          659,
+          3049,
+          3443,
+          22,
+          0
+        ],
+        [
+          0,
+          4817,
+          9143,
+          1407,
+          5295
+        ],
+        [
+          0,
+          0,
+          12180,
+          514,
+          7283
+        ],
+        [
+          0,
+          0,
+          0,
+          1095,
+          16673
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          38959
+        ]
+      ],
+      "delta_ieq_quantis_p01_p05_p50_p95_p99": [
+        0.0,
+        0.011460429653029536,
+        6.707917951626541,
+        52.536716030069165,
+        58.566517296605284
+      ],
+      "delta_ieq_min_max": [
+        0.0,
+        64.19386176924657
+      ]
+    },
+    "td_alto_theta_x2": {
+      "n": 104539,
+      "pares_totais": 5464148991,
+      "pares_empatados_base": 9112139,
+      "pares_empatados_cenario": 469529,
+      "pares_empatados_ambos": 247761,
+      "pares_comparaveis": 5454815084,
+      "pares_excluidos_por_empate": 9333907,
+      "pares_discordantes": 1002602641,
+      "fracao_inversoes": 0.18380139850034924,
+      "kendall_tau_b": 0.6318711437225193,
+      "spearman_rho": 0.7960752633706457,
+      "fracao_mudanca_classe": 0.48048096882503183,
+      "mudancas_classe": 50229,
+      "transicao_classes_20_40_60_80": [
+        [
+          966,
+          5128,
+          1079,
+          0,
+          0
+        ],
+        [
+          0,
+          12926,
+          1059,
+          3702,
+          2975
+        ],
+        [
+          0,
+          8617,
+          3606,
+          5711,
+          2043
+        ],
+        [
+          0,
+          0,
+          153,
+          5463,
+          12152
+        ],
+        [
+          0,
+          0,
+          0,
+          7610,
+          31349
+        ]
+      ],
+      "delta_ieq_quantis_p01_p05_p50_p95_p99": [
+        -11.641003606297415,
+        -9.988394745140184,
+        -1.392611650211279,
+        43.49998432845634,
+        51.428868335599894
+      ],
+      "delta_ieq_min_max": [
+        -12.526457674970374,
+        60.53307408220839
+      ]
+    }
+  },
+  "sensibilidade_vs_base": {
+    "epsilon_0.01": {
+      "n": 104539,
+      "pares_totais": 5464148991,
+      "pares_empatados_base": 9112139,
+      "pares_empatados_cenario": 9112139,
+      "pares_empatados_ambos": 9112139,
+      "pares_comparaveis": 5455036852,
+      "pares_excluidos_por_empate": 9112139,
+      "pares_discordantes": 0,
+      "fracao_inversoes": 0.0,
+      "kendall_tau_b": 1.0,
+      "spearman_rho": 1.0,
+      "fracao_mudanca_classe": 0.0,
+      "mudancas_classe": 0,
+      "transicao_classes_20_40_60_80": [
+        [
+          7173,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          20662,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          19977,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          17768,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          38959
+        ]
+      ],
+      "delta_ieq_quantis_p01_p05_p50_p95_p99": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_ieq_min_max": [
+        0.0,
+        0.0
+      ]
+    },
+    "epsilon_0.05": {
+      "n": 104539,
+      "pares_totais": 5464148991,
+      "pares_empatados_base": 9112139,
+      "pares_empatados_cenario": 9112139,
+      "pares_empatados_ambos": 9112139,
+      "pares_comparaveis": 5455036852,
+      "pares_excluidos_por_empate": 9112139,
+      "pares_discordantes": 0,
+      "fracao_inversoes": 0.0,
+      "kendall_tau_b": 1.0,
+      "spearman_rho": 1.0,
+      "fracao_mudanca_classe": 0.0,
+      "mudancas_classe": 0,
+      "transicao_classes_20_40_60_80": [
+        [
+          7173,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          20662,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          19977,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          17768,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          38959
+        ]
+      ],
+      "delta_ieq_quantis_p01_p05_p50_p95_p99": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_ieq_min_max": [
+        0.0,
+        0.0
+      ]
+    },
+    "epsilon_0.1": {
+      "n": 104539,
+      "pares_totais": 5464148991,
+      "pares_empatados_base": 9112139,
+      "pares_empatados_cenario": 9112139,
+      "pares_empatados_ambos": 9112139,
+      "pares_comparaveis": 5455036852,
+      "pares_excluidos_por_empate": 9112139,
+      "pares_discordantes": 0,
+      "fracao_inversoes": 0.0,
+      "kendall_tau_b": 1.0,
+      "spearman_rho": 1.0,
+      "fracao_mudanca_classe": 0.0,
+      "mudancas_classe": 0,
+      "transicao_classes_20_40_60_80": [
+        [
+          7173,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          20662,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          19977,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          17768,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          38959
+        ]
+      ],
+      "delta_ieq_quantis_p01_p05_p50_p95_p99": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_ieq_min_max": [
+        0.0,
+        0.0
+      ]
+    },
+    "multiplicador_1": {
+      "n": 104539,
+      "pares_totais": 5464148991,
+      "pares_empatados_base": 9112139,
+      "pares_empatados_cenario": 66537,
+      "pares_empatados_ambos": 66537,
+      "pares_comparaveis": 5455036852,
+      "pares_excluidos_por_empate": 9112139,
+      "pares_discordantes": 0,
+      "fracao_inversoes": 0.0,
+      "kendall_tau_b": 0.9991719242114763,
+      "spearman_rho": 0.9999663073914304,
+      "fracao_mudanca_classe": 0.3616831995714518,
+      "mudancas_classe": 37810,
+      "transicao_classes_20_40_60_80": [
+        [
+          7173,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1326,
+          19336,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          6271,
+          13706,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          9032,
+          8736,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          21181,
+          17778
+        ]
+      ],
+      "delta_ieq_quantis_p01_p05_p50_p95_p99": [
+        -12.953881407701184,
+        -12.634912305066072,
+        -8.169512711690814,
+        -2.144696881645651,
+        -1.1935965982343841
+      ],
+      "delta_ieq_min_max": [
+        -13.043450622864356,
+        -0.4513607306401908
+      ]
+    },
+    "multiplicador_1.15": {
+      "n": 104539,
+      "pares_totais": 5464148991,
+      "pares_empatados_base": 9112139,
+      "pares_empatados_cenario": 9112139,
+      "pares_empatados_ambos": 9112139,
+      "pares_comparaveis": 5455036852,
+      "pares_excluidos_por_empate": 9112139,
+      "pares_discordantes": 0,
+      "fracao_inversoes": 0.0,
+      "kendall_tau_b": 1.0,
+      "spearman_rho": 1.0,
+      "fracao_mudanca_classe": 0.0,
+      "mudancas_classe": 0,
+      "transicao_classes_20_40_60_80": [
+        [
+          7173,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          20662,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          19977,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          17768,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          38959
+        ]
+      ],
+      "delta_ieq_quantis_p01_p05_p50_p95_p99": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_ieq_min_max": [
+        0.0,
+        0.0
+      ]
+    },
+    "multiplicador_1.3": {
+      "n": 104539,
+      "pares_totais": 5464148991,
+      "pares_empatados_base": 9112139,
+      "pares_empatados_cenario": 310063765,
+      "pares_empatados_ambos": 9112139,
+      "pares_comparaveis": 5154085226,
+      "pares_excluidos_por_empate": 310063765,
+      "pares_discordantes": 0,
+      "fracao_inversoes": 0.0,
+      "kendall_tau_b": 0.9720239222505553,
+      "spearman_rho": 0.9932529899546401,
+      "fracao_mudanca_classe": 0.22964635207912837,
+      "mudancas_classe": 24007,
+      "transicao_classes_20_40_60_80": [
+        [
+          6359,
+          814,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          14111,
+          6551,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          11529,
+          8448,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          9574,
+          8194
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          38959
+        ]
+      ],
+      "delta_ieq_quantis_p01_p05_p50_p95_p99": [
+        0.0,
+        0.6163302320886881,
+        6.508116128691512,
+        11.219022942168335,
+        11.4690066173433
+      ],
+      "delta_ieq_min_max": [
+        0.0,
+        11.538233099326092
+      ]
+    },
+    "teto_0.9": {
+      "n": 104539,
+      "pares_totais": 5464148991,
+      "pares_empatados_base": 9112139,
+      "pares_empatados_cenario": 234057177,
+      "pares_empatados_ambos": 9112139,
+      "pares_comparaveis": 5230091814,
+      "pares_excluidos_por_empate": 234057177,
+      "pares_discordantes": 0,
+      "fracao_inversoes": 0.0,
+      "kendall_tau_b": 0.9791648437916177,
+      "spearman_rho": 0.9955922363230426,
+      "fracao_mudanca_classe": 0.0,
+      "mudancas_classe": 0,
+      "transicao_classes_20_40_60_80": [
+        [
+          7173,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          20662,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          19977,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          17768,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          38959
+        ]
+      ],
+      "delta_ieq_quantis_p01_p05_p50_p95_p99": [
+        -10.0,
+        -9.262739480638421,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_ieq_min_max": [
+        -10.0,
+        0.0
+      ]
+    },
+    "teto_1": {
+      "n": 104539,
+      "pares_totais": 5464148991,
+      "pares_empatados_base": 9112139,
+      "pares_empatados_cenario": 9112139,
+      "pares_empatados_ambos": 9112139,
+      "pares_comparaveis": 5455036852,
+      "pares_excluidos_por_empate": 9112139,
+      "pares_discordantes": 0,
+      "fracao_inversoes": 0.0,
+      "kendall_tau_b": 1.0,
+      "spearman_rho": 1.0,
+      "fracao_mudanca_classe": 0.0,
+      "mudancas_classe": 0,
+      "transicao_classes_20_40_60_80": [
+        [
+          7173,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          20662,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          19977,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          17768,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          38959
+        ]
+      ],
+      "delta_ieq_quantis_p01_p05_p50_p95_p99": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_ieq_min_max": [
+        0.0,
+        0.0
+      ]
+    },
+    "teto_1.1": {
+      "n": 104539,
+      "pares_totais": 5464148991,
+      "pares_empatados_base": 9112139,
+      "pares_empatados_cenario": 66537,
+      "pares_empatados_ambos": 66537,
+      "pares_comparaveis": 5455036852,
+      "pares_excluidos_por_empate": 9112139,
+      "pares_discordantes": 0,
+      "fracao_inversoes": 0.0,
+      "kendall_tau_b": 0.9991719242114763,
+      "spearman_rho": 0.9999663073914304,
+      "fracao_mudanca_classe": 0.0,
+      "mudancas_classe": 0,
+      "transicao_classes_20_40_60_80": [
+        [
+          7173,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          20662,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          19977,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          17768,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          38959
+        ]
+      ],
+      "delta_ieq_quantis_p01_p05_p50_p95_p99": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.75136718189034
+      ],
+      "delta_ieq_min_max": [
+        0.0,
+        9.75486716304232
+      ]
+    }
+  },
+  "limite": "Results represent only the estimable single-code subpopulation; do not generalize to multi-code, empty or the S2 population."
+}

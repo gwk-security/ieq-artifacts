@@ -1,0 +1,121 @@
+{
+  "protocol": "E02/protocolo.md; pre-registered in 0bcb49d and addendum in c4ca04e",
+  "npz_sha256": "0f52328cfae92ec66210a629d001282f1dd67e193d5dc70325eefb8a4a1a7b20",
+  "population_n": 248317,
+  "registry_incident_company_refs_matched_to_population_n": 5749,
+  "registry_companies_with_any_incident_record_n": 5928,
+  "recorded_positive_companies_in_population_n": 5749,
+  "reach_v1_positive_companies_in_population_n": 3676,
+  "public_incidents_positive_companies_in_population_n": 5749,
+  "positive_in_both_sources_n": 3676,
+  "undated_incident_rows_among_population_cases_n": 5,
+  "dated_record_range_among_population_cases": {
+    "min": "2010-05-17",
+    "max": "2026-12-08"
+  },
+  "validation_metrics": {
+    "deviance": "not estimable: without confirmed negatives or validated censoring/coverage mechanism",
+    "auc": "not estimable: absences are censored, not negative controls",
+    "calibration": "not estimable: prevalence and negative status not identified",
+    "bootstrap_unit": "company; 2000 replicates, seed 20261212"
+  },
+  "case_placement_diagnostic_only": {
+    "produto_operacional": {
+      "mean_percentile_of_recorded_cases": 0.6383266878666494,
+      "bootstrap_95ci_low": 0.6304885342973217,
+      "bootstrap_95ci_high": 0.6452293143407676,
+      "paired_difference_vs_product": 0.0,
+      "paired_difference_95ci_low": 0.0,
+      "paired_difference_95ci_high": 0.0
+    },
+    "aditivo": {
+      "mean_percentile_of_recorded_cases": 0.6383266878666494,
+      "bootstrap_95ci_low": 0.6312133679564853,
+      "bootstrap_95ci_high": 0.6453890595139287,
+      "paired_difference_vs_product": 0.0,
+      "paired_difference_95ci_low": 0.0,
+      "paired_difference_95ci_high": 0.0
+    },
+    "minimo": {
+      "mean_percentile_of_recorded_cases": 0.6351268266934562,
+      "bootstrap_95ci_low": 0.6276317209899206,
+      "bootstrap_95ci_high": 0.6419593064136223,
+      "paired_difference_vs_product": -0.0031998611731932085,
+      "paired_difference_95ci_low": -0.009405736087807906,
+      "paired_difference_95ci_high": 0.003092288060751495
+    },
+    "harmonico": {
+      "mean_percentile_of_recorded_cases": 0.6491183521356886,
+      "bootstrap_95ci_low": 0.6423384953021221,
+      "bootstrap_95ci_high": 0.6557132227304325,
+      "paired_difference_vs_product": 0.010791664269039204,
+      "paired_difference_95ci_low": 0.009108949312487442,
+      "paired_difference_95ci_high": 0.012428589651689288
+    },
+    "ces_rho_-4": {
+      "mean_percentile_of_recorded_cases": 0.6517884657997374,
+      "bootstrap_95ci_low": 0.6448344519787993,
+      "bootstrap_95ci_high": 0.6586079033190418,
+      "paired_difference_vs_product": 0.013461777933087988,
+      "paired_difference_95ci_low": 0.008326057121954635,
+      "paired_difference_95ci_high": 0.01865483605225087
+    },
+    "ces_rho_-2": {
+      "mean_percentile_of_recorded_cases": 0.6558179775835198,
+      "bootstrap_95ci_low": 0.6485224982398519,
+      "bootstrap_95ci_high": 0.6628880659387657,
+      "paired_difference_vs_product": 0.017491289716870407,
+      "paired_difference_95ci_low": 0.01418083972158109,
+      "paired_difference_95ci_high": 0.021165361435132958
+    },
+    "ces_rho_-1": {
+      "mean_percentile_of_recorded_cases": 0.6491183521356886,
+      "bootstrap_95ci_low": 0.6422252159898412,
+      "bootstrap_95ci_high": 0.6562365970167245,
+      "paired_difference_vs_product": 0.010791664269039204,
+      "paired_difference_95ci_low": 0.009098839752056557,
+      "paired_difference_95ci_high": 0.01238520142367946
+    },
+    "ces_rho_-0.5": {
+      "mean_percentile_of_recorded_cases": 0.6431090654731556,
+      "bootstrap_95ci_low": 0.6359078097716253,
+      "bootstrap_95ci_high": 0.6502213067267786,
+      "paired_difference_vs_product": 0.00478237760650621,
+      "paired_difference_95ci_low": 0.004087069308000139,
+      "paired_difference_95ci_high": 0.005520310652691549
+    },
+    "ces_rho_0": {
+      "mean_percentile_of_recorded_cases": 0.638937360052875,
+      "bootstrap_95ci_low": 0.631710012612001,
+      "bootstrap_95ci_high": 0.6461862804056677,
+      "paired_difference_vs_product": 0.000610672186225683,
+      "paired_difference_95ci_low": 0.0004963596178385746,
+      "paired_difference_95ci_high": 0.000730333932787657
+    },
+    "ces_rho_0.5": {
+      "mean_percentile_of_recorded_cases": 0.638328026500878,
+      "bootstrap_95ci_low": 0.6310766456634208,
+      "bootstrap_95ci_high": 0.6454325163548232,
+      "paired_difference_vs_product": 1.3386342286784665e-06,
+      "paired_difference_95ci_low": 9.126844596550922e-07,
+      "paired_difference_95ci_high": 1.806087963190676e-06
+    },
+    "ces_rho_1": {
+      "mean_percentile_of_recorded_cases": 0.6383266878666494,
+      "bootstrap_95ci_low": 0.6309476256132279,
+      "bootstrap_95ci_high": 0.645628068058501,
+      "paired_difference_vs_product": 0.0,
+      "paired_difference_95ci_low": 0.0,
+      "paired_difference_95ci_high": 0.0
+    },
+    "ces_rho_2": {
+      "mean_percentile_of_recorded_cases": 0.6383266878666494,
+      "bootstrap_95ci_low": 0.6309958063759328,
+      "bootstrap_95ci_high": 0.6451613359763777,
+      "paired_difference_vs_product": 0.0,
+      "paired_difference_95ci_low": 0.0,
+      "paired_difference_95ci_high": 0.0
+    }
+  },
+  "interpretation_limit": "Percentiles of scores among observed cases against the score distribution of the population; they do not measure discrimination, risk, efficacy, nor validity gain. Differential registration can invert or induce any pattern."
+}

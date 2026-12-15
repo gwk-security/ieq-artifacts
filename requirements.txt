@@ -1,0 +1,6 @@
+# Environment of the private research repository: book figures (livro/scripts/gerar_figuras.py). Python 3.12.
+# Venv: .venv at the repo root, created from the lock:
+#   uv venv --python 3.12 .venv && uv pip sync --python .venv requirements.lock.txt
+# Same versions as the private engine repository (requirements-gpu.lock.txt), so that the uv cache shares the files.
+matplotlib==3.11.2
+numpy==2.4.6

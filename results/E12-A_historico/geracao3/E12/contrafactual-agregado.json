@@ -1,0 +1,866 @@
+{
+  "circularidade": "internal sensitivity of the IEQ; profiles and weights are inputs of the IEQ itself; without external validation of risk/efficacy",
+  "cobertura": {
+    "com_algum_codigo_nao_resolvido": 0,
+    "estimaveis": 236666,
+    "nao_estimaveis": 11651,
+    "sem_horizonte_apos_resolucao": 0,
+    "sem_isic": 11651
+  },
+  "efeito_agregacao_multicodigo": {
+    "full_set_vs_first_code": {
+      "class_change": 0.11849188307572697,
+      "delta_ieq_p05": 0.0,
+      "delta_ieq_p50": 0.0,
+      "delta_ieq_p95": 40.473652343953304,
+      "inversion_fraction": 0.07377797218970311,
+      "inversions": 2063638614,
+      "kendall_tau_b": 0.8522692969609587,
+      "mean_delta_ieq": 4.260648796485353,
+      "n": 236666,
+      "spearman": 0.9158838357988921,
+      "ties_base_pct": 0.0012264773528668498,
+      "ties_scenario_pct": 0.001529027627954812
+    },
+    "n": 236666
+  },
+  "estimand": "estimable only; conditional ranking and bands, integral denominator visible",
+  "fontes_sha256": {
+    "npz": "0f52328cfae92ec66210a629d001282f1dd67e193d5dc70325eefb8a4a1a7b20",
+    "struct": "18b645efc5a0b001fda5852cfd0690eb579011651e405631e50cb2d271ee2cc6",
+    "td": "5061f16a78d1c86f606837e4adf1a52f29ae21c52d7d06ffe05622556068cb2b",
+    "theta": "f93ee5d42984a4579d0f9668988acd5081929936222b3a67faa034979d488a3c"
+  },
+  "metodo_setor": "multi-membership by ISIC Rev.4 section; percentile bootstrap CI by company; legacy sector fields not used",
+  "metricas_populacao_estimavel": {
+    "central_vs_npz": {
+      "class_change": 0.002497190132929952,
+      "delta_ieq_p05": -0.045601480524808835,
+      "delta_ieq_p50": 0.0,
+      "delta_ieq_p95": 0.044007837929434857,
+      "inversion_fraction": 4.619955304278939e-08,
+      "inversions": 1290,
+      "kendall_tau_b": 0.9992824289223649,
+      "mean_delta_ieq": -0.000847450465751593,
+      "n": 236666,
+      "spearman": 0.999997336204191,
+      "ties_base_pct": 0.0029612770393121855,
+      "ties_scenario_pct": 0.001529027627954812
+    },
+    "td_high_theta_x0.5": {
+      "class_change": 0.5139732787979684,
+      "delta_ieq_p05": 0.9000000000000057,
+      "delta_ieq_p50": 15.45371696641785,
+      "delta_ieq_p95": 39.38613916464876,
+      "inversion_fraction": 0.1164309742043444,
+      "inversions": 3251026186,
+      "kendall_tau_b": 0.6680044647489869,
+      "mean_delta_ieq": 18.386275190829377,
+      "n": 236666,
+      "spearman": 0.8100004220170713,
+      "ties_base_pct": 0.0029612770393121855,
+      "ties_scenario_pct": 0.1530787015505176
+    },
+    "td_high_theta_x1": {
+      "class_change": 0.36563764968352025,
+      "delta_ieq_p05": 0.0,
+      "delta_ieq_p50": 5.2630373096522405,
+      "delta_ieq_p95": 32.900000000000006,
+      "inversion_fraction": 0.16415600980746947,
+      "inversions": 4583621241,
+      "kendall_tau_b": 0.6678214125937021,
+      "mean_delta_ieq": 10.235867732854214,
+      "n": 236666,
+      "spearman": 0.8162274022917427,
+      "ties_base_pct": 0.0029612770393121855,
+      "ties_scenario_pct": 0.006686843506338739
+    },
+    "td_high_theta_x2": {
+      "class_change": 0.4139758140163775,
+      "delta_ieq_p05": -10.034468822210624,
+      "delta_ieq_p50": -2.4947045820332825,
+      "delta_ieq_p95": 26.09016421128665,
+      "inversion_fraction": 0.1742905371206,
+      "inversions": 4866601040,
+      "kendall_tau_b": 0.6504327970775433,
+      "mean_delta_ieq": 1.8454016579238377,
+      "n": 236666,
+      "spearman": 0.8054478053656677,
+      "ties_base_pct": 0.0029612770393121855,
+      "ties_scenario_pct": 9.490492695206884e-05
+    },
+    "td_low_theta_x0.5": {
+      "class_change": 0.9514209899182815,
+      "delta_ieq_p05": -74.41031970316348,
+      "delta_ieq_p50": -49.24125214404822,
+      "delta_ieq_p95": -9.136164317309728,
+      "inversion_fraction": 0.21459030628126702,
+      "inversions": 5991865221,
+      "kendall_tau_b": 0.5699741967431846,
+      "mean_delta_ieq": -45.02033982691554,
+      "n": 236666,
+      "spearman": 0.7346729151616592,
+      "ties_base_pct": 0.0029612770393121855,
+      "ties_scenario_pct": 1.2930276261344408e-05
+    },
+    "td_low_theta_x1": {
+      "class_change": 0.9648111684821647,
+      "delta_ieq_p05": -75.29653699993787,
+      "delta_ieq_p50": -51.547332390386174,
+      "delta_ieq_p95": -15.337880716222765,
+      "inversion_fraction": 0.20200148175547128,
+      "inversions": 5640355681,
+      "kendall_tau_b": 0.59511470169582,
+      "mean_delta_ieq": -47.44590927608404,
+      "n": 236666,
+      "spearman": 0.7662629258851833,
+      "ties_base_pct": 0.0029612770393121855,
+      "ties_scenario_pct": 1.2930276261344408e-05
+    },
+    "td_low_theta_x2": {
+      "class_change": 0.9673928658953969,
+      "delta_ieq_p05": -76.34419467595498,
+      "delta_ieq_p50": -53.73685971158909,
+      "delta_ieq_p95": -20.197137945420934,
+      "inversion_fraction": 0.19472989099930227,
+      "inversions": 5437315793,
+      "kendall_tau_b": 0.609636427933596,
+      "mean_delta_ieq": -49.672601951437734,
+      "n": 236666,
+      "spearman": 0.7859166352662322,
+      "ties_base_pct": 0.0029612770393121855,
+      "ties_scenario_pct": 1.2930276261344408e-05
+    },
+    "td_only_vs_npz": {
+      "class_change": 0.002497190132929952,
+      "delta_ieq_p05": -0.045601480524808835,
+      "delta_ieq_p50": 0.0,
+      "delta_ieq_p95": 0.044007837929434857,
+      "inversion_fraction": 4.619955304278939e-08,
+      "inversions": 1290,
+      "kendall_tau_b": 0.9992824289223649,
+      "mean_delta_ieq": -0.000847450465751593,
+      "n": 236666,
+      "spearman": 0.999997336204191,
+      "ties_base_pct": 0.0029612770393121855,
+      "ties_scenario_pct": 0.001529027627954812
+    },
+    "theta_only_vs_npz": {
+      "class_change": 0.002442260400733523,
+      "delta_ieq_p05": -0.044772655306582365,
+      "delta_ieq_p50": 0.0,
+      "delta_ieq_p95": 0.04484327532776966,
+      "inversion_fraction": 0.0,
+      "inversions": 0,
+      "kendall_tau_b": 0.9992830155459915,
+      "mean_delta_ieq": -6.284447367218501e-05,
+      "n": 236666,
+      "spearman": 0.9999973655680979,
+      "ties_base_pct": 0.0029612770393121855,
+      "ties_scenario_pct": 0.0015300154059933895
+    }
+  },
+  "n_populacao": 248317,
+  "npz_sha256": "0f52328cfae92ec66210a629d001282f1dd67e193d5dc70325eefb8a4a1a7b20",
+  "perfil_counts_any_company": {
+    "01": 2132,
+    "02": 756,
+    "03": 157,
+    "05": 2632,
+    "06": 5714,
+    "07": 2632,
+    "08": 2632,
+    "09": 2632,
+    "091": 5714,
+    "10": 9828,
+    "11": 5336,
+    "12": 4898,
+    "13": 7383,
+    "14": 9299,
+    "15": 6075,
+    "16": 10096,
+    "17": 6944,
+    "18": 4915,
+    "19": 10600,
+    "20": 8064,
+    "21": 9025,
+    "22": 10454,
+    "23": 9831,
+    "24": 7519,
+    "25": 15534,
+    "26": 9460,
+    "261": 3887,
+    "262": 343,
+    "263": 182,
+    "264": 980,
+    "265": 2577,
+    "266": 1919,
+    "27": 13447,
+    "28": 15643,
+    "29": 11774,
+    "30": 4886,
+    "301": 1179,
+    "302": 34,
+    "303": 6960,
+    "304": 6194,
+    "31": 6326,
+    "32": 4886,
+    "321": 739,
+    "323": 450,
+    "325": 1920,
+    "33": 11995,
+    "35": 12151,
+    "36": 3521,
+    "37": 3521,
+    "38": 3785,
+    "39": 2915,
+    "41": 10744,
+    "42": 11595,
+    "43": 10197,
+    "45": 8352,
+    "46": 21525,
+    "47": 31567,
+    "49": 367,
+    "491": 19,
+    "492": 19,
+    "50": 1256,
+    "51": 468,
+    "52": 1473,
+    "53": 386,
+    "55": 6526,
+    "56": 12326,
+    "58": 267,
+    "581": 150,
+    "582": 8350,
+    "59": 534,
+    "60": 380,
+    "61": 11154,
+    "62": 11536,
+    "620": 8071,
+    "63": 60,
+    "631": 22744,
+    "64": 9001,
+    "641": 3580,
+    "642": 2,
+    "649": 2821,
+    "65": 13134,
+    "651": 2,
+    "66": 15891,
+    "68": 9534,
+    "691": 6619,
+    "692": 5693,
+    "70": 485,
+    "71": 8721,
+    "72": 300,
+    "721": 1925,
+    "722": 75,
+    "73": 138,
+    "74": 4935,
+    "75": 343,
+    "78": 77,
+    "79": 1672,
+    "80": 28,
+    "81": 73,
+    "821": 7,
+    "823": 936,
+    "829": 1312,
+    "84": 12668,
+    "841": 319,
+    "842": 9663,
+    "85": 5266,
+    "86": 23506,
+    "87": 16589,
+    "88": 15538,
+    "90": 113,
+    "91": 98,
+    "92": 684,
+    "93": 5850,
+    "94": 1599,
+    "95": 1465,
+    "96": 5535,
+    "99": 36
+  },
+  "perfil_table_n": 142,
+  "por_secao_isic_rev4": {
+    "A": {
+      "ci95_bootstrap": {
+        "class_change": [
+          0.0019704433497536944,
+          0.0062397372742200325
+        ],
+        "inversion_fraction": [
+          0.0,
+          0.0
+        ],
+        "replicates": 1000,
+        "seed": 120126
+      },
+      "class_change": 0.003940886699507389,
+      "eligible_n": 3045,
+      "inversion_fraction": 0.0,
+      "inversions": 0,
+      "kendall_tau_b": 0.994237277329058,
+      "n": 3045,
+      "population_n": 3045,
+      "spearman": 0.999879666580362,
+      "ties_base_pct": 0.011560063782638436,
+      "ties_scenario_pct": 6.861596421612734e-05
+    },
+    "B": {
+      "ci95_bootstrap": {
+        "class_change": [
+          0.000958543014617781,
+          0.0027558111670261203
+        ],
+        "inversion_fraction": [
+          0.0,
+          2.3042670673274504e-07
+        ],
+        "replicates": 1000,
+        "seed": 120126
+      },
+      "class_change": 0.0017972681524083393,
+      "eligible_n": 8346,
+      "inversion_fraction": 5.75974026796846e-08,
+      "inversions": 2,
+      "kendall_tau_b": 0.9988011954294927,
+      "n": 8346,
+      "population_n": 8346,
+      "spearman": 0.9999953247680857,
+      "ties_base_pct": 0.002868651034489888,
+      "ties_scenario_pct": 0.0004738441666928701
+    },
+    "C": {
+      "ci95_bootstrap": {
+        "class_change": [
+          0.0030234504775747506,
+          0.003854339700996678
+        ],
+        "inversion_fraction": [
+          2.0585928891279758e-08,
+          4.7255080037281044e-08
+        ],
+        "replicates": 1000,
+        "seed": 120126
+      },
+      "class_change": 0.003400124584717608,
+      "eligible_n": 77056,
+      "inversion_fraction": 3.3071945723132606e-08,
+      "inversions": 98,
+      "kendall_tau_b": 0.999270517522073,
+      "n": 77056,
+      "population_n": 77056,
+      "spearman": 0.9999984231177085,
+      "ties_base_pct": 0.0018655640543245742,
+      "ties_scenario_pct": 0.0004078581178047091
+    },
+    "D": {
+      "ci95_bootstrap": {
+        "class_change": [
+          0.0011521685457986997,
+          0.0026355855485145235
+        ],
+        "inversion_fraction": [
+          0.0,
+          1.7701616067716925e-07
+        ],
+        "replicates": 1000,
+        "seed": 120126
+      },
+      "class_change": 0.001892848325240721,
+      "eligible_n": 12151,
+      "inversion_fraction": 5.4358182945644657e-08,
+      "inversions": 4,
+      "kendall_tau_b": 0.9988463713221597,
+      "n": 12151,
+      "population_n": 12151,
+      "spearman": 0.9999954830902662,
+      "ties_base_pct": 0.0031340610080357154,
+      "ties_scenario_pct": 0.0008302657946491559
+    },
+    "E": {
+      "ci95_bootstrap": {
+        "class_change": [
+          0.0012318642211880647,
+          0.0032849712565015056
+        ],
+        "inversion_fraction": [
+          0.0,
+          3.382722990477566e-07
+        ],
+        "replicates": 1000,
+        "seed": 120126
+      },
+      "class_change": 0.0021899808376676703,
+      "eligible_n": 7306,
+      "inversion_fraction": 7.51732207128233e-08,
+      "inversions": 2,
+      "kendall_tau_b": 0.9989448867936214,
+      "n": 7306,
+      "population_n": 7306,
+      "spearman": 0.9999956214533716,
+      "ties_base_pct": 0.0029958967838497534,
+      "ties_scenario_pct": 0.000888958340711028
+    },
+    "F": {
+      "ci95_bootstrap": {
+        "class_change": [
+          0.001147729135923922,
+          0.0025414002295458273
+        ],
+        "inversion_fraction": [
+          0.0,
+          1.215490449744786e-07
+        ],
+        "replicates": 1000,
+        "seed": 120126
+      },
+      "class_change": 0.0018035743564518774,
+      "eligible_n": 12198,
+      "inversion_fraction": 2.7005345019410293e-08,
+      "inversions": 2,
+      "kendall_tau_b": 0.9985380841641746,
+      "n": 12198,
+      "population_n": 12198,
+      "spearman": 0.9999919670021741,
+      "ties_base_pct": 0.004437319604084463,
+      "ties_scenario_pct": 0.001520174156829627
+    },
+    "G": {
+      "ci95_bootstrap": {
+        "class_change": [
+          0.0038406471889186355,
+          0.005098358747526482
+        ],
+        "inversion_fraction": [
+          5.42947712387019e-09,
+          3.692023114742744e-08
+        ],
+        "replicates": 1000,
+        "seed": 120126
+      },
+      "class_change": 0.004469793970434175,
+      "eligible_n": 42955,
+      "inversion_fraction": 1.8460035938236858e-08,
+      "inversions": 17,
+      "kendall_tau_b": 0.9991557374866569,
+      "n": 42955,
+      "population_n": 42955,
+      "spearman": 0.9999978651288878,
+      "ties_base_pct": 0.0017736292806720707,
+      "ties_scenario_pct": 8.603595489295267e-05
+    },
+    "H": {
+      "ci95_bootstrap": {
+        "class_change": [
+          0.0,
+          0.0045016077170418
+        ],
+        "inversion_fraction": [
+          0.0,
+          0.0
+        ],
+        "replicates": 1000,
+        "seed": 120126
+      },
+      "class_change": 0.0019292604501607716,
+      "eligible_n": 1555,
+      "inversion_fraction": 0.0,
+      "inversions": 0,
+      "kendall_tau_b": 0.9987922573308696,
+      "n": 1555,
+      "population_n": 1555,
+      "spearman": 0.9999929196176792,
+      "ties_base_pct": 0.002999416504239655,
+      "ties_scenario_pct": 0.000586806374587725
+    },
+    "I": {
+      "ci95_bootstrap": {
+        "class_change": [
+          0.0018556222317473927,
+          0.0036433776253750536
+        ],
+        "inversion_fraction": [
+          1.0244580277439913e-08,
+          2.3562622998672467e-07
+        ],
+        "replicates": 1000,
+        "seed": 120126
+      },
+      "class_change": 0.002714673524789256,
+      "eligible_n": 13998,
+      "inversion_fraction": 9.219739113139977e-08,
+      "inversions": 9,
+      "kendall_tau_b": 0.9982575261620922,
+      "n": 13998,
+      "population_n": 13998,
+      "spearman": 0.999990000562879,
+      "ties_base_pct": 0.0035559433402967385,
+      "ties_scenario_pct": 7.465931481674124e-05
+    },
+    "J": {
+      "ci95_bootstrap": {
+        "class_change": [
+          0.0020058583800305653,
+          0.003088385124808966
+        ],
+        "inversion_fraction": [
+          8.08273421579817e-09,
+          6.30903191813109e-08
+        ],
+        "replicates": 1000,
+        "seed": 120126
+      },
+      "class_change": 0.0025152827305145184,
+      "eligible_n": 31408,
+      "inversion_fraction": 3.050112072504629e-08,
+      "inversions": 15,
+      "kendall_tau_b": 0.9986262227403596,
+      "n": 31408,
+      "population_n": 31408,
+      "spearman": 0.9999945879168544,
+      "ties_base_pct": 0.0028999897991857223,
+      "ties_scenario_pct": 0.00015486941441146193
+    },
+    "K": {
+      "ci95_bootstrap": {
+        "class_change": [
+          0.0007156366610438072,
+          0.001737974748249246
+        ],
+        "inversion_fraction": [
+          5.290765423115157e-09,
+          1.1635908907892705e-07
+        ],
+        "replicates": 1000,
+        "seed": 120126
+      },
+      "class_change": 0.0011756888002862546,
+      "eligible_n": 19563,
+      "inversion_fraction": 4.7598396966378574e-08,
+      "inversions": 9,
+      "kendall_tau_b": 0.9988907693079584,
+      "n": 19563,
+      "population_n": 19563,
+      "spearman": 0.9999745895224976,
+      "ties_base_pct": 0.011830445965123136,
+      "ties_scenario_pct": 0.009634765615823628
+    },
+    "L": {
+      "ci95_bootstrap": {
+        "class_change": [
+          0.0023075309418921753,
+          0.0046150618837843506
+        ],
+        "inversion_fraction": [
+          0.0,
+          1.3248837056974804e-07
+        ],
+        "replicates": 1000,
+        "seed": 120126
+      },
+      "class_change": 0.003356408642752255,
+      "eligible_n": 9534,
+      "inversion_fraction": 2.207956273280691e-08,
+      "inversions": 1,
+      "kendall_tau_b": 0.9983962641543064,
+      "n": 9534,
+      "population_n": 9534,
+      "spearman": 0.9999919951882175,
+      "ties_base_pct": 0.0033680934022016773,
+      "ties_scenario_pct": 0.0001638066842589412
+    },
+    "M": {
+      "ci95_bootstrap": {
+        "class_change": [
+          0.00206433855152245,
+          0.003268536039910545
+        ],
+        "inversion_fraction": [
+          1.1868613805911279e-08,
+          8.070347238337607e-08
+        ],
+        "replicates": 1000,
+        "seed": 120126
+      },
+      "class_change": 0.0026492344744538103,
+      "eligible_n": 29065,
+      "inversion_fraction": 4.035174090346551e-08,
+      "inversions": 17,
+      "kendall_tau_b": 0.9991171704871332,
+      "n": 29065,
+      "population_n": 29065,
+      "spearman": 0.9999968648467921,
+      "ties_base_pct": 0.002550473328547985,
+      "ties_scenario_pct": 0.0007871439002976945
+    },
+    "N": {
+      "ci95_bootstrap": {
+        "class_change": [
+          0.000730816077953715,
+          0.00341047503045067
+        ],
+        "inversion_fraction": [
+          0.0,
+          0.0
+        ],
+        "replicates": 1000,
+        "seed": 120126
+      },
+      "class_change": 0.00194884287454324,
+      "eligible_n": 4105,
+      "inversion_fraction": 0.0,
+      "inversions": 0,
+      "kendall_tau_b": 0.9991477682854346,
+      "n": 4105,
+      "population_n": 4105,
+      "spearman": 0.9999972431749499,
+      "ties_base_pct": 0.0020071324610077095,
+      "ties_scenario_pct": 0.0003039131188371524
+    },
+    "O": {
+      "ci95_bootstrap": {
+        "class_change": [
+          0.00017660044150110375,
+          0.0006622516556291391
+        ],
+        "inversion_fraction": [
+          0.0,
+          6.041828289175141e-08
+        ],
+        "replicates": 1000,
+        "seed": 120126
+      },
+      "class_change": 0.00039735099337748344,
+      "eligible_n": 22650,
+      "inversion_fraction": 2.0155119198926888e-08,
+      "inversions": 5,
+      "kendall_tau_b": 0.9981684972165155,
+      "n": 22650,
+      "population_n": 22650,
+      "spearman": 0.9999025851285183,
+      "ties_base_pct": 0.032842083677022516,
+      "ties_scenario_pct": 0.029289700572037204
+    },
+    "P": {
+      "ci95_bootstrap": {
+        "class_change": [
+          0.001139384732244588,
+          0.0036080516521078618
+        ],
+        "inversion_fraction": [
+          0.0,
+          0.0
+        ],
+        "replicates": 1000,
+        "seed": 120126
+      },
+      "class_change": 0.002278769464489176,
+      "eligible_n": 5266,
+      "inversion_fraction": 0.0,
+      "inversions": 0,
+      "kendall_tau_b": 0.9984706977316915,
+      "n": 5266,
+      "population_n": 5266,
+      "spearman": 0.999991456868427,
+      "ties_base_pct": 0.004826533273172088,
+      "ties_scenario_pct": 0.0017756944962920402
+    },
+    "Q": {
+      "ci95_bootstrap": {
+        "class_change": [
+          0.0007215007215007215,
+          0.0016127663186486715
+        ],
+        "inversion_fraction": [
+          0.0,
+          0.0
+        ],
+        "replicates": 1000,
+        "seed": 120126
+      },
+      "class_change": 0.001145912910618793,
+      "eligible_n": 23562,
+      "inversion_fraction": 0.0,
+      "inversions": 0,
+      "kendall_tau_b": 0.9984312141163229,
+      "n": 23562,
+      "population_n": 23562,
+      "spearman": 0.9999862768526364,
+      "ties_base_pct": 0.007440462117558116,
+      "ties_scenario_pct": 0.004318891642659485
+    },
+    "R": {
+      "ci95_bootstrap": {
+        "class_change": [
+          0.0013406822583047818,
+          0.0038730820795471474
+        ],
+        "inversion_fraction": [
+          0.0,
+          2.67376272302255e-07
+        ],
+        "replicates": 1000,
+        "seed": 120126
+      },
+      "class_change": 0.0025323998212423656,
+      "eligible_n": 6713,
+      "inversion_fraction": 4.455123077452894e-08,
+      "inversions": 1,
+      "kendall_tau_b": 0.998592241018127,
+      "n": 6713,
+      "population_n": 6713,
+      "spearman": 0.9999935625389674,
+      "ties_base_pct": 0.0036734711632580267,
+      "ties_scenario_pct": 0.0008625393207316421
+    },
+    "S": {
+      "ci95_bootstrap": {
+        "class_change": [
+          0.0010583877227024166,
+          0.0035279590756747223
+        ],
+        "inversion_fraction": [
+          0.0,
+          0.0
+        ],
+        "replicates": 1000,
+        "seed": 120126
+      },
+      "class_change": 0.0022931733991885693,
+      "eligible_n": 5669,
+      "inversion_fraction": 0.0,
+      "inversions": 0,
+      "kendall_tau_b": 0.9984537769091479,
+      "n": 5669,
+      "population_n": 5669,
+      "spearman": 0.9999912596577464,
+      "ties_base_pct": 0.004709837814716918,
+      "ties_scenario_pct": 0.0016248031706318446
+    },
+    "U": {
+      "ci95_bootstrap": {
+        "class_change": [
+          0.0,
+          0.0
+        ],
+        "inversion_fraction": [
+          0.0,
+          0.0
+        ],
+        "replicates": 1000,
+        "seed": 120126
+      },
+      "class_change": 0.0,
+      "eligible_n": 36,
+      "inversion_fraction": 0.0,
+      "inversions": 0,
+      "kendall_tau_b": 0.9983726596214836,
+      "n": 36,
+      "population_n": 36,
+      "spearman": 0.9998707091597157,
+      "ties_base_pct": 0.026984126984126985,
+      "ties_scenario_pct": 0.023809523809523808
+    }
+  },
+  "protocolo": "E12-A; pre-registration private revision and extension private revision",
+  "referencia_ieq": "max_ieq__m3__IEQ",
+  "sensibilidade_univariada": {
+    "cap": {
+      "0.9": {
+        "class_change": 0.0,
+        "inversion_fraction": 0.0,
+        "inversions": 0,
+        "kendall_tau_b": 0.9742246235724542,
+        "n": 236666,
+        "spearman": 0.9940259688312605,
+        "ties_base_pct": 0.001529027627954812,
+        "ties_scenario_pct": 0.05233760376783843
+      },
+      "1": {
+        "class_change": 0.0,
+        "inversion_fraction": 0.0,
+        "inversions": 0,
+        "kendall_tau_b": 1.0,
+        "n": 236666,
+        "spearman": 0.9999999999999998,
+        "ties_base_pct": 0.001529027627954812,
+        "ties_scenario_pct": 0.001529027627954812
+      },
+      "1.1": {
+        "class_change": 0.0,
+        "inversion_fraction": 0.0,
+        "inversions": 0,
+        "kendall_tau_b": 0.9992409606088423,
+        "n": 236666,
+        "spearman": 0.9999704361132646,
+        "ties_base_pct": 0.001529027627954812,
+        "ties_scenario_pct": 1.1542502214085655e-05
+      }
+    },
+    "floor_theta": {
+      "0.01": {
+        "class_change": 0.0,
+        "inversion_fraction": 0.0,
+        "inversions": 0,
+        "kendall_tau_b": 1.0,
+        "n": 236666,
+        "spearman": 0.9999999999999998,
+        "ties_base_pct": 0.001529027627954812,
+        "ties_scenario_pct": 0.001529027627954812
+      },
+      "0.05": {
+        "class_change": 0.0,
+        "inversion_fraction": 0.0,
+        "inversions": 0,
+        "kendall_tau_b": 1.0,
+        "n": 236666,
+        "spearman": 0.9999999999999998,
+        "ties_base_pct": 0.001529027627954812,
+        "ties_scenario_pct": 0.001529027627954812
+      },
+      "0.1": {
+        "class_change": 0.0,
+        "inversion_fraction": 0.0,
+        "inversions": 0,
+        "kendall_tau_b": 1.0,
+        "n": 236666,
+        "spearman": 0.9999999999999998,
+        "ties_base_pct": 0.001529027627954812,
+        "ties_scenario_pct": 0.001529027627954812
+      }
+    },
+    "multiplier": {
+      "1": {
+        "class_change": 0.3985954890013775,
+        "inversion_fraction": 0.0,
+        "inversions": 0,
+        "kendall_tau_b": 0.9992409606088423,
+        "n": 236666,
+        "spearman": 0.9999704361132646,
+        "ties_base_pct": 0.001529027627954812,
+        "ties_scenario_pct": 1.1542502214085655e-05
+      },
+      "1.15": {
+        "class_change": 0.0,
+        "inversion_fraction": 0.0,
+        "inversions": 0,
+        "kendall_tau_b": 1.0,
+        "n": 236666,
+        "spearman": 0.9999999999999998,
+        "ties_base_pct": 0.001529027627954812,
+        "ties_scenario_pct": 0.001529027627954812
+      },
+      "1.3": {
+        "class_change": 0.24085842495330972,
+        "inversion_fraction": 0.0,
+        "inversions": 0,
+        "kendall_tau_b": 0.9653670199833109,
+        "n": 236666,
+        "spearman": 0.9908289218988287,
+        "ties_base_pct": 0.001529027627954812,
+        "ties_scenario_pct": 0.06949146877188034
+      }
+    }
+  }
+}

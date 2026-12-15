@@ -1,0 +1,153 @@
+{
+  "issue": "private source omitted",
+  "tipo": "analise informacional complementar, exploratoria, sobre o NPZ congelado",
+  "npz": {
+    "arquivo": "composicao_empresa.npz",
+    "sha256": "0f52328cfae92ec66210a629d001282f1dd67e193d5dc70325eefb8a4a1a7b20",
+    "sha256_esperado": "0f52328cfae92ec66210a629d001282f1dd67e193d5dc70325eefb8a4a1a7b20",
+    "sha256_confere": true,
+    "populacao": "max_ieq__m3"
+  },
+  "definicao": {
+    "R": "1[r >= 1], r = x' / theta_op, a = 1, b = 0.5 (fixed; SENSIBILIDADE.md)",
+    "V": "KEX state, two measured levels",
+    "log_base": 2,
+    "estimador": "plug-in; corrected = plugin - mean MI over 500 permutations of R (seed 20261210)",
+    "IEQ_continuo": "frozen S2 research IEQ on 0.1 grid (primary); unrounded 100*min(1,1.15Q) on 0.01 grid (sensitivity)",
+    "faixas": [
+      "Minimal [0,20)",
+      "Low [20,40)",
+      "Moderate [40,60)",
+      "High [60,80)",
+      "Critical [80,100]"
+    ]
+  },
+  "checks": {
+    "n": 248317,
+    "max_abs_x_stored_menos_V_a_E_b": 0.0,
+    "max_abs_IEQ_publicado_menos_round_100minQ115": 0.0,
+    "n_IEQ_diferente_de_round_100minQ115": 0,
+    "niveis_V": [
+      0.35,
+      1.0
+    ],
+    "n_por_V": {
+      "0.35": 71350,
+      "1.0": 176967
+    },
+    "n_IEQ_100_cap": 9370,
+    "n_r_exatamente_1_tol_1e-9": 0
+  },
+  "auditoria_externa": {
+    "reportado": {
+      "I_V_R": 0.811807,
+      "H_R_given_V": 0.045221,
+      "proporcao_I_sobre_H_R_pct": 94.72
+    },
+    "calculado": {
+      "I_V_R": 0.8118068962125913,
+      "H_R_given_V": 0.04522073364468371,
+      "H_R": 0.8570276298572749,
+      "proporcao_I_sobre_H_R_pct": 94.72353841705029,
+      "share_r_ge_1": 0.7188392256671915
+    },
+    "diferenca": {
+      "I_V_R": -1.0378740866734404e-07,
+      "H_R_given_V": -2.663553162890464e-07,
+      "proporcao_pp": 0.003538417050293674
+    },
+    "definicao_alternativa": {
+      "definicao": "R_H = 1[H >= 0.5] (check only)",
+      "share_H_ge_0.5": 0.8940185327625575,
+      "H_R_H": 0.48767457024590255,
+      "I_V_R_H": 0.00020057435006570756,
+      "H_R_H_given_V": 0.48747399589583673,
+      "proporcao_I_sobre_H_R_pct": 0.04112872852168014
+    }
+  },
+  "I_IEQ_R": {
+    "publicado_0_1": {
+      "plugin": 0.6451320193435173,
+      "vies_permutacao_media": 0.0028276305378422462,
+      "corrigido": 0.642304388805675,
+      "dp_permutacao": 0.000131606606954162,
+      "niveis_ocupados": 965
+    },
+    "nao_arredondado_0_01": {
+      "plugin": 0.6617256987534947,
+      "vies_permutacao_media": 0.029561155842974595,
+      "corrigido": 0.6321645429105202,
+      "dp_permutacao": 0.0003909860683846942,
+      "niveis_ocupados": 9497
+    }
+  },
+  "faixas": {
+    "H_faixa_bits": 2.05707237565199,
+    "H_faixa_max_bits": 2.321928094887362,
+    "faixas_usadas": 5,
+    "I_faixa_R": {
+      "plugin": 0.4927430896893821,
+      "vies_permutacao_media": 1.1461013709904933e-05,
+      "corrigido": 0.49273162867567216,
+      "dp_permutacao": 7.963709663011163e-06,
+      "niveis_ocupados": 5
+    },
+    "por_faixa": [
+      {
+        "faixa": "Minimal [0,20)",
+        "n": 9857,
+        "share_pct": 3.9695228276759145,
+        "P_R1_dado_faixa": 0.3122653951506544,
+        "perda_bits_nesta_faixa_plugin": 0.008693742025540867,
+        "perda_share_da_perda_total_pct": 5.704969544226309
+      },
+      {
+        "faixa": "Low [20,40)",
+        "n": 44586,
+        "share_pct": 17.955274910698826,
+        "P_R1_dado_faixa": 0.35710761225496795,
+        "perda_bits_nesta_faixa_plugin": 0.025093959996515324,
+        "perda_share_da_perda_total_pct": 16.467049183604775
+      },
+      {
+        "faixa": "Moderate [40,60)",
+        "n": 47067,
+        "share_pct": 18.954401027718603,
+        "P_R1_dado_faixa": 0.2698493636730618,
+        "perda_bits_nesta_faixa_plugin": 0.11843577199460611,
+        "perda_share_da_perda_total_pct": 77.71940669404935
+      },
+      {
+        "faixa": "High [60,80)",
+        "n": 44730,
+        "share_pct": 18.013265302013153,
+        "P_R1_dado_faixa": 0.9998211491169238,
+        "perda_bits_nesta_faixa_plugin": 0.0001654556374693536,
+        "perda_share_da_perda_total_pct": 0.10857457811723913
+      },
+      {
+        "faixa": "Critical [80,100]",
+        "n": 102077,
+        "share_pct": 41.10753593189351,
+        "P_R1_dado_faixa": 1.0,
+        "perda_bits_nesta_faixa_plugin": 0.0,
+        "perda_share_da_perda_total_pct": 0.0
+      }
+    ]
+  },
+  "perda": {
+    "bits_plugin": 0.1523889296541352,
+    "proporcao_plugin_pct": 23.62135579771801,
+    "bits_corrigida": 0.1495727601300028,
+    "proporcao_corrigida_pct": 23.28689679485517,
+    "bits_corrigida_grade_0_01": 0.139432914234848,
+    "proporcao_corrigida_grade_0_01_pct": 22.056427523266525,
+    "fracao_de_H_R_pct_plugin": 17.781098805357452
+  },
+  "referencia_fisher_k5": {
+    "fonte": "RESULTADO.md section 2.1 / 3 (C3, c14.json)",
+    "distorcao_bandas_atuais_fracao_Var_Q": 0.055,
+    "distorcao_fisher_k5_fracao_Var_Q": 0.039,
+    "nota": "squared-error distortion relative to Var(Q); not an information measure; not recomputed here"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "periferia_files": 277935,
+  "records_read": 2830760,
+  "records_with_host_date_and_explicit_kex": 990623,
+  "company_host_keys": 990623,
+  "company_host_with_multiple_distinct_dates": 0,
+  "cross_date_pairs": 0,
+  "agreement_pairs": 0,
+  "discordant_pairs": 0,
+  "interpretation": "archive cross-date same-host agreement, if pairs exist; observational stability, not controlled test-retest",
+  "date_pair_counts": []
+}

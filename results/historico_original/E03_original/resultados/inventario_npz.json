@@ -1,0 +1,255 @@
+{
+  "file_sha256": "0f52328cfae92ec66210a629d001282f1dd67e193d5dc70325eefb8a4a1a7b20",
+  "arrays": [
+    {
+      "name": "ref",
+      "shape": [
+        248317
+      ],
+      "dtype": "int64",
+      "role": "empresa_id"
+    },
+    {
+      "name": "isic",
+      "shape": [
+        248317
+      ],
+      "dtype": "object",
+      "role": "categorical_metadata"
+    },
+    {
+      "name": "setor",
+      "shape": [
+        248317
+      ],
+      "dtype": "object",
+      "role": "categorical_metadata"
+    },
+    {
+      "name": "eleicao_r__sobol__IEQ",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "eleicao_r__sobol__Q",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "eleicao_r__sobol__H",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "eleicao_r__sobol__theta",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "eleicao_r__sobol__x",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "eleicao_r__sobol__V",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "eleicao_r__sobol__E",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "max_ieq__sobol__IEQ",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "max_ieq__sobol__Q",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "max_ieq__sobol__H",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "max_ieq__sobol__theta",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "max_ieq__sobol__x",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "max_ieq__sobol__V",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "max_ieq__sobol__E",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "eleicao_r__m3__IEQ",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "eleicao_r__m3__Q",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "eleicao_r__m3__H",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "eleicao_r__m3__theta",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "eleicao_r__m3__x",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "eleicao_r__m3__V",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "eleicao_r__m3__E",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "max_ieq__m3__IEQ",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "max_ieq__m3__Q",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "max_ieq__m3__H",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "max_ieq__m3__theta",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "max_ieq__m3__x",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "max_ieq__m3__V",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    },
+    {
+      "name": "max_ieq__m3__E",
+      "shape": [
+        248317
+      ],
+      "dtype": "float64",
+      "role": "derived_IEQ_signal_or_score"
+    }
+  ],
+  "independent_reference_candidate": null,
+  "reason": "The file contains IDs/categories and IEQ signals or scores per configuration; it does not contain an independent outcome of HNDL exposure/damage nor an external measure aligned by company."
+}

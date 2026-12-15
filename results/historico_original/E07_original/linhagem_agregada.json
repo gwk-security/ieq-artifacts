@@ -1,0 +1,96 @@
+{
+  "integridade": {
+    "archive_base": "<local-path>",
+    "company_main_files": 284452,
+    "parse_errors": 0,
+    "companies_parsed": 284452,
+    "sha256_arquivo_verificacao": "a15849424ec58041b97d4f8a0448737df1dd8bd299ee463cb73d6317219b0b57",
+    "sha256_manifest": "546ce92fbd6a8771e0b93b0e45d723a02fa434fdf4e1e83fbd31e13243e182f1",
+    "sha256_codigo": "b85655d3230b20a4877cfe13907a21c0d474a33938e6f9cfdbd6c89cabe5a046",
+    "bootstrap_replicas": 10000,
+    "seed": 20261212,
+    "kex_score": {
+      "n": 228812,
+      "ausentes_ou_nao_numericos": 55640,
+      "mediana": 0.5,
+      "q1": 0.3,
+      "q3": 0.5
+    },
+    "contagens_estado": {
+      "support_booleano": 227897,
+      "group_grupo": 227897,
+      "support_ausente": 55765,
+      "group_ausente": 55765,
+      "support_nulo": 790,
+      "group_nulo": 790
+    },
+    "cdn_waf_estado": {
+      "presente": 81725,
+      "ausente": 140129,
+      "desconhecido": 62598
+    },
+    "status_snapshot": "one main record per company; no repeated retest identified in this main file"
+  },
+  "metricas": [
+    {
+      "metrica": "suporte_declarado",
+      "sucessos": 116583,
+      "n": 227897,
+      "proporcao": 0.5115600468632759,
+      "ic95_inf": 0.5095107658284225,
+      "ic95_sup": 0.5136356555812495,
+      "diferenca_p0_065": -0.13843995313672408,
+      "p0_065_no_ic": false
+    },
+    {
+      "metrica": "kex_hibrido_negociado",
+      "sucessos": 116583,
+      "n": 227897,
+      "proporcao": 0.5115600468632759,
+      "ic95_inf": 0.5095501476544229,
+      "ic95_sup": 0.5135961640565695,
+      "diferenca_p0_065": -0.13843995313672408,
+      "p0_065_no_ic": false
+    },
+    {
+      "metrica": "concordancia_estrita",
+      "sucessos": 116583,
+      "n": 227897,
+      "proporcao": 0.5115600468632759,
+      "ic95_inf": 0.5094932140396757,
+      "ic95_sup": 0.5135654484262627,
+      "diferenca_p0_065": -0.13843995313672408,
+      "p0_065_no_ic": false
+    }
+  ],
+  "comparacoes_campo": [
+    {
+      "comparacao": "support_vs_algoritmos_hibridos_detectados",
+      "pareados": 227897,
+      "concordantes": 227897,
+      "divergentes": 0,
+      "pct_divergente": 0.0
+    },
+    {
+      "comparacao": "support_vs_kex_negociado",
+      "pareados": 227897,
+      "concordantes": 227897,
+      "divergentes": 0,
+      "pct_divergente": 0.0
+    },
+    {
+      "comparacao": "algoritmos_vs_kex_negociado",
+      "pareados": 227897,
+      "concordantes": 227897,
+      "divergentes": 0,
+      "pct_divergente": 0.0
+    },
+    {
+      "comparacao": "kex_negociado_vs_tls_kex_observados",
+      "pareados": 220894,
+      "concordantes": 106922,
+      "divergentes": 113972,
+      "pct_divergente": 0.5159578802502558
+    }
+  ]
+}

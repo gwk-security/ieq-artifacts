@@ -1,0 +1,34 @@
+# Source: private source omitted private revision; derived from apB_perfis.csv by livro/scripts/dados_apendices.py.
+grandeza,valor
+perfis,142
+perfis divisao,88
+perfis grupo,54
+perfis com T_D central,139
+perfis sem T_D,97 98 99
+T_D central minimo,2
+T_D central maximo,50
+T_D central valores distintos,12
+T_D baixo minimo,0.25
+T_D baixo maximo,15
+T_D alto proposto (perfis),11
+T_D alto de estresse (perfis),128
+dever sem prazo (sem_prazo=yes),128
+confianca alta,62
+confianca media,71
+confianca baixa,9
+mu_s valores distintos,2038
+theta minimo,0.230
+theta maximo,0.396
+theta valores distintos,14
+theta valores distintos com tres casas,13
+theta confianca alta,0
+theta confianca media,88
+theta confianca baixa,54
+theta com lambda por heranca ou analogia categorica,142
+pares lambda0_idx e D_ext distintos,14
+mu_rate,0.111111111111
+perfis com T_D e sem fonte regulatoria,29
+lista sem fonte,091 261 267 268 301 302 304 321 322 323 324 49 58 62 63 639 64 642 65 69 77 771 773 80 802 803 82 821 843
+perfis cobertos por alguma fonte,113
+perfis cuja evidencia cita linhas da base de fontes,101
+perfis cuja evidencia tem citacao candidata sem passagem oficial,44

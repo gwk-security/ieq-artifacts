@@ -1,0 +1,60 @@
+{
+  "schema": "E12-linhagem-v1",
+  "npz_sha256": "0f52328cfae92ec66210a629d001282f1dd67e193d5dc70325eefb8a4a1a7b20",
+  "populacao_npz": 248317,
+  "isic_npz": {
+    "vazio": 11651,
+    "unico": 104539,
+    "multiplo": 132127
+  },
+  "mapa_restrito": {
+    "map_rows_valid": 284188,
+    "map_rows_malformed": 0,
+    "duplicate_ref_rows": 0,
+    "duplicate_slug_rows": 0,
+    "npz_refs_in_map": 248317,
+    "npz_refs_missing_map": 0
+  },
+  "consulta_produtor": {
+    "producer_rows": 284188,
+    "target_refs_returned": 248317,
+    "target_ref_duplicate_rows": 0
+  },
+  "reconstrucao": {
+    "refs_com_linha_unica": 248317,
+    "sem_linha_ou_ambigua": 0,
+    "isic_reconstruido_vazio": 11651,
+    "conjuntos_iguais": 248317,
+    "taxa_concordancia_conjuntos": 1.0,
+    "igualdade_textual": 248317,
+    "mesmo_conjunto_representacao_diferente": 0,
+    "divergencia_conjunto": 0,
+    "por_estrato_npz": {
+      "vazio": {
+        "n": 11651,
+        "set_equal": 11651,
+        "text_equal": 11651,
+        "db_empty": 11651,
+        "db_missing_or_ambiguous": 0,
+        "set_mismatch": 0
+      },
+      "unico": {
+        "n": 104539,
+        "set_equal": 104539,
+        "text_equal": 104539,
+        "db_empty": 0,
+        "db_missing_or_ambiguous": 0,
+        "set_mismatch": 0
+      },
+      "multiplo": {
+        "n": 132127,
+        "set_equal": 132127,
+        "text_equal": 132127,
+        "db_empty": 0,
+        "db_missing_or_ambiguous": 0,
+        "set_mismatch": 0
+      }
+    }
+  },
+  "aceite_100_por_cento": true
+}

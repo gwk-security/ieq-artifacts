@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite it."
+title: "IEQ 2026-S2: Scientific Artifacts"
+type: dataset
+authors:
+  - family-names: Rufino
+    given-names: Matheus
+    affiliation: "GWK Security; Grupo de Cronologia, Instituto de Física Gleb Wataghin, UNICAMP"
+    email: matheus.rufino@gwksecurity.com
+  - family-names: Marcelino
+    given-names: Rafael Duarte
+    affiliation: "GWK Security"
+  - family-names: Garcia
+    given-names: Julio Smanioto
+    affiliation: "GWK Security; Instituto de Física Gleb Wataghin, UNICAMP"
+version: "2026-S2"
+license: CC-BY-4.0

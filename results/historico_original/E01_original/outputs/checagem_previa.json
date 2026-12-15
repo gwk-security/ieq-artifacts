@@ -1,0 +1,26 @@
+{
+  "status": "aceite_nao_avaliado_reproducao_interrompida",
+  "npz": {
+    "path": "<local-path>",
+    "sha256": "0f52328cfae92ec66210a629d001282f1dd67e193d5dc70325eefb8a4a1a7b20",
+    "rows": 248317,
+    "unique_refs": 248317
+  },
+  "registry_set_id": 1,
+  "registry_signal_values_rows": 3061897,
+  "registry_distinct_company_refs": 284188,
+  "registry_distinct_company_host_pairs": 3061897,
+  "registry_signal_ids": 22,
+  "legacy_company_map_duplicate_company_refs": 0,
+  "producer_commit": "private source revision",
+  "producer_mapping": {
+    "V": "current TLS/KEX observations through estado_kex_campos and v_do_estado; V=1-p0*H",
+    "E": "21 M3 inputs using the signal values and group read masks",
+    "extra_signal": "pqc_hybrid_kex_ausente is an auxiliary input to V and is not in e_weights"
+  },
+  "reproduction": {
+    "status": "not_completed",
+    "detail": "Producer replay was interrupted during a highly concentrated company_ref range after query runtimes exceeded 15 minutes. No V/E agreement rates were calculated; no mutual-information estimates were run.",
+    "database_writes": 0
+  }
+}

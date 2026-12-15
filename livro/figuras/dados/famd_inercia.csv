@@ -1,0 +1,9 @@
+# Source: Scientific Panel (Painel Científico), tomography G, private source omitted,
+# table "Cumulative inertia curve, Structure A/C" (sample of registered domains), lines 112 to 117.
+eixos,inercia_acumulada_pct
+1,13.1
+5,33.7
+10,46.6
+15,53.5
+20,58.4
+30,65.8

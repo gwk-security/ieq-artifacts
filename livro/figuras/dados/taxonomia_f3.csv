@@ -1,0 +1,5 @@
+# Source: estudos/taxonomia/sensibilidade/resultados/analise.json, primary.r2_marginal_Q.E; primary.shared_shapley_r2.E; primary.conditional_E_r2_within_V_H_theta_cells
+estimand,value_pct
+Marginal R² across companies,0.008595523039731977
+Shared Shapley allocation,2.3094105216834517
+Conditional within-cell R²,96.75030063424082

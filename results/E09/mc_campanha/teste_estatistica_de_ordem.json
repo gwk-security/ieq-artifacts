@@ -1,0 +1,27 @@
+{
+ "empresas_com_mais_de_20_hosts": 320,
+ "replicas_admitidas": 175,
+ "sorteios_por_k": 30,
+ "por_k": {
+  "1": {
+   "media_do_deslocamento": 2.233104229519765,
+   "dp_entre_sorteios": 0.044940186274345255,
+   "mediana_do_deslocamento": 2.1683337148030613
+  },
+  "5": {
+   "media_do_deslocamento": 2.188364669978619,
+   "dp_entre_sorteios": 0.03537114155531158,
+   "mediana_do_deslocamento": 2.1633329073588046
+  },
+  "20": {
+   "media_do_deslocamento": 2.0318230130573114,
+   "dp_entre_sorteios": 0.029329197801278184,
+   "mediana_do_deslocamento": 2.0016661771138513
+  },
+  "todos": {
+   "media_do_deslocamento": 1.8478125858306886,
+   "dp_entre_sorteios": 0.0,
+   "mediana_do_deslocamento": 1.8000011444091797
+  }
+ }
+}

@@ -1,0 +1,7 @@
+# Source: private source omitted (private revision 2026-10-26), section 'Cardinality'.
+# Command: .venv/bin/python livro/scripts/dados_pares_cap05.py
+# Derivation: n * (n - 1) / 2 counts unordered pairs without self-pairs.
+measure,value,formula
+columns_before_alias_normalization,410,reported
+possible_unordered_pairs,83845,n*(n-1)/2
+columns_after_alias_normalization,387,reported

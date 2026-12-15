@@ -1,0 +1,100 @@
+# Source: Scientific Panel (Painel Científico), tomography A/B (test and retest), private source omitted, copied on 2026-11-06. One row per observable.
+observavel,metrica,valor,pares_validos
+tls.versao_minima,cohen_kappa,0.9681,552
+tls.versao_maxima,cohen_kappa,0.9923,679
+tls.cipher_suites_observados,jaccard_medio,0.8942,692
+tls.cipher_suites_vulneraveis_shor,jaccard_medio,0.8745,638
+tls.kex_observados,jaccard_medio,0.8785,639
+tls.kex_score,CCC_lin,0.9244,716
+tls.cert_fingerprint_sha256,cohen_kappa,0.969,679
+tls.cert_issuer,cohen_kappa,0.9655,679
+tls.cert_subject,cohen_kappa,0.9985,679
+tls.cert_serial,cohen_kappa,0.969,679
+tls.cert_key_size,weighted_kappa_quadratico,0.9622,679
+tls.cert_san_count,weighted_kappa_quadratico,0.9993,679
+tls.cert_san_list,jaccard_medio,0.998,677
+tls.cert_not_valid_before,cohen_kappa,0.969,679
+tls.certificado_expira_em_dias,CCC_lin,1.0,679
+tls.certificado_algoritmo,cohen_kappa,0.9514,679
+tls.cert_self_signed,cohen_kappa,1.0,679
+tls.cert_must_staple,cohen_kappa,,552
+tls.cert_ocsp_stapled,cohen_kappa,0.9263,552
+tls.cert_ocsp_trusted,cohen_kappa,,57
+tls.cert_sct_count,weighted_kappa_quadratico,0.9959,552
+tls.cert_chain,jaccard_medio,0.9633,552
+pqc_readiness.hybrid_kex_suportado,cohen_kappa,0.9972,707
+pqc_readiness.algoritmos_hibridos_detectados,jaccard_medio,0.9973,372
+pqc_readiness.kex_negociado,cohen_kappa,0.9975,707
+pqc_readiness.openssl_cliente,cohen_kappa,,707
+dns.dnssec_ativo,cohen_kappa,0.9931,794
+dns_extras.a_records,jaccard_medio,0.8329,794
+dns_extras.aaaa_records,jaccard_medio,0.8726,192
+dns_extras.ns_records,jaccard_medio,0.6546,787
+dns_extras.soa.mname,cohen_kappa,,761
+dns_extras.soa.rname,cohen_kappa,,761
+dns_extras.soa.serial,weighted_kappa_quadratico,,0
+dns_extras.soa.refresh,weighted_kappa_quadratico,,0
+dns_extras.soa.retry,weighted_kappa_quadratico,,0
+dns_extras.soa.expire,weighted_kappa_quadratico,,0
+dns_extras.soa.minimum,weighted_kappa_quadratico,,0
+dns_extras.txt_records,jaccard_medio,0.9559,755
+dns_operacional.caa,jaccard_medio,0.9118,68
+dns_operacional.mx,jaccard_medio,0.9634,724
+dns_operacional.spf,cohen_kappa,0.9955,676
+dns_operacional.dmarc,cohen_kappa,0.9927,549
+dns_operacional.dmarc_policy,cohen_kappa,0.9663,795
+dns_operacional.ipv6,cohen_kappa,0.9827,795
+http_headers.hsts,cohen_kappa,1.0,594
+http_headers.content_security_policy,cohen_kappa,0.9961,594
+http_headers.x_content_type_options,cohen_kappa,0.9932,594
+http_headers.status_code,weighted_kappa_quadratico,0.9983,594
+http_headers.url_final,cohen_kappa,0.9983,594
+http_headers.alt_svc,cohen_kappa,0.9752,202
+http_headers.headers_completos,jaccard_medio,0.993,594
+http_headers.cookies,jaccard_medio,0.9632,240
+http_headers.redirect_chain,jaccard_medio,0.9968,308
+tecnologias_expostas.servidor_http,cohen_kappa,0.9949,511
+tecnologias_expostas.cdn_waf_detectados,jaccard_medio,0.9962,266
+tecnologias_expostas.headers_informativos_vazados,jaccard_medio,0.9603,529
+tecnologias_expostas.cnames_relevantes,jaccard_medio,1.0,4
+extras_http.favicon_sha256,cohen_kappa,0.943,335
+extras_http.favicon_bytes,weighted_kappa_quadratico,0.9953,335
+extras_http.robots_txt_presente,cohen_kappa,0.9314,725
+extras_http.robots_txt_conteudo,cohen_kappa,0.9815,541
+extras_http.security_txt_presente,cohen_kappa,0.9759,725
+extras_http.security_txt_conteudo,cohen_kappa,0.8934,123
+alpn.alpn_negociado,cohen_kappa,1.0,673
+alpn.http2_suportado,cohen_kappa,1.0,703
+rdap.sem_registro_rdap,cohen_kappa,,39
+rdap.registrar,cohen_kappa,0.987,85
+rdap.criado_em,cohen_kappa,0.9885,88
+rdap.expira_em,cohen_kappa,0.9884,87
+rdap.status,jaccard_medio,1.0,87
+rdap.nameservers,jaccard_medio,0.9888,89
+portas.portas_abertas,jaccard_medio,0.9752,738
+portas.banners,jaccard_medio,0.971,706
+jarm.jarm_proprio,cohen_kappa,0.9538,689
+jarm.respostas,jaccard_medio,0.9976,689
+quic.quic_suportado,cohen_kappa,0.6126,662
+quic.versao_negociada,cohen_kappa,1.0,134
+udp.ntp.aberto,cohen_kappa,1.0,793
+udp.ntp.versao,weighted_kappa_quadratico,,3
+udp.ntp.modo,weighted_kappa_quadratico,,3
+udp.ntp.stratum,weighted_kappa_quadratico,1.0,3
+udp.ntp.reference_id,cohen_kappa,0.25,3
+udp.snmp.aberto,cohen_kappa,,793
+udp.snmp.resposta_bytes,weighted_kappa_quadratico,,0
+udp.snmp.sys_descr,cohen_kappa,,0
+infra.ip,cohen_kappa,0.9987,770
+infra.asn,weighted_kappa_quadratico,1.0,768
+infra.asn_org,cohen_kappa,0.9986,767
+infra.ipv6,N/A (campo estruturalmente nulo por design),,0
+subdominios.descobertos,N/A (nao identificavel nesta coleta),,0
+subdominios.via_ct,N/A (nao identificavel nesta coleta),,0
+subdominios.via_bruteforce,N/A (nao identificavel nesta coleta),,0
+subdominios.total,N/A (nao identificavel nesta coleta),,0
+subdominios.wildcard_dns,N/A (nao identificavel nesta coleta),,0
+subdominios.contem_termo_alto_risco,N/A (nao identificavel nesta coleta),,0
+subdominios.ct_listado_total,N/A (nao identificavel nesta coleta),,0
+subdominios.ct_truncado,N/A (nao identificavel nesta coleta),,0
+subdominios.via_ct_historico_total,N/A (nao identificavel nesta coleta),,0

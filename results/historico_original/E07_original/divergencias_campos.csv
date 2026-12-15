@@ -1,0 +1,5 @@
+comparacao,pareados,concordantes,divergentes,pct_divergente
+support_vs_algoritmos_hibridos_detectados,227897,227897,0,0.0
+support_vs_kex_negociado,227897,227897,0,0.0
+algoritmos_vs_kex_negociado,227897,227897,0,0.0
+kex_negociado_vs_tls_kex_observados,220894,106922,113972,0.5159578802502558

@@ -1,0 +1,14 @@
+{
+  "unmatched": 5,
+  "totals": {
+    "campaign_hosts": 1080,
+    "legacy_map_rows_by_slug": 0,
+    "registry_targets_matching_hosts": 0,
+    "signal_value_rows_matching_hosts": 0,
+    "registry_companies_sharing_apex_domain": 7,
+    "archive_file_with_exact_slug": 5,
+    "archive_apex_equals_campaign": 3,
+    "campaign_hosts_found_in_archive": 1078,
+    "companies_with_apex_domain_shared_in_registry": 1
+  }
+}

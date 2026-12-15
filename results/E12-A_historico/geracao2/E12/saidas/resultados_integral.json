@@ -1,0 +1,1259 @@
+{
+  "schema": "E12-populacao-integral-v1",
+  "npz_sha256": "0f52328cfae92ec66210a629d001282f1dd67e193d5dc70325eefb8a4a1a7b20",
+  "populacao_alvo": 248317,
+  "n_estimavel_completo": 236630,
+  "n_nao_estimavel_parametro_ou_ve": 11687,
+  "motivos_nao_estimabilidade": {
+    "sem_isic": 11651,
+    "td_incompleto": 36
+  },
+  "estimabilidade_por_estrato_npz": {
+    "vazio": {
+      "n": 11651,
+      "parametros_completos": 0,
+      "ve_finitos": 11651,
+      "estimaveis": 0,
+      "motivos": {
+        "sem_isic": 11651
+      }
+    },
+    "unico": {
+      "n": 104539,
+      "parametros_completos": 104539,
+      "ve_finitos": 104539,
+      "estimaveis": 104539,
+      "motivos": {}
+    },
+    "multiplo": {
+      "n": 132127,
+      "parametros_completos": 132091,
+      "ve_finitos": 132127,
+      "estimaveis": 132091,
+      "motivos": {
+        "td_incompleto": 36
+      }
+    }
+  },
+  "setores_distintos_estimaveis": 14,
+  "n_estimavel_por_setor": {
+    "cloud": 23,
+    "contabilidade_auditoria": 5693,
+    "default": 21954,
+    "defesa": 6717,
+    "energia": 7307,
+    "financas": 19562,
+    "governo": 15631,
+    "imobiliario": 21129,
+    "industria_critica": 52819,
+    "juridico": 6619,
+    "saas": 18564,
+    "saude": 23534,
+    "telecom": 11154,
+    "varejo": 25924
+  },
+  "base": {
+    "n": 236630,
+    "classes": [
+      7262,
+      35848,
+      46973,
+      44684,
+      101863
+    ],
+    "quantis_ieq_p01_p05_p50_p95_p99": [
+      11.248130813842492,
+      27.20090845460301,
+      75.87232316937693,
+      99.14530891412525,
+      100.0
+    ]
+  },
+  "contrafactual_td_theta": {
+    "td_baixo_theta_x0.5": {
+      "n": 236630,
+      "pares_totais": 27996760135,
+      "pares_comparaveis": 27953908821,
+      "pares_empatados_base": 42765453,
+      "pares_empatados_cenario": 361978,
+      "pares_empatados_ambos": 276117,
+      "pares_discordantes": 6007292281,
+      "fracao_inversoes": 0.2148999025312375,
+      "kendall_tau_b": 0.5697664673223772,
+      "spearman_rho": 0.7346784706030577,
+      "mudancas_classe": 225066,
+      "fracao_mudanca_classe": 0.9511304568313401,
+      "transicao_classes": [
+        [
+          7262,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          33788,
+          2060,
+          0,
+          0,
+          0
+        ],
+        [
+          24082,
+          20656,
+          2235,
+          0,
+          0
+        ],
+        [
+          43445,
+          1015,
+          217,
+          7,
+          0
+        ],
+        [
+          38894,
+          22556,
+          24436,
+          15977,
+          0
+        ]
+      ],
+      "delta_p01_p05_p50_p95_p99": [
+        -80.59168938479816,
+        -74.41845262919391,
+        -49.24450636710256,
+        -9.136441979522605,
+        -3.4325720495027703
+      ],
+      "delta_min_max": [
+        -89.0536048044457,
+        -0.31709145646526915
+      ]
+    },
+    "td_baixo_theta_x1": {
+      "n": 236630,
+      "pares_totais": 27996760135,
+      "pares_comparaveis": 27953908821,
+      "pares_empatados_base": 42765453,
+      "pares_empatados_cenario": 361978,
+      "pares_empatados_ambos": 276117,
+      "pares_discordantes": 5653976690,
+      "fracao_inversoes": 0.20226068297656197,
+      "kendall_tau_b": 0.595025678172589,
+      "spearman_rho": 0.7662727456489736,
+      "mudancas_classe": 228261,
+      "fracao_mudanca_classe": 0.9646325487047289,
+      "transicao_classes": [
+        [
+          7262,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          34741,
+          1107,
+          0,
+          0,
+          0
+        ],
+        [
+          35550,
+          11423,
+          0,
+          0,
+          0
+        ],
+        [
+          43445,
+          1015,
+          224,
+          0,
+          0
+        ],
+        [
+          38894,
+          42448,
+          10990,
+          9531,
+          0
+        ]
+      ],
+      "delta_p01_p05_p50_p95_p99": [
+        -81.33674092427276,
+        -75.31629421941986,
+        -51.55041417490442,
+        -15.335552532412844,
+        -4.311114517771167
+      ],
+      "delta_min_max": [
+        -89.4228780057388,
+        -1.1296664597304282
+      ]
+    },
+    "td_baixo_theta_x2": {
+      "n": 236630,
+      "pares_totais": 27996760135,
+      "pares_comparaveis": 27953908821,
+      "pares_empatados_base": 42765453,
+      "pares_empatados_cenario": 361978,
+      "pares_empatados_ambos": 276117,
+      "pares_discordantes": 5452912405,
+      "fracao_inversoes": 0.1950679756422319,
+      "kendall_tau_b": 0.6094001504535534,
+      "spearman_rho": 0.7859243329132235,
+      "mudancas_classe": 228872,
+      "fracao_mudanca_classe": 0.967214638887715,
+      "transicao_classes": [
+        [
+          7262,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          35352,
+          496,
+          0,
+          0,
+          0
+        ],
+        [
+          40786,
+          6187,
+          0,
+          0,
+          0
+        ],
+        [
+          43636,
+          832,
+          216,
+          0,
+          0
+        ],
+        [
+          38894,
+          46638,
+          13722,
+          2609,
+          0
+        ]
+      ],
+      "delta_p01_p05_p50_p95_p99": [
+        -82.25398487802762,
+        -76.3492006123607,
+        -53.73317028886204,
+        -20.19495120381498,
+        -5.0129989562702555
+      ],
+      "delta_min_max": [
+        -89.88258422646241,
+        -1.5905469017032738
+      ]
+    },
+    "td_central_theta_x0.5": {
+      "n": 236630,
+      "pares_totais": 27996760135,
+      "pares_comparaveis": 27086055641,
+      "pares_empatados_base": 42765453,
+      "pares_empatados_cenario": 910704494,
+      "pares_empatados_ambos": 42765453,
+      "pares_discordantes": 508514968,
+      "fracao_inversoes": 0.01877405018803343,
+      "kendall_tau_b": 0.9473925779353765,
+      "spearman_rho": 0.9931966542433471,
+      "mudancas_classe": 77317,
+      "fracao_mudanca_classe": 0.32674217132231753,
+      "transicao_classes": [
+        [
+          5230,
+          2032,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          14011,
+          21837,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          20689,
+          26284,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          17520,
+          27164
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          101863
+        ]
+      ],
+      "delta_p01_p05_p50_p95_p99": [
+        0.0,
+        0.7872941402893333,
+        7.552727452842248,
+        13.846428490170618,
+        15.064967489763678
+      ],
+      "delta_min_max": [
+        0.0,
+        15.350300005592793
+      ]
+    },
+    "td_central_theta_x1": {
+      "n": 236630,
+      "pares_totais": 27996760135,
+      "pares_comparaveis": 27953994682,
+      "pares_empatados_base": 42765453,
+      "pares_empatados_cenario": 42765453,
+      "pares_empatados_ambos": 42765453,
+      "pares_discordantes": 0,
+      "fracao_inversoes": 0.0,
+      "kendall_tau_b": 1.0,
+      "spearman_rho": 0.9999999999999998,
+      "mudancas_classe": 0,
+      "fracao_mudanca_classe": 0.0,
+      "transicao_classes": [
+        [
+          7262,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          35848,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          46973,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          44684,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          101863
+        ]
+      ],
+      "delta_p01_p05_p50_p95_p99": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_min_max": [
+        0.0,
+        0.0
+      ]
+    },
+    "td_central_theta_x2": {
+      "n": 236630,
+      "pares_totais": 27996760135,
+      "pares_comparaveis": 27953994682,
+      "pares_empatados_base": 42765453,
+      "pares_empatados_cenario": 826016,
+      "pares_empatados_ambos": 826016,
+      "pares_discordantes": 483528024,
+      "fracao_inversoes": 0.017297278242359795,
+      "kendall_tau_b": 0.9646820574783563,
+      "spearman_rho": 0.9972099651430959,
+      "mudancas_classe": 81725,
+      "fracao_mudanca_classe": 0.34537040950006337,
+      "transicao_classes": [
+        [
+          7262,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1794,
+          34054,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          28730,
+          18243,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          12169,
+          32515,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          39032,
+          62831
+        ]
+      ],
+      "delta_p01_p05_p50_p95_p99": [
+        -11.653097762576934,
+        -10.274803285374208,
+        -7.69664795821965,
+        -3.0117920084194023,
+        -0.9788867531598751
+      ],
+      "delta_min_max": [
+        -12.638012129043396,
+        0.0
+      ]
+    },
+    "td_alto_theta_x0.5": {
+      "n": 236630,
+      "pares_totais": 27996760135,
+      "pares_comparaveis": 23711729244,
+      "pares_empatados_base": 42765453,
+      "pares_empatados_cenario": 4284974999,
+      "pares_empatados_ambos": 42709561,
+      "pares_discordantes": 3262035233,
+      "fracao_inversoes": 0.1375705331075937,
+      "kendall_tau_b": 0.6675943593552369,
+      "spearman_rho": 0.809965509783482,
+      "mudancas_classe": 121922,
+      "fracao_mudanca_classe": 0.5152432066939948,
+      "transicao_classes": [
+        [
+          174,
+          2054,
+          4637,
+          397,
+          0
+        ],
+        [
+          0,
+          58,
+          24039,
+          4665,
+          7086
+        ],
+        [
+          0,
+          0,
+          12405,
+          23148,
+          11420
+        ],
+        [
+          0,
+          0,
+          0,
+          208,
+          44476
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          101863
+        ]
+      ],
+      "delta_p01_p05_p50_p95_p99": [
+        0.0,
+        0.8546910858747411,
+        15.455440545008067,
+        39.38326657847521,
+        62.8802173846933
+      ],
+      "delta_min_max": [
+        0.0,
+        67.11067340514474
+      ]
+    },
+    "td_alto_theta_x1": {
+      "n": 236630,
+      "pares_totais": 27996760135,
+      "pares_comparaveis": 27809605558,
+      "pares_empatados_base": 42765453,
+      "pares_empatados_cenario": 187092900,
+      "pares_empatados_ambos": 42703776,
+      "pares_discordantes": 4595722718,
+      "fracao_inversoes": 0.16525666674470132,
+      "kendall_tau_b": 0.6677546574844073,
+      "spearman_rho": 0.8161804408817132,
+      "mudancas_classe": 86836,
+      "fracao_mudanca_classe": 0.3669695304906394,
+      "transicao_classes": [
+        [
+          659,
+          3067,
+          3514,
+          22,
+          0
+        ],
+        [
+          0,
+          9625,
+          19045,
+          1414,
+          5764
+        ],
+        [
+          0,
+          0,
+          35461,
+          710,
+          10802
+        ],
+        [
+          0,
+          0,
+          0,
+          2186,
+          42498
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          101863
+        ]
+      ],
+      "delta_p01_p05_p50_p95_p99": [
+        0.0,
+        0.010116015928914025,
+        5.2648481015784085,
+        32.90448674514325,
+        56.564842286137456
+      ],
+      "delta_min_max": [
+        0.0,
+        64.19386176924657
+      ]
+    },
+    "td_alto_theta_x2": {
+      "n": 236630,
+      "pares_totais": 27996760135,
+      "pares_comparaveis": 27952531083,
+      "pares_empatados_base": 42765453,
+      "pares_empatados_cenario": 2653474,
+      "pares_empatados_ambos": 1189875,
+      "pares_discordantes": 4882947209,
+      "fracao_inversoes": 0.1746871220534902,
+      "kendall_tau_b": 0.6501254163255835,
+      "spearman_rho": 0.8054064672768966,
+      "mudancas_classe": 97925,
+      "fracao_mudanca_classe": 0.4138317204073871,
+      "transicao_classes": [
+        [
+          966,
+          5215,
+          1081,
+          0,
+          0
+        ],
+        [
+          1,
+          27034,
+          1660,
+          3868,
+          3285
+        ],
+        [
+          0,
+          24539,
+          11028,
+          8302,
+          3104
+        ],
+        [
+          0,
+          0,
+          222,
+          16291,
+          28171
+        ],
+        [
+          0,
+          0,
+          0,
+          18477,
+          83386
+        ]
+      ],
+      "delta_p01_p05_p50_p95_p99": [
+        -11.149234003028655,
+        -10.028924235275518,
+        -2.4995533527294462,
+        26.091885057642077,
+        48.82005447099505
+      ],
+      "delta_min_max": [
+        -12.52645767497036,
+        60.5330740822084
+      ]
+    }
+  },
+  "sensibilidade": {
+    "piso_0.01": {
+      "n": 236630,
+      "pares_totais": 27996760135,
+      "pares_comparaveis": 27953994682,
+      "pares_empatados_base": 42765453,
+      "pares_empatados_cenario": 42765453,
+      "pares_empatados_ambos": 42765453,
+      "pares_discordantes": 0,
+      "fracao_inversoes": 0.0,
+      "kendall_tau_b": 1.0,
+      "spearman_rho": 0.9999999999999998,
+      "mudancas_classe": 0,
+      "fracao_mudanca_classe": 0.0,
+      "transicao_classes": [
+        [
+          7262,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          35848,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          46973,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          44684,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          101863
+        ]
+      ],
+      "delta_p01_p05_p50_p95_p99": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_min_max": [
+        0.0,
+        0.0
+      ]
+    },
+    "piso_0.05": {
+      "n": 236630,
+      "pares_totais": 27996760135,
+      "pares_comparaveis": 27953994682,
+      "pares_empatados_base": 42765453,
+      "pares_empatados_cenario": 42765453,
+      "pares_empatados_ambos": 42765453,
+      "pares_discordantes": 0,
+      "fracao_inversoes": 0.0,
+      "kendall_tau_b": 1.0,
+      "spearman_rho": 0.9999999999999998,
+      "mudancas_classe": 0,
+      "fracao_mudanca_classe": 0.0,
+      "transicao_classes": [
+        [
+          7262,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          35848,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          46973,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          44684,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          101863
+        ]
+      ],
+      "delta_p01_p05_p50_p95_p99": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_min_max": [
+        0.0,
+        0.0
+      ]
+    },
+    "piso_0.1": {
+      "n": 236630,
+      "pares_totais": 27996760135,
+      "pares_comparaveis": 27953994682,
+      "pares_empatados_base": 42765453,
+      "pares_empatados_cenario": 42765453,
+      "pares_empatados_ambos": 42765453,
+      "pares_discordantes": 0,
+      "fracao_inversoes": 0.0,
+      "kendall_tau_b": 1.0,
+      "spearman_rho": 0.9999999999999998,
+      "mudancas_classe": 0,
+      "fracao_mudanca_classe": 0.0,
+      "transicao_classes": [
+        [
+          7262,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          35848,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          46973,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          44684,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          101863
+        ]
+      ],
+      "delta_p01_p05_p50_p95_p99": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_min_max": [
+        0.0,
+        0.0
+      ]
+    },
+    "multiplicador_1": {
+      "n": 236630,
+      "pares_totais": 27996760135,
+      "pares_comparaveis": 27953994682,
+      "pares_empatados_base": 42765453,
+      "pares_empatados_cenario": 323157,
+      "pares_empatados_ambos": 323157,
+      "pares_discordantes": 0,
+      "fracao_inversoes": 0.0,
+      "kendall_tau_b": 0.9992417179058675,
+      "spearman_rho": 0.9999704803243474,
+      "mudancas_classe": 94330,
+      "fracao_mudanca_classe": 0.3986392257955458,
+      "transicao_classes": [
+        [
+          7262,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1418,
+          34430,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          18927,
+          28046,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          15641,
+          29043,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          58344,
+          43519
+        ]
+      ],
+      "delta_p01_p05_p50_p95_p99": [
+        -12.954725958428646,
+        -12.649630996528849,
+        -9.809708539073128,
+        -3.5479445810351753,
+        -1.4671474974577154
+      ],
+      "delta_min_max": [
+        -13.04345172841758,
+        -0.4513607306401908
+      ]
+    },
+    "multiplicador_1.15": {
+      "n": 236630,
+      "pares_totais": 27996760135,
+      "pares_comparaveis": 27953994682,
+      "pares_empatados_base": 42765453,
+      "pares_empatados_cenario": 42765453,
+      "pares_empatados_ambos": 42765453,
+      "pares_discordantes": 0,
+      "fracao_inversoes": 0.0,
+      "kendall_tau_b": 1.0,
+      "spearman_rho": 0.9999999999999998,
+      "mudancas_classe": 0,
+      "fracao_mudanca_classe": 0.0,
+      "transicao_classes": [
+        [
+          7262,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          35848,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          46973,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          44684,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          101863
+        ]
+      ],
+      "delta_p01_p05_p50_p95_p99": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_min_max": [
+        0.0,
+        0.0
+      ]
+    },
+    "multiplicador_1.3": {
+      "n": 236630,
+      "pares_totais": 27996760135,
+      "pares_comparaveis": 26052004350,
+      "pares_empatados_base": 42765453,
+      "pares_empatados_cenario": 1944755785,
+      "pares_empatados_ambos": 42765453,
+      "pares_discordantes": 0,
+      "fracao_inversoes": 0.0,
+      "kendall_tau_b": 0.9653807440088213,
+      "spearman_rho": 0.9908344386798976,
+      "mudancas_classe": 56999,
+      "fracao_mudanca_classe": 0.24087816422262603,
+      "transicao_classes": [
+        [
+          6398,
+          864,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          21133,
+          14715,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          33150,
+          13823,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          17087,
+          27597
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          101863
+        ]
+      ],
+      "delta_p01_p05_p50_p95_p99": [
+        0.0,
+        0.7195390919747886,
+        7.179301244361859,
+        11.253634811016493,
+        11.479103568656058
+      ],
+      "delta_min_max": [
+        0.0,
+        11.538432871589762
+      ]
+    },
+    "teto_0.9": {
+      "n": 236630,
+      "pares_totais": 27996760135,
+      "pares_comparaveis": 26532221721,
+      "pares_empatados_base": 42765453,
+      "pares_empatados_cenario": 1464538414,
+      "pares_empatados_ambos": 42765453,
+      "pares_discordantes": 0,
+      "fracao_inversoes": 0.0,
+      "kendall_tau_b": 0.9742375618649532,
+      "spearman_rho": 0.9940305174434877,
+      "mudancas_classe": 0,
+      "fracao_mudanca_classe": 0.0,
+      "transicao_classes": [
+        [
+          7262,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          35848,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          46973,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          44684,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          101863
+        ]
+      ],
+      "delta_p01_p05_p50_p95_p99": [
+        -10.0,
+        -9.145308914125259,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_min_max": [
+        -10.0,
+        0.0
+      ]
+    },
+    "teto_1": {
+      "n": 236630,
+      "pares_totais": 27996760135,
+      "pares_comparaveis": 27953994682,
+      "pares_empatados_base": 42765453,
+      "pares_empatados_cenario": 42765453,
+      "pares_empatados_ambos": 42765453,
+      "pares_discordantes": 0,
+      "fracao_inversoes": 0.0,
+      "kendall_tau_b": 1.0,
+      "spearman_rho": 0.9999999999999998,
+      "mudancas_classe": 0,
+      "fracao_mudanca_classe": 0.0,
+      "transicao_classes": [
+        [
+          7262,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          35848,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          46973,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          44684,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          101863
+        ]
+      ],
+      "delta_p01_p05_p50_p95_p99": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "delta_min_max": [
+        0.0,
+        0.0
+      ]
+    },
+    "teto_1.1": {
+      "n": 236630,
+      "pares_totais": 27996760135,
+      "pares_comparaveis": 27953994682,
+      "pares_empatados_base": 42765453,
+      "pares_empatados_cenario": 323157,
+      "pares_empatados_ambos": 323157,
+      "pares_discordantes": 0,
+      "fracao_inversoes": 0.0,
+      "kendall_tau_b": 0.9992417179058675,
+      "spearman_rho": 0.9999704803243474,
+      "mudancas_classe": 0,
+      "fracao_mudanca_classe": 0.0,
+      "transicao_classes": [
+        [
+          7262,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          35848,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          46973,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          44684,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          101863
+        ]
+      ],
+      "delta_p01_p05_p50_p95_p99": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.5778034868567388
+      ],
+      "delta_min_max": [
+        0.0,
+        9.75486716304232
+      ]
+    }
+  },
+  "evidencia_td": {
+    "perfis_td": 142,
+    "origem_td": {
+      "N/D": 3,
+      "estresse (dever sem prazo)": 106,
+      "proposta": 11,
+      "proposta (perfis N/D, 2026-10-28)": 22
+    },
+    "confianca": {
+      "alta": 62,
+      "baixa": 9,
+      "media": 71
+    },
+    "sem_prazo": {
+      "no": 11,
+      "unknown": 3,
+      "yes": 128
+    },
+    "horizontes_anos": {
+      "td_baixo": {
+        "n": 139,
+        "min": 0.25,
+        "max": 15.0
+      },
+      "td_central": {
+        "n": 139,
+        "min": 2.0,
+        "max": 50.0
+      },
+      "td_alto": {
+        "n": 11,
+        "min": 5.0,
+        "max": 75.0
+      },
+      "td_estresse_alto": {
+        "n": 128,
+        "min": 15.0,
+        "max": 120.0
+      }
+    },
+    "fontes_regulatorias": {
+      "registros": 266,
+      "tipo_periodo": {
+        "classification": 6,
+        "confidentiality": 16,
+        "none_found": 2,
+        "protection_term": 17,
+        "retention_max": 9,
+        "retention_min": 216
+      },
+      "jurisdicao": {
+        "": 1,
+        "BR": 104,
+        "BR / EU / US": 1,
+        "EU": 45,
+        "EU / CCBE": 1,
+        "International": 3,
+        "International / FATF": 3,
+        "International / United Nations": 1,
+        "International / WADA": 2,
+        "US": 105
+      },
+      "permanent_yes": 5,
+      "finite_min_years": 233
+    }
+  },
+  "fundamento": "Scenarios describe sensitivity to the parametrization, not economic validity or risk prediction."
+}

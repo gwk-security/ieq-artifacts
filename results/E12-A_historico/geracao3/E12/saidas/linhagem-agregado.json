@@ -1,0 +1,43 @@
+{
+  "aceite_100_porcento": true,
+  "ambos_isic_nao_vazios": 236666,
+  "coincidencia_conjuntos_linhas": 248317,
+  "coincidencia_conjuntos_taxa": 1.0,
+  "divergencias_por_causa": {
+    "aceito": 248317,
+    "conjunto_isic_divergente": 0,
+    "npz_vazio_reconstrucao_preenchida": 0,
+    "sem_isic_reconstruido": 0,
+    "sem_ligacao_company_ref_gwk_id": 0
+  },
+  "estratos_npz": {
+    "multiplo": 132127,
+    "unico": 104539,
+    "vazio": 11651
+  },
+  "estratos_reconstrucao": {
+    "multiplo": 132127,
+    "unico": 104539,
+    "vazio": 11651
+  },
+  "igualdade_textual_exata_linhas": 248317,
+  "isic_npz_nao_vazio": 236666,
+  "isic_reconstruido_nao_vazio": 236666,
+  "mapa_restrito": {
+    "cobertura_refs_npz": 248317,
+    "linhas": 284188,
+    "refs_distintas": 284188,
+    "slugs_distintos": 284188
+  },
+  "npz_sha256": "0f52328cfae92ec66210a629d001282f1dd67e193d5dc70325eefb8a4a1a7b20",
+  "populacao_npz": 248317,
+  "sql_empresas": {
+    "gids_distintos": 284188,
+    "linhas": 284188
+  },
+  "sql_refs": {
+    "linhas": 284188,
+    "refs_com_multiplas_linhas": 0,
+    "refs_distintas": 284188
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "npz_sha256": "0f52328cfae92ec66210a629d001282f1dd67e193d5dc70325eefb8a4a1a7b20",
+  "npz_mutado": false,
+  "unidade": "empresa vencedora preservada",
+  "estimador": "plug-in MI/CMI, log2; nonparametric bootstrap by company, 95% percentile",
+  "bootstrap_replicas": 2000,
+  "seed": 20261212,
+  "primaria": "max_ieq__m3",
+  "alternativas_exploratorias": [
+    "eleicao_r__m3",
+    "max_ieq__sobol",
+    "eleicao_r__sobol"
+  ],
+  "resultados": {
+    "max_ieq__m3": {
+      "n_empresas": 248317,
+      "V_valores": [
+        0.35,
+        1.0
+      ],
+      "n_por_V": {
+        "0.35": 71350,
+        "1.0": 176967
+      },
+      "E_decis_limites": [
+        0.2387872556094348,
+        0.2678505272834809,
+        0.2890528137882856,
+        0.30669383585614385,
+        0.33214405572893707,
+        0.35559149844410803,
+        0.3817448016353683,
+        0.41292256250102666,
+        0.4584623178280939
+      ],
+      "E_mean_por_V": {
+        "0.35": 0.38332900554750865,
+        "1.0": 0.3248991221393377
+      },
+      "E_mediana_por_V": {
+        "0.35": 0.3768688764907734,
+        "1.0": 0.3106951386401234
+      },
+      "I_V_Ebin_bits_plugin": 0.07565891474240509,
+      "IC95_bootstrap_empresa": [
+        0.07397514301942404,
+        0.07755711052258207
+      ],
+      "diferenca_media_E_V_alto_menos_baixo": -0.05842988340817096,
+      "IC95_diferenca_media_bootstrap_empresa": [
+        -0.059160358027803686,
+        -0.0576987949098679
+      ],
+      "condicional_por_fator": {
+        "isic": {
+          "n": 236666,
+          "n_excluidos_vacios": 11651,
+          "n_estratos": 181,
+          "estratos_n_lt_20": 54,
+          "tamanho_estrato_min": 1,
+          "tamanho_estrato_mediana": 89.0,
+          "tamanho_estrato_max": 15482,
+          "I_V_E_dado_Z_bits_plugin": 0.08490074923460898,
+          "IC95_bootstrap_empresa": [
+            0.08610699428683964,
+            0.0900502149829269
+          ],
+          "bootstrap_n": 2000,
+          "bootstrap_semente": 20261212
+        },
+        "setor": {
+          "n": 248317,
+          "n_excluidos_vacios": 0,
+          "n_estratos": 14,
+          "estratos_n_lt_20": 0,
+          "tamanho_estrato_min": 23,
+          "tamanho_estrato_mediana": 17115.5,
+          "tamanho_estrato_max": 52819,
+          "I_V_E_dado_Z_bits_plugin": 0.07914847767396314,
+          "IC95_bootstrap_empresa": [
+            0.07769388982192743,
+            0.08127441468625286
+          ],
+          "bootstrap_n": 2000,
+          "bootstrap_semente": 20261212
+        }
+      },
+      "condicional_conjunta_isic_setor": {
+        "n": 236666,
+        "n_estratos": 181,
+        "estratos_n_lt_20": 54,
+        "estimavel_segundo_protocolo": false,
+        "motivo": "at least one occupied joint stratum has fewer than 20 companies; estimate omitted by pre-registered rule"
+      },
+      "nota": "Plug-in entropies have finite bias; the bootstrap quantifies sampling variation, it does not correct this bias."
+    },
+    "eleicao_r__m3": {
+      "n_empresas": 248317,
+      "V_valores": [
+        0.35,
+        1.0
+      ],
+      "n_por_V": {
+        "0.35": 71350,
+        "1.0": 176967
+      },
+      "E_decis_limites": [
+        0.22812029893771021,
+        0.25252759985901774,
+        0.27313318955245086,
+        0.2953338645266028,
+        0.31738998152655823,
+        0.3461271683441156,
+        0.3744082485026942,
+        0.4076981817103387,
+        0.45691550853744567
+      ],
+      "E_mean_por_V": {
+        "0.35": 0.3803106950893907,
+        "1.0": 0.31212110051823844
+      },
+      "E_mediana_por_V": {
+        "0.35": 0.3768688764907734,
+        "1.0": 0.29574472010170494
+      },
+      "I_V_Ebin_bits_plugin": 0.09321884332295377,
+      "IC95_bootstrap_empresa": [
+        0.09127575464108009,
+        0.0951872026601054
+      ],
+      "diferenca_media_E_V_alto_menos_baixo": -0.06818959457115226,
+      "IC95_diferenca_media_bootstrap_empresa": [
+        -0.0689436945705352,
+        -0.06744021250832138
+      ],
+      "condicional_por_fator": {
+        "isic": {
+          "n": 236666,
+          "n_excluidos_vacios": 11651,
+          "n_estratos": 181,
+          "estratos_n_lt_20": 54,
+          "tamanho_estrato_min": 1,
+          "tamanho_estrato_mediana": 89.0,
+          "tamanho_estrato_max": 15482,
+          "I_V_E_dado_Z_bits_plugin": 0.10208445319955589,
+          "IC95_bootstrap_empresa": [
+            0.10315575436833443,
+            0.10725603478015996
+          ],
+          "bootstrap_n": 2000,
+          "bootstrap_semente": 20261212
+        },
+        "setor": {
+          "n": 248317,
+          "n_excluidos_vacios": 0,
+          "n_estratos": 14,
+          "estratos_n_lt_20": 0,
+          "tamanho_estrato_min": 23,
+          "tamanho_estrato_mediana": 17115.5,
+          "tamanho_estrato_max": 52819,
+          "I_V_E_dado_Z_bits_plugin": 0.09615241462109941,
+          "IC95_bootstrap_empresa": [
+            0.09453013838908896,
+            0.0984963275425063
+          ],
+          "bootstrap_n": 2000,
+          "bootstrap_semente": 20261212
+        }
+      },
+      "condicional_conjunta_isic_setor": {
+        "n": 236666,
+        "n_estratos": 181,
+        "estratos_n_lt_20": 54,
+        "estimavel_segundo_protocolo": false,
+        "motivo": "at least one occupied joint stratum has fewer than 20 companies; estimate omitted by pre-registered rule"
+      },
+      "nota": "Plug-in entropies have finite bias; the bootstrap quantifies sampling variation, it does not correct this bias."
+    },
+    "max_ieq__sobol": {
+      "n_empresas": 248317,
+      "V_valores": [
+        0.35,
+        1.0
+      ],
+      "n_por_V": {
+        "0.35": 71350,
+        "1.0": 176967
+      },
+      "E_decis_limites": [
+        0.27569577952537117,
+        0.3067779693908016,
+        0.32195460005014126,
+        0.34056383734171464,
+        0.35779631276755625,
+        0.37616363039844253,
+        0.39871293450826656,
+        0.4308589659719995,
+        0.4787022685660799
+      ],
+      "E_mean_por_V": {
+        "0.35": 0.3915451432413052,
+        "1.0": 0.3594667290871606
+      },
+      "E_mediana_por_V": {
+        "0.35": 0.3794588347063595,
+        "1.0": 0.3481958382898801
+      },
+      "I_V_Ebin_bits_plugin": 0.02931965802292095,
+      "IC95_bootstrap_empresa": [
+        0.028230830867144324,
+        0.030464317114394634
+      ],
+      "diferenca_media_E_V_alto_menos_baixo": -0.032078414154144586,
+      "IC95_diferenca_media_bootstrap_empresa": [
+        -0.03274027926323267,
+        -0.031354054050111144
+      ],
+      "condicional_por_fator": {
+        "isic": {
+          "n": 236666,
+          "n_excluidos_vacios": 11651,
+          "n_estratos": 181,
+          "estratos_n_lt_20": 54,
+          "tamanho_estrato_min": 1,
+          "tamanho_estrato_mediana": 89.0,
+          "tamanho_estrato_max": 15482,
+          "I_V_E_dado_Z_bits_plugin": 0.038972032629389655,
+          "IC95_bootstrap_empresa": [
+            0.04079997161772035,
+            0.04348861697326167
+          ],
+          "bootstrap_n": 2000,
+          "bootstrap_semente": 20261212
+        },
+        "setor": {
+          "n": 248317,
+          "n_excluidos_vacios": 0,
+          "n_estratos": 14,
+          "estratos_n_lt_20": 0,
+          "tamanho_estrato_min": 23,
+          "tamanho_estrato_mediana": 17115.5,
+          "tamanho_estrato_max": 52819,
+          "I_V_E_dado_Z_bits_plugin": 0.0330487942635956,
+          "IC95_bootstrap_empresa": [
+            0.032199424685232216,
+            0.03462395579881829
+          ],
+          "bootstrap_n": 2000,
+          "bootstrap_semente": 20261212
+        }
+      },
+      "condicional_conjunta_isic_setor": {
+        "n": 236666,
+        "n_estratos": 181,
+        "estratos_n_lt_20": 54,
+        "estimavel_segundo_protocolo": false,
+        "motivo": "at least one occupied joint stratum has fewer than 20 companies; estimate omitted by pre-registered rule"
+      },
+      "nota": "Plug-in entropies have finite bias; the bootstrap quantifies sampling variation, it does not correct this bias."
+    },
+    "eleicao_r__sobol": {
+      "n_empresas": 248317,
+      "V_valores": [
+        0.35,
+        1.0
+      ],
+      "n_por_V": {
+        "0.35": 71350,
+        "1.0": 176967
+      },
+      "E_decis_limites": [
+        0.2619807943431304,
+        0.2904834732690673,
+        0.3118466952899544,
+        0.32791157012103006,
+        0.34817992401377423,
+        0.368538831749492,
+        0.3905598453706271,
+        0.42209225847467996,
+        0.4715257605385644
+      ],
+      "E_mean_por_V": {
+        "0.35": 0.3900226234865798,
+        "1.0": 0.34643823915218236
+      },
+      "E_mediana_por_V": {
+        "0.35": 0.3794588347063595,
+        "1.0": 0.3327871108421459
+      },
+      "I_V_Ebin_bits_plugin": 0.05083514777710042,
+      "IC95_bootstrap_empresa": [
+        0.049397941851331374,
+        0.05233107483170249
+      ],
+      "diferenca_media_E_V_alto_menos_baixo": -0.04358438433439743,
+      "IC95_diferenca_media_bootstrap_empresa": [
+        -0.044307936877745924,
+        -0.04285374054603575
+      ],
+      "condicional_por_fator": {
+        "isic": {
+          "n": 236666,
+          "n_excluidos_vacios": 11651,
+          "n_estratos": 181,
+          "estratos_n_lt_20": 54,
+          "tamanho_estrato_min": 1,
+          "tamanho_estrato_mediana": 89.0,
+          "tamanho_estrato_max": 15482,
+          "I_V_E_dado_Z_bits_plugin": 0.06094864948933801,
+          "IC95_bootstrap_empresa": [
+            0.06250484829445335,
+            0.06578388533843138
+          ],
+          "bootstrap_n": 2000,
+          "bootstrap_semente": 20261212
+        },
+        "setor": {
+          "n": 248317,
+          "n_excluidos_vacios": 0,
+          "n_estratos": 14,
+          "estratos_n_lt_20": 0,
+          "tamanho_estrato_min": 23,
+          "tamanho_estrato_mediana": 17115.5,
+          "tamanho_estrato_max": 52819,
+          "I_V_E_dado_Z_bits_plugin": 0.054532373590060745,
+          "IC95_bootstrap_empresa": [
+            0.053427979483300254,
+            0.05639055411746245
+          ],
+          "bootstrap_n": 2000,
+          "bootstrap_semente": 20261212
+        }
+      },
+      "condicional_conjunta_isic_setor": {
+        "n": 236666,
+        "n_estratos": 181,
+        "estratos_n_lt_20": 54,
+        "estimavel_segundo_protocolo": false,
+        "motivo": "at least one occupied joint stratum has fewer than 20 companies; estimate omitted by pre-registered rule"
+      },
+      "nota": "Plug-in entropies have finite bias; the bootstrap quantifies sampling variation, it does not correct this bias."
+    }
+  }
+}

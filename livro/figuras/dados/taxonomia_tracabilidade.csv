@@ -1,0 +1,75 @@
+# Source: See source_path for each metric; source files are under estudos/taxonomia/
+metric,value,source_path
+n_companies,248317,resultados/exploratorio/c14.json
+cap_exact_n,9223,resultados/exploratorio/diag.json
+cap_loss_median,2.01,resultados/exploratorio/diag.json
+critical_multiplier_n,58534,resultados/exploratorio/diag.json
+critical_total_n,102077,resultados/exploratorio/diag.json
+critical_without_cap_n,92854,resultados/exploratorio/diag.json
+current_distortion,0.0551,resultados/exploratorio/c14.json
+fisher_distortion_k5,0.0385,resultados/exploratorio/c14.json
+fisher_k,5,resultados/exploratorio/c14.json
+modes_A,20,resultados/exploratorio/c14.json
+modes_B,20,resultados/exploratorio/c14.json
+cap_multiplier,1.15,sensibilidade/resultados/analise.json
+a,1,sensibilidade/resultados/analise.json
+b,0.5,sensibilidade/resultados/analise.json
+epsilon,0.05,sensibilidade/resultados/analise.json
+eps_E,0.2740644270618233,sensibilidade/resultados/analise.json
+eps_V,0.5481288541236466,sensibilidade/resultados/analise.json
+eps_theta,-0.15257544494482306,sensibilidade/resultados/analise.json
+relative_E_1_point,4.899890624524449,sensibilidade/resultados/analise.json
+marginal_E_R2,8.595523039731978e-05,sensibilidade/resultados/analise.json
+conditional_E_R2,0.9675030063424082,sensibilidade/resultados/analise.json
+shapley_E,0.02309410521683452,sensibilidade/resultados/analise.json
+criterion2_A,0.8149872341110995,sensibilidade/resultados/confirmatorio_criterio2.json
+criterion2_B,0.8122070265307109,sensibilidade/resultados/confirmatorio_criterio2.json
+IQR_threshold,5,sensibilidade/resultados/confirmatorio_criterio2.json
+IQR_threshold_share,0.5,sensibilidade/resultados/confirmatorio_criterio2.json
+r_disagreement,1589,RESULTADO.md
+r_disagreement_pct,0.64,RESULTADO.md
+criterion1_cells_tested,26,taxonomia/confirmatorio.json
+criterion1_cells_supported,6,taxonomia/confirmatorio.json
+criterion3_maxdiff_pp,0.302,taxonomia/confirmatorio.json
+criterion4_boundary_Q,0.609,taxonomia/confirmatorio.json
+criterion4_near_n,1324,taxonomia/confirmatorio.json
+criterion5_cells,251,taxonomia/criterio5_perfil_isic.json
+criterion5_supported,66,taxonomia/criterio5_perfil_isic.json
+criterion5_coverage,0.8497,taxonomia/criterio5_perfil_isic.json
+criterion5_covered_n,210989,taxonomia/criterio5_perfil_isic.json
+criterion5_not_supported_n,37328,taxonomia/criterio5_perfil_isic.json
+max_pct_diff_IEQ,6.22,taxonomia/criterio5_perfil_isic.json
+max_pct_diff_Q,6.07,taxonomia/criterio5_perfil_isic.json
+max_pct_diff_E,6.07,taxonomia/criterio5_perfil_isic.json
+p95_pct_diff_IEQ,5.74,taxonomia/criterio5_perfil_isic.json
+no_ISIC_n,11651,taxonomia/criterio5_perfil_isic.json
+without_no_ISIC_n,199338,taxonomia/criterio5_perfil_isic.json
+without_no_ISIC_share,0.803,taxonomia/criterio5_perfil_isic.json
+unsupported_share,0.15,taxonomia/criterio5_perfil_isic.json
+no_ISIC_share,0.047,taxonomia/criterio5_perfil_isic.json
+aggregate_sector_cells,26,taxonomia/confirmatorio.json
+aggregate_sector_max_diff,4.8,taxonomia/confirmatorio.json
+aggregate_sector_p95,4.3,taxonomia/confirmatorio.json
+other_cells_not_support,185,taxonomia/criterio5_perfil_isic.json
+KEX_V1_eligible,176967,RESULTADO.md
+KEX_V035_eligible,71350,RESULTADO.md
+mode_bandwidth_0_02,0.02,resultados/exploratorio/c14.json
+mode_bandwidth_0_04,0.04,resultados/exploratorio/c14.json
+mode_bandwidth_0_08,0.08,resultados/exploratorio/c14.json
+mode_Q_peak,0.786,resultados/exploratorio/c14.json
+marginal_E_R2_rounded,0.000086,sensibilidade/resultados/analise.json primary.r2_marginal_Q.E
+marginal_H_R2_rounded,0.4344,sensibilidade/resultados/analise.json primary.r2_marginal_Q.H
+shapley_H_rounded,0.3442,sensibilidade/resultados/analise.json primary.shared_shapley_r2.H
+within_cell_tau_b,0.99205,sensibilidade/SENSIBILIDADE.md population role of E
+cap_fraction_pct,3.714,sensibilidade/resultados/analise.json primary.cap_fraction
+H_below_valley,0.25,taxonomia/confirmatorio.json criterion1.cells
+H_above_valley,0.853,taxonomia/confirmatorio.json criterion1.cells
+aggregate_sector_max_IEQ_diff,4.8,RESULTADO.md criterion5 complementary
+aggregate_sector_max_QE_diff,5.1,RESULTADO.md criterion5 complementary
+aggregate_sector_p95_diff,4.3,RESULTADO.md criterion5 complementary
+without_KEX_n,35871,RESULTADO.md section 6 limitations
+operational_cut_20,20,RESULTADO.md section 3 current five bands
+operational_cut_40,40,RESULTADO.md section 3 current five bands
+operational_cut_60,60,RESULTADO.md section 3 current five bands
+operational_cut_80,80,RESULTADO.md section 3 current five bands
+criterion1_example_Q,0.394,taxonomia/confirmatorio.json criterion1.cells

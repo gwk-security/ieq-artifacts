@@ -1,0 +1,117 @@
+common (all executions): {'empresas': 138614, 'positivos': 2155}
+
+== n=5000  slice: companies=5000 hosts=43511 pos=60  seeds=5
+   lambda_por_seed: {20261108: 0.01, 1: 0.03162277660168379, 2: 0.03162277660168379, 3: 0.01, 4: 0.03162277660168379}
+   m3_auc_seed0: 0.7062858600823286
+   m3_auc_mean: 0.692371025868763
+   m3_auc_sd: 0.00944177655084608
+   m3_auc_min: 0.6798031564991288
+   m3_auc_max: 0.7062858600823286
+   m3_dev_seed0: 21205.994817743864
+   m3_dev_mean: 21431.346294818955
+   m3_dev_sd: 166.12167892537084
+   m3_dev_por_empresa_mean: 0.15461170080092165
+   m3_hl_seed0: 149.5343904937396
+   bag_auc: 0.7143791726262203
+   bag_dev: 21056.673642561676
+   bag_hl: 124.9419144053655
+   par_bag_minus_m3_auc_seed0: 0.008093312543891673
+   par_bag_minus_m3_dev_seed0: -149.3211751821873
+   coef_sd_medio_m3_entre_seeds: 0.028846715045009505
+   bag_membros: 30
+   segundos_m3_seed0: 21
+   segundos_bag: 1030
+
+== n=10000  slice: companies=10000 hosts=91721 pos=103  seeds=5
+   lambda_por_seed: {20261108: 0.0031622776601683794, 1: 0.0031622776601683794, 2: 0.0031622776601683794, 3: 0.01, 4: 0.03162277660168379}
+   m3_auc_seed0: 0.7034974852598017
+   m3_auc_mean: 0.7003508307544473
+   m3_auc_sd: 0.004886655154922338
+   m3_auc_min: 0.6918003077133441
+   m3_auc_max: 0.7034974852598017
+   m3_dev_seed0: 21354.57596288542
+   m3_dev_mean: 21407.84898870982
+   m3_dev_sd: 92.42814603600007
+   m3_dev_por_empresa_mean: 0.15444218469065044
+   m3_hl_seed0: 203.72853087901382
+   bag_auc: 0.7133419182757171
+   bag_dev: 21176.12153933879
+   bag_hl: 283.62749205981544
+   par_bag_minus_m3_auc_seed0: 0.009844433015915421
+   par_bag_minus_m3_dev_seed0: -178.454423546631
+   coef_sd_medio_m3_entre_seeds: 0.04654964692090789
+   bag_membros: 30
+   segundos_m3_seed0: 29
+   segundos_bag: 1638
+
+== n=19000  slice: companies=19000 hosts=160223 pos=187  seeds=5
+   lambda_por_seed: {20261108: 0.01, 1: 0.0031622776601683794, 2: 0.0031622776601683794, 3: 0.0031622776601683794, 4: 0.0031622776601683794}
+   m3_auc_seed0: 0.6952841584247134
+   m3_auc_mean: 0.702382143832193
+   m3_auc_sd: 0.005681669242071024
+   m3_auc_min: 0.6952841584247134
+   m3_auc_max: 0.7079405015442881
+   m3_dev_seed0: 21520.20104051692
+   m3_dev_mean: 21291.567660597037
+   m3_dev_sd: 171.71122605472712
+   m3_dev_por_empresa_mean: 0.1536032988052941
+   m3_hl_seed0: 382.20841869562827
+   bag_auc: 0.715434249315752
+   bag_dev: 21151.001235087442
+   bag_hl: 201.85111331979635
+   par_bag_minus_m3_auc_seed0: 0.020150090891038586
+   par_bag_minus_m3_dev_seed0: -369.19980542947815
+   coef_sd_medio_m3_entre_seeds: 0.03591029957179935
+   bag_membros: 30
+   segundos_m3_seed0: 54
+   segundos_bag: 2858
+
+== n=40000  slice: companies=40000 hosts=341852 pos=381  seeds=5
+   lambda_por_seed: {20261108: 0.0031622776601683794, 1: 0.0031622776601683794, 2: 0.001, 3: 0.0031622776601683794, 4: 0.0031622776601683794}
+   m3_auc_seed0: 0.7076790426278826
+   m3_auc_mean: 0.7049732024759007
+   m3_auc_sd: 0.002838434014805733
+   m3_auc_min: 0.7021688232541363
+   m3_auc_max: 0.708223076242834
+   m3_dev_seed0: 21310.128648029327
+   m3_dev_mean: 21304.91777972005
+   m3_dev_sd: 39.642339292779766
+   m3_dev_por_empresa_mean: 0.1536996102826558
+   m3_hl_seed0: 304.0421901413782
+   bag_auc: 0.7289328484292359
+   bag_dev: 20982.62751800361
+   bag_hl: 250.778986094958
+   par_bag_minus_m3_auc_seed0: 0.021253805801353276
+   par_bag_minus_m3_dev_seed0: -327.50113002571743
+   coef_sd_medio_m3_entre_seeds: 0.026479300207696142
+   bag_membros: 30
+   segundos_m3_seed0: 92
+   segundos_bag: 9122
+
+== n=80000  slice: companies=80000 hosts=712757 pos=805  seeds=5
+   lambda_por_seed: {20261108: 0.001, 1: 0.0031622776601683794, 2: 0.0031622776601683794, 3: 0.001, 4: 0.001}
+   m3_auc_seed0: 0.7121289059414921
+   m3_auc_mean: 0.7107271822074362
+   m3_auc_sd: 0.0023582685062333913
+   m3_auc_min: 0.7072153506618316
+   m3_auc_max: 0.7132700474237105
+   m3_dev_seed0: 21182.5202377565
+   m3_dev_mean: 21218.430603904555
+   m3_dev_sd: 39.75566901596113
+   m3_dev_por_empresa_mean: 0.15307566770964373
+   m3_hl_seed0: 202.5327578070091
+   bag_auc: 0.7307688570999178
+   bag_dev: 20889.470502991982
+   bag_hl: 178.40422724027468
+   par_bag_minus_m3_auc_seed0: 0.01863995115842565
+   par_bag_minus_m3_dev_seed0: -293.0497347645178
+   coef_sd_medio_m3_entre_seeds: 0.017061061176091755
+   bag_membros: 30
+   segundos_m3_seed0: 156
+   segundos_bag: 21514
+
+Marginal M3 gains (mean AUC) between sizes:
+   5000->10000: +0.0080   bag: -0.0010
+   10000->19000: +0.0020   bag: +0.0021
+   19000->40000: +0.0026   bag: +0.0135
+   40000->80000: +0.0058   bag: +0.0018

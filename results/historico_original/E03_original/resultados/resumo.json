@@ -1,0 +1,37 @@
+{
+  "npz_sha256": "0f52328cfae92ec66210a629d001282f1dd67e193d5dc70325eefb8a4a1a7b20",
+  "population": "max_ieq__m3",
+  "unit": "ref company, unique",
+  "n_total": 248317,
+  "n_included": 248317,
+  "n_excluded_nonfinite_or_nonpositive": 0,
+  "a_grid": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1,
+    1.25,
+    1.5,
+    2
+  ],
+  "b_grid": [
+    0,
+    0.125,
+    0.25,
+    0.375,
+    0.5,
+    0.625,
+    0.75,
+    1
+  ],
+  "reference": {
+    "a": 1,
+    "b": 0.5
+  },
+  "reference_critical_host_count": 1,
+  "reference_critical_host_ref": "276931",
+  "stats_method": "Exact population statistics; no sampling, bootstrap, or hypothesis test.",
+  "score": "log S = a log(V) + b log(E)",
+  "ranking_implementation": "For numerical equality along rays, use the equivalent normalized direction (a/b)log(V)+log(E) for b>0; use log(V) for b=0,a>0; all ties for (0,0)."
+}

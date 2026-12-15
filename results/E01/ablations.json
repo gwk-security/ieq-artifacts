@@ -1,0 +1,452 @@
+{
+  "matrix_sha256": "9f7e07943243aad4372ddd12ca06c878bb05a8c5f660792511ee0f7b15d05398",
+  "n_companies": 248317,
+  "n_hosts": 1502930,
+  "host_edges": [
+    0.07854366132281808,
+    0.2192435913135781,
+    0.24283358112949666,
+    0.2582705827496483,
+    0.2755004251136247,
+    0.2921376735947181,
+    0.30358726947019954,
+    0.33180333518930355,
+    0.36137150323854356,
+    0.4048813326279109,
+    0.6962053053191987
+  ],
+  "scale_L_U_epsilon": [
+    -1.9481814828618849,
+    3.7715207035429716,
+    0.05
+  ],
+  "units": "bits",
+  "results": [
+    {
+      "own_edges_host_MI_CMI": [
+        0.1593789161666032,
+        0.17390831600336454
+      ],
+      "own_edges_reselected_MI_CMI": [
+        0.07935920027768613,
+        0.08635505216316884
+      ],
+      "removed": "g00",
+      "signals": [
+        "hsts_ativo"
+      ],
+      "fully_observed_hosts": 1089246,
+      "changed_critical_host": 7802,
+      "host_MI_CMI": [
+        0.15930281907477878,
+        0.1737498679813199
+      ],
+      "fixed_selected_MI_CMI": [
+        0.08019674753996184,
+        0.08724425884740396
+      ],
+      "reselected_MI_CMI": [
+        0.07973688768005337,
+        0.08692762055709682
+      ]
+    },
+    {
+      "own_edges_host_MI_CMI": [
+        0.16120568171722702,
+        0.1745538427178203
+      ],
+      "own_edges_reselected_MI_CMI": [
+        0.07601272365970653,
+        0.08301525714022977
+      ],
+      "removed": "g01",
+      "signals": [
+        "csp_ativo"
+      ],
+      "fully_observed_hosts": 1084208,
+      "changed_critical_host": 4483,
+      "host_MI_CMI": [
+        0.16107608517536737,
+        0.17434022182779307
+      ],
+      "fixed_selected_MI_CMI": [
+        0.07588594443026558,
+        0.08294316328522325
+      ],
+      "reselected_MI_CMI": [
+        0.07585204640533898,
+        0.0829334445064523
+      ]
+    },
+    {
+      "own_edges_host_MI_CMI": [
+        0.16232282462438488,
+        0.176213892677904
+      ],
+      "own_edges_reselected_MI_CMI": [
+        0.08002612352236269,
+        0.08709657688866862
+      ],
+      "removed": "g02",
+      "signals": [
+        "x_content_type_options"
+      ],
+      "fully_observed_hosts": 1087782,
+      "changed_critical_host": 8124,
+      "host_MI_CMI": [
+        0.16431283770997565,
+        0.17837312520875998
+      ],
+      "fixed_selected_MI_CMI": [
+        0.08021319392747964,
+        0.08734705874957951
+      ],
+      "reselected_MI_CMI": [
+        0.08013797526868845,
+        0.08735186342976127
+      ]
+    },
+    {
+      "own_edges_host_MI_CMI": [
+        0.13609951566713782,
+        0.15232826116295317
+      ],
+      "own_edges_reselected_MI_CMI": [
+        0.07147811662032873,
+        0.07908610659942325
+      ],
+      "removed": "g03",
+      "signals": [
+        "cert_self_signed"
+      ],
+      "fully_observed_hosts": 1128875,
+      "changed_critical_host": 1637,
+      "host_MI_CMI": [
+        0.15241681777174526,
+        0.16592390469499313
+      ],
+      "fixed_selected_MI_CMI": [
+        0.07240141725449234,
+        0.08002312145232533
+      ],
+      "reselected_MI_CMI": [
+        0.07233414297233552,
+        0.07996936683016818
+      ]
+    },
+    {
+      "own_edges_host_MI_CMI": [
+        0.15129767266427915,
+        0.16506094649710307
+      ],
+      "own_edges_reselected_MI_CMI": [
+        0.07132083457417007,
+        0.07908678277599605
+      ],
+      "removed": "g04",
+      "signals": [
+        "cert_expiracao"
+      ],
+      "fully_observed_hosts": 1101224,
+      "changed_critical_host": 13204,
+      "host_MI_CMI": [
+        0.15046586419457073,
+        0.1649707183884818
+      ],
+      "fixed_selected_MI_CMI": [
+        0.07128543816305333,
+        0.0790060056223663
+      ],
+      "reselected_MI_CMI": [
+        0.07126797559296981,
+        0.07901720898089164
+      ]
+    },
+    {
+      "own_edges_host_MI_CMI": [
+        0.12707774447366693,
+        0.14072190215958655
+      ],
+      "own_edges_reselected_MI_CMI": [
+        0.062044132388370324,
+        0.06923824884795172
+      ],
+      "removed": "g05",
+      "signals": [
+        "headers_vazados",
+        "cdn_waf_count",
+        "cookie_secure_ausente",
+        "cookie_httponly_ausente",
+        "cookie_samesite_fraco",
+        "tenancy_saas_cname"
+      ],
+      "fully_observed_hosts": 1101189,
+      "changed_critical_host": 17244,
+      "host_MI_CMI": [
+        0.12784940671582937,
+        0.14084924485698191
+      ],
+      "fixed_selected_MI_CMI": [
+        0.06168636024226763,
+        0.06909068500084463
+      ],
+      "reselected_MI_CMI": [
+        0.06286812833095184,
+        0.07028097634989755
+      ]
+    },
+    {
+      "own_edges_host_MI_CMI": [
+        0.13746094911161372,
+        0.15391559490241077
+      ],
+      "own_edges_reselected_MI_CMI": [
+        0.07456395985825105,
+        0.08212517440367255
+      ],
+      "removed": "g06",
+      "signals": [
+        "cert_san_count"
+      ],
+      "fully_observed_hosts": 1128838,
+      "changed_critical_host": 2656,
+      "host_MI_CMI": [
+        0.15582997708976612,
+        0.16891511101937592
+      ],
+      "fixed_selected_MI_CMI": [
+        0.07604199267691386,
+        0.08369176339470617
+      ],
+      "reselected_MI_CMI": [
+        0.07599998977922938,
+        0.08365509787783564
+      ]
+    },
+    {
+      "own_edges_host_MI_CMI": [
+        0.17961448424848578,
+        0.19242962804501038
+      ],
+      "own_edges_reselected_MI_CMI": [
+        0.10574008776394359,
+        0.11167538176631765
+      ],
+      "removed": "g07",
+      "signals": [
+        "caa_ausente",
+        "autenticacao_email"
+      ],
+      "fully_observed_hosts": 1496994,
+      "changed_critical_host": 50477,
+      "host_MI_CMI": [
+        0.17920785354294294,
+        0.19184559129640227
+      ],
+      "fixed_selected_MI_CMI": [
+        0.10252262678822331,
+        0.10811855079127261
+      ],
+      "reselected_MI_CMI": [
+        0.10594247331597882,
+        0.11205467595752562
+      ]
+    },
+    {
+      "own_edges_host_MI_CMI": [
+        0.15418893161498531,
+        0.1678735881076041
+      ],
+      "own_edges_reselected_MI_CMI": [
+        0.07336411506954608,
+        0.08112507641041117
+      ],
+      "removed": "g08",
+      "signals": [
+        "dnssec_ausente"
+      ],
+      "fully_observed_hosts": 1500556,
+      "changed_critical_host": 0,
+      "host_MI_CMI": [
+        0.15491740721940062,
+        0.1685114123973079
+      ],
+      "fixed_selected_MI_CMI": [
+        0.0735820124994621,
+        0.08138334717217956
+      ],
+      "reselected_MI_CMI": [
+        0.0735820124994621,
+        0.08138334717217956
+      ]
+    },
+    {
+      "own_edges_host_MI_CMI": [
+        0.15528936878481703,
+        0.16837138887697808
+      ],
+      "own_edges_reselected_MI_CMI": [
+        0.07434224240220459,
+        0.08191659245891546
+      ],
+      "removed": "g09",
+      "signals": [
+        "portas_administrativas_expostas"
+      ],
+      "fully_observed_hosts": 1497913,
+      "changed_critical_host": 907,
+      "host_MI_CMI": [
+        0.1497075972270538,
+        0.16366824717530548
+      ],
+      "fixed_selected_MI_CMI": [
+        0.07254721355219314,
+        0.08023638645540752
+      ],
+      "reselected_MI_CMI": [
+        0.07251198842499007,
+        0.08019786050426204
+      ]
+    },
+    {
+      "own_edges_host_MI_CMI": [
+        0.16901181083555933,
+        0.18226713760774957
+      ],
+      "own_edges_reselected_MI_CMI": [
+        0.07662680554543341,
+        0.08423708423894206
+      ],
+      "removed": "g10",
+      "signals": [
+        "admin_udp_exposto"
+      ],
+      "fully_observed_hosts": 1329925,
+      "changed_critical_host": 1932,
+      "host_MI_CMI": [
+        0.17052290148917232,
+        0.18341816639079833
+      ],
+      "fixed_selected_MI_CMI": [
+        0.07686862559037222,
+        0.08428430093289392
+      ],
+      "reselected_MI_CMI": [
+        0.07650505133815903,
+        0.08394946905736062
+      ]
+    },
+    {
+      "own_edges_host_MI_CMI": [
+        0.16204408782573887,
+        0.17417944975455038
+      ],
+      "own_edges_reselected_MI_CMI": [
+        0.07770311361309552,
+        0.08621918839010606
+      ],
+      "removed": "g11",
+      "signals": [
+        "dominio_expiracao"
+      ],
+      "fully_observed_hosts": 1089214,
+      "changed_critical_host": 51,
+      "host_MI_CMI": [
+        0.1806397454602802,
+        0.19109905359484045
+      ],
+      "fixed_selected_MI_CMI": [
+        0.07770687764624132,
+        0.08610071483625555
+      ],
+      "reselected_MI_CMI": [
+        0.07770584785232386,
+        0.08609583582985926
+      ]
+    },
+    {
+      "own_edges_host_MI_CMI": [
+        0.16350937361213697,
+        0.17630128653798158
+      ],
+      "own_edges_reselected_MI_CMI": [
+        0.07541014135378765,
+        0.08398227365990829
+      ],
+      "removed": "g12",
+      "signals": [
+        "dominio_locks_ausentes"
+      ],
+      "fully_observed_hosts": 1174508,
+      "changed_critical_host": 366,
+      "host_MI_CMI": [
+        0.1643035865206995,
+        0.17683628445399996
+      ],
+      "fixed_selected_MI_CMI": [
+        0.0754806090302552,
+        0.08403143820723451
+      ],
+      "reselected_MI_CMI": [
+        0.07548478734896938,
+        0.0840321467648092
+      ]
+    },
+    {
+      "own_edges_host_MI_CMI": [
+        0.1147570894190071,
+        0.13538926831968875
+      ],
+      "own_edges_reselected_MI_CMI": [
+        0.058415282111960856,
+        0.0662446223745285
+      ],
+      "removed": "g13",
+      "signals": [
+        "blast_radius_infra_publico"
+      ],
+      "fully_observed_hosts": 1005750,
+      "changed_critical_host": 16428,
+      "host_MI_CMI": [
+        0.11592784438791871,
+        0.13360452615312177
+      ],
+      "fixed_selected_MI_CMI": [
+        0.059565092954096975,
+        0.06777724087250633
+      ],
+      "reselected_MI_CMI": [
+        0.059891900080792246,
+        0.06811569242174488
+      ]
+    },
+    {
+      "own_edges_host_MI_CMI": [
+        0.10493123108441514,
+        0.12179378594658327
+      ],
+      "own_edges_reselected_MI_CMI": [
+        0.04775186787177947,
+        0.054470955628040316
+      ],
+      "removed": "g14",
+      "signals": [
+        "ocsp_stapling_ausente"
+      ],
+      "fully_observed_hosts": 534788,
+      "changed_critical_host": 18718,
+      "host_MI_CMI": [
+        0.09110254457656623,
+        0.10632585669103005
+      ],
+      "fixed_selected_MI_CMI": [
+        0.041801579082848365,
+        0.04824156259551606
+      ],
+      "reselected_MI_CMI": [
+        0.04261981595678118,
+        0.04920015293834562
+      ]
+    }
+  ]
+}

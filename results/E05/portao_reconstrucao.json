@@ -1,0 +1,9 @@
+{
+ "companies": 3000,
+ "hosts_rebuilt": 29618,
+ "hosts_stored": 29618,
+ "hosts_matched": 29618,
+ "hosts_identical_read_mask": 29618,
+ "hosts_identical_values_and_mask": 29618,
+ "cells_differing_by_signal": {}
+}

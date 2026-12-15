@@ -1,0 +1,16 @@
+# Source: estudos/taxonomia/resultados/exploratorio/impacto_regra.json, diag.json and estudos/taxonomia/RESULTADO.md (master 020d4a9); configuration labels as in impacto_regra.json
+quantity,value,source_file,key
+companies scored under both configurations,248317,impacto_regra.json,empresas_com_score
+companies without a host with KEX state,35871,impacto_regra.json,empresas_sem_score_rescan
+Critical band previous configuration,108089,impacto_regra.json,combinacoes.eleicao_r|sobol.faixas.Crítico
+Critical band 2026-S2 configuration,102077,impacto_regra.json,combinacoes.max_ieq|m3.faixas.Crítico
+companies changing band,28129,impacto_regra.json,antiga_vs_nova.empresas_mudam_de_faixa
+companies moving to a higher band,8754,impacto_regra.json,antiga_vs_nova.sobem_de_faixa
+companies moving to a lower band,19375,impacto_regra.json,antiga_vs_nova.descem_de_faixa
+companies at the cap before rounding 2026-S2,9223,diag.json,max_ieq__m3.D1_exato_100_antes_arred
+companies at 100.0 after rounding 2026-S2,9370,diag.json,max_ieq__m3.D1_ieq_100_publicado
+companies at the cap before rounding previous,12143,diag.json,eleicao_r__sobol.D1_exato_100_antes_arred
+V=1 companies with r>=1,176939,RESULTADO.md,section 2.1 redundancy
+V=1 companies with r<1,28,RESULTADO.md,section 2.1 redundancy
+V=0.35 companies with r<1,69789,RESULTADO.md,section 2.1 redundancy
+V=0.35 companies with r>=1,1561,RESULTADO.md,section 2.1 redundancy
